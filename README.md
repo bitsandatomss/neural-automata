@@ -259,4 +259,4 @@ in both modes.
 
 ## License
 
-MIT. See the package metadata. Add a license file before distributing a release if needed.
+Apache License 2.0. See [LICENSE](LICENSE).
