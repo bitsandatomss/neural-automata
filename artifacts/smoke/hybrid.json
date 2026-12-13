@@ -1,0 +1,465 @@
+{
+  "exact": {
+    "name": "exact",
+    "cost": 8.0,
+    "mean_cell_accuracy": 1.0,
+    "final_cell_accuracy": 1.0,
+    "final_grid_accuracy": 1.0,
+    "rollout_completion": 1.0,
+    "rule_predictability_horizon": 4,
+    "mean_sample_horizon": 4.0,
+    "median_sample_horizon": 4.0,
+    "density_mae": 0.0,
+    "activity_mae": 0.0,
+    "entropy_mae": 0.0,
+    "lz_mae": 0.0,
+    "cell_accuracy_curve": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "grid_accuracy_curve": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "sample_horizons": [
+      4,
+      4
+    ]
+  },
+  "surrogate": {
+    "name": "surrogate",
+    "cost": 0.08,
+    "mean_cell_accuracy": 0.4895833432674408,
+    "final_cell_accuracy": 0.1510416716337204,
+    "final_grid_accuracy": 0.0,
+    "rollout_completion": 0.0,
+    "rule_predictability_horizon": 1,
+    "mean_sample_horizon": 1.0,
+    "median_sample_horizon": 1.0,
+    "density_mae": 0.3479166626930237,
+    "activity_mae": 0.47604164481163025,
+    "entropy_mae": 0.13889837265014648,
+    "lz_mae": 0.00937500037252903,
+    "cell_accuracy_curve": [
+      1.0,
+      0.875,
+      0.0364583358168602,
+      0.8958333730697632,
+      0.1510416716337204
+    ],
+    "grid_accuracy_curve": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "sample_horizons": [
+      1,
+      1
+    ]
+  },
+  "threshold_curve": [
+    {
+      "threshold": 0.0,
+      "cost": 0.08,
+      "exact_calls": 0,
+      "surrogate_calls": 8,
+      "exact_fraction": 0.0,
+      "mean_uncertainty": 0.0,
+      "mean_cell_accuracy": 0.4895833432674408,
+      "final_cell_accuracy": 0.1510416716337204,
+      "final_grid_accuracy": 0.0,
+      "rollout_completion": 0.0
+    },
+    {
+      "threshold": 0.03571428571428571,
+      "cost": 0.08,
+      "exact_calls": 0,
+      "surrogate_calls": 8,
+      "exact_fraction": 0.0,
+      "mean_uncertainty": 0.0,
+      "mean_cell_accuracy": 0.4895833432674408,
+      "final_cell_accuracy": 0.1510416716337204,
+      "final_grid_accuracy": 0.0,
+      "rollout_completion": 0.0
+    },
+    {
+      "threshold": 0.07142857142857142,
+      "cost": 0.08,
+      "exact_calls": 0,
+      "surrogate_calls": 8,
+      "exact_fraction": 0.0,
+      "mean_uncertainty": 0.0,
+      "mean_cell_accuracy": 0.4895833432674408,
+      "final_cell_accuracy": 0.1510416716337204,
+      "final_grid_accuracy": 0.0,
+      "rollout_completion": 0.0
+    },
+    {
+      "threshold": 0.10714285714285714,
+      "cost": 0.08,
+      "exact_calls": 0,
+      "surrogate_calls": 8,
+      "exact_fraction": 0.0,
+      "mean_uncertainty": 0.0,
+      "mean_cell_accuracy": 0.4895833432674408,
+      "final_cell_accuracy": 0.1510416716337204,
+      "final_grid_accuracy": 0.0,
+      "rollout_completion": 0.0
+    },
+    {
+      "threshold": 0.14285714285714285,
+      "cost": 0.08,
+      "exact_calls": 0,
+      "surrogate_calls": 8,
+      "exact_fraction": 0.0,
+      "mean_uncertainty": 0.0,
+      "mean_cell_accuracy": 0.4895833432674408,
+      "final_cell_accuracy": 0.1510416716337204,
+      "final_grid_accuracy": 0.0,
+      "rollout_completion": 0.0
+    },
+    {
+      "threshold": 0.17857142857142855,
+      "cost": 0.08,
+      "exact_calls": 0,
+      "surrogate_calls": 8,
+      "exact_fraction": 0.0,
+      "mean_uncertainty": 0.0,
+      "mean_cell_accuracy": 0.4895833432674408,
+      "final_cell_accuracy": 0.1510416716337204,
+      "final_grid_accuracy": 0.0,
+      "rollout_completion": 0.0
+    },
+    {
+      "threshold": 0.21428571428571427,
+      "cost": 0.08,
+      "exact_calls": 0,
+      "surrogate_calls": 8,
+      "exact_fraction": 0.0,
+      "mean_uncertainty": 0.0,
+      "mean_cell_accuracy": 0.4895833432674408,
+      "final_cell_accuracy": 0.1510416716337204,
+      "final_grid_accuracy": 0.0,
+      "rollout_completion": 0.0
+    },
+    {
+      "threshold": 0.25,
+      "cost": 0.08,
+      "exact_calls": 0,
+      "surrogate_calls": 8,
+      "exact_fraction": 0.0,
+      "mean_uncertainty": 0.0,
+      "mean_cell_accuracy": 0.4895833432674408,
+      "final_cell_accuracy": 0.1510416716337204,
+      "final_grid_accuracy": 0.0,
+      "rollout_completion": 0.0
+    },
+    {
+      "threshold": 0.2857142857142857,
+      "cost": 0.08,
+      "exact_calls": 0,
+      "surrogate_calls": 8,
+      "exact_fraction": 0.0,
+      "mean_uncertainty": 0.0,
+      "mean_cell_accuracy": 0.4895833432674408,
+      "final_cell_accuracy": 0.1510416716337204,
+      "final_grid_accuracy": 0.0,
+      "rollout_completion": 0.0
+    },
+    {
+      "threshold": 0.3214285714285714,
+      "cost": 0.08,
+      "exact_calls": 0,
+      "surrogate_calls": 8,
+      "exact_fraction": 0.0,
+      "mean_uncertainty": 0.0,
+      "mean_cell_accuracy": 0.4895833432674408,
+      "final_cell_accuracy": 0.1510416716337204,
+      "final_grid_accuracy": 0.0,
+      "rollout_completion": 0.0
+    },
+    {
+      "threshold": 0.3571428571428571,
+      "cost": 0.08,
+      "exact_calls": 0,
+      "surrogate_calls": 8,
+      "exact_fraction": 0.0,
+      "mean_uncertainty": 0.0,
+      "mean_cell_accuracy": 0.4895833432674408,
+      "final_cell_accuracy": 0.1510416716337204,
+      "final_grid_accuracy": 0.0,
+      "rollout_completion": 0.0
+    },
+    {
+      "threshold": 0.39285714285714285,
+      "cost": 0.08,
+      "exact_calls": 0,
+      "surrogate_calls": 8,
+      "exact_fraction": 0.0,
+      "mean_uncertainty": 0.0,
+      "mean_cell_accuracy": 0.4895833432674408,
+      "final_cell_accuracy": 0.1510416716337204,
+      "final_grid_accuracy": 0.0,
+      "rollout_completion": 0.0
+    },
+    {
+      "threshold": 0.42857142857142855,
+      "cost": 0.08,
+      "exact_calls": 0,
+      "surrogate_calls": 8,
+      "exact_fraction": 0.0,
+      "mean_uncertainty": 0.0,
+      "mean_cell_accuracy": 0.4895833432674408,
+      "final_cell_accuracy": 0.1510416716337204,
+      "final_grid_accuracy": 0.0,
+      "rollout_completion": 0.0
+    },
+    {
+      "threshold": 0.46428571428571425,
+      "cost": 0.08,
+      "exact_calls": 0,
+      "surrogate_calls": 8,
+      "exact_fraction": 0.0,
+      "mean_uncertainty": 0.0,
+      "mean_cell_accuracy": 0.4895833432674408,
+      "final_cell_accuracy": 0.1510416716337204,
+      "final_grid_accuracy": 0.0,
+      "rollout_completion": 0.0
+    },
+    {
+      "threshold": 0.5,
+      "cost": 0.08,
+      "exact_calls": 0,
+      "surrogate_calls": 8,
+      "exact_fraction": 0.0,
+      "mean_uncertainty": 0.0,
+      "mean_cell_accuracy": 0.4895833432674408,
+      "final_cell_accuracy": 0.1510416716337204,
+      "final_grid_accuracy": 0.0,
+      "rollout_completion": 0.0
+    }
+  ],
+  "random_curve": [
+    {
+      "probability": 0.0,
+      "cost": 0.08,
+      "exact_calls": 0,
+      "surrogate_calls": 8,
+      "exact_fraction": 0.0,
+      "mean_uncertainty": 0.0,
+      "mean_cell_accuracy": 0.4895833432674408,
+      "rollout_completion": 0.0
+    },
+    {
+      "probability": 0.1,
+      "cost": 0.08,
+      "exact_calls": 0,
+      "surrogate_calls": 8,
+      "exact_fraction": 0.0,
+      "mean_uncertainty": 0.0,
+      "mean_cell_accuracy": 0.4895833432674408,
+      "rollout_completion": 0.0
+    },
+    {
+      "probability": 0.2,
+      "cost": 0.08,
+      "exact_calls": 0,
+      "surrogate_calls": 8,
+      "exact_fraction": 0.0,
+      "mean_uncertainty": 0.0,
+      "mean_cell_accuracy": 0.4895833432674408,
+      "rollout_completion": 0.0
+    },
+    {
+      "probability": 0.30000000000000004,
+      "cost": 0.08,
+      "exact_calls": 0,
+      "surrogate_calls": 8,
+      "exact_fraction": 0.0,
+      "mean_uncertainty": 0.0,
+      "mean_cell_accuracy": 0.4895833432674408,
+      "rollout_completion": 0.0
+    },
+    {
+      "probability": 0.4,
+      "cost": 1.08,
+      "exact_calls": 1,
+      "surrogate_calls": 8,
+      "exact_fraction": 0.125,
+      "mean_uncertainty": 0.0,
+      "mean_cell_accuracy": 0.4049479365348816,
+      "rollout_completion": 0.0
+    },
+    {
+      "probability": 0.5,
+      "cost": 2.08,
+      "exact_calls": 2,
+      "surrogate_calls": 8,
+      "exact_fraction": 0.25,
+      "mean_uncertainty": 0.0,
+      "mean_cell_accuracy": 0.2890625,
+      "rollout_completion": 0.0
+    },
+    {
+      "probability": 0.6000000000000001,
+      "cost": 2.08,
+      "exact_calls": 2,
+      "surrogate_calls": 8,
+      "exact_fraction": 0.25,
+      "mean_uncertainty": 0.0,
+      "mean_cell_accuracy": 0.2890625,
+      "rollout_completion": 0.0
+    },
+    {
+      "probability": 0.7000000000000001,
+      "cost": 2.08,
+      "exact_calls": 2,
+      "surrogate_calls": 8,
+      "exact_fraction": 0.25,
+      "mean_uncertainty": 0.0,
+      "mean_cell_accuracy": 0.2890625,
+      "rollout_completion": 0.0
+    },
+    {
+      "probability": 0.8,
+      "cost": 6.08,
+      "exact_calls": 6,
+      "surrogate_calls": 8,
+      "exact_fraction": 0.75,
+      "mean_uncertainty": 0.0,
+      "mean_cell_accuracy": 0.8346354365348816,
+      "rollout_completion": 0.5
+    },
+    {
+      "probability": 0.9,
+      "cost": 7.08,
+      "exact_calls": 7,
+      "surrogate_calls": 8,
+      "exact_fraction": 0.875,
+      "mean_uncertainty": 0.0,
+      "mean_cell_accuracy": 0.90234375,
+      "rollout_completion": 0.5
+    },
+    {
+      "probability": 1.0,
+      "cost": 8.08,
+      "exact_calls": 8,
+      "surrogate_calls": 8,
+      "exact_fraction": 1.0,
+      "mean_uncertainty": 0.0,
+      "mean_cell_accuracy": 1.0,
+      "rollout_completion": 1.0
+    }
+  ],
+  "periodic_curve": [
+    {
+      "period": 1,
+      "cost": 8.08,
+      "exact_calls": 8,
+      "surrogate_calls": 8,
+      "exact_fraction": 1.0,
+      "mean_uncertainty": 0.0,
+      "mean_cell_accuracy": 1.0,
+      "rollout_completion": 1.0
+    },
+    {
+      "period": 2,
+      "cost": 4.08,
+      "exact_calls": 4,
+      "surrogate_calls": 8,
+      "exact_fraction": 0.5,
+      "mean_uncertainty": 0.0,
+      "mean_cell_accuracy": 0.8736979365348816,
+      "rollout_completion": 0.0
+    },
+    {
+      "period": 3,
+      "cost": 2.08,
+      "exact_calls": 2,
+      "surrogate_calls": 8,
+      "exact_fraction": 0.25,
+      "mean_uncertainty": 0.0,
+      "mean_cell_accuracy": 0.2890625,
+      "rollout_completion": 0.0
+    },
+    {
+      "period": 4,
+      "cost": 2.08,
+      "exact_calls": 2,
+      "surrogate_calls": 8,
+      "exact_fraction": 0.25,
+      "mean_uncertainty": 0.0,
+      "mean_cell_accuracy": 0.67578125,
+      "rollout_completion": 0.0
+    },
+    {
+      "period": 6,
+      "cost": 0.08,
+      "exact_calls": 0,
+      "surrogate_calls": 8,
+      "exact_fraction": 0.0,
+      "mean_uncertainty": 0.0,
+      "mean_cell_accuracy": 0.4895833432674408,
+      "rollout_completion": 0.0
+    },
+    {
+      "period": 8,
+      "cost": 0.08,
+      "exact_calls": 0,
+      "surrogate_calls": 8,
+      "exact_fraction": 0.0,
+      "mean_uncertainty": 0.0,
+      "mean_cell_accuracy": 0.4895833432674408,
+      "rollout_completion": 0.0
+    },
+    {
+      "period": 12,
+      "cost": 0.08,
+      "exact_calls": 0,
+      "surrogate_calls": 8,
+      "exact_fraction": 0.0,
+      "mean_uncertainty": 0.0,
+      "mean_cell_accuracy": 0.4895833432674408,
+      "rollout_completion": 0.0
+    },
+    {
+      "period": 16,
+      "cost": 0.08,
+      "exact_calls": 0,
+      "surrogate_calls": 8,
+      "exact_fraction": 0.0,
+      "mean_uncertainty": 0.0,
+      "mean_cell_accuracy": 0.4895833432674408,
+      "rollout_completion": 0.0
+    },
+    {
+      "period": 24,
+      "cost": 0.08,
+      "exact_calls": 0,
+      "surrogate_calls": 8,
+      "exact_fraction": 0.0,
+      "mean_uncertainty": 0.0,
+      "mean_cell_accuracy": 0.4895833432674408,
+      "rollout_completion": 0.0
+    },
+    {
+      "period": 32,
+      "cost": 0.08,
+      "exact_calls": 0,
+      "surrogate_calls": 8,
+      "exact_fraction": 0.0,
+      "mean_uncertainty": 0.0,
+      "mean_cell_accuracy": 0.4895833432674408,
+      "rollout_completion": 0.0
+    }
+  ],
+  "uncertainty_error_spearman": null
+}

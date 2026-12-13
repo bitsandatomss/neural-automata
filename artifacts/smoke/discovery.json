@@ -1,0 +1,47 @@
+{
+  "fitness": "entropy",
+  "target": 0.5,
+  "top_k": 2,
+  "n_candidates": 3,
+  "oracle_calls_surrogate_guided": 2,
+  "oracle_calls_exhaustive": 3,
+  "precision_at_k": 0.5,
+  "recall_at_k": 0.5,
+  "regret": 0.0,
+  "spearman_surrogate_true": 0.5,
+  "random_precision_mean": 0.6925,
+  "random_precision_std": 0.2432976572020372,
+  "random_recall_mean": 0.6925,
+  "random_recall_std": 0.2432976572020372,
+  "random_regret_mean": 6.642937660217285e-05,
+  "random_regret_std": 0.00011505905539009057,
+  "selected": [
+    {
+      "index": 1,
+      "rule": "rule 105",
+      "surrogate_score": 0.2880433201789856,
+      "true_score": 0.9752930402755737
+    },
+    {
+      "index": 0,
+      "rule": "rule 65",
+      "surrogate_score": 0.2205004245042801,
+      "true_score": 0.9709376096725464
+    }
+  ],
+  "surrogate_scores": [
+    0.2205004245042801,
+    0.2880433201789856,
+    0.11481857299804688
+  ],
+  "true_scores": [
+    0.9709376096725464,
+    0.9752930402755737,
+    0.975027322769165
+  ],
+  "labels": [
+    "rule 65",
+    "rule 105",
+    "rule 47"
+  ]
+}

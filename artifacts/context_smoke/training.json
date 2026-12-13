@@ -1,0 +1,112 @@
+{
+  "history": {
+    "loss": [
+      [
+        1,
+        0.6978225111961365
+      ],
+      [
+        100,
+        0.16042326390743256
+      ],
+      [
+        200,
+        0.1765194833278656
+      ],
+      [
+        300,
+        0.07830844819545746
+      ],
+      [
+        400,
+        0.11523598432540894
+      ],
+      [
+        500,
+        0.08231302350759506
+      ],
+      [
+        600,
+        0.08691298961639404
+      ],
+      [
+        700,
+        0.03681565076112747
+      ],
+      [
+        800,
+        0.04305907338857651
+      ],
+      [
+        900,
+        0.05700139328837395
+      ]
+    ],
+    "val": [
+      {
+        "step": 250,
+        "teacher_forced_accuracy": 0.8900824884573618,
+        "mean_cell_accuracy": 0.8370226621627808,
+        "completion": 0.125,
+        "score": 1.7896051506201425
+      },
+      {
+        "step": 500,
+        "teacher_forced_accuracy": 0.9003363947073618,
+        "mean_cell_accuracy": 0.8221029043197632,
+        "completion": 0.375,
+        "score": 1.909939299027125
+      },
+      {
+        "step": 750,
+        "teacher_forced_accuracy": 0.903428835173448,
+        "mean_cell_accuracy": 0.838107705116272,
+        "completion": 0.375,
+        "score": 1.92903654028972
+      },
+      {
+        "step": 900,
+        "teacher_forced_accuracy": 0.903700108329455,
+        "mean_cell_accuracy": 0.8222114443778992,
+        "completion": 0.375,
+        "score": 1.913411552707354
+      }
+    ],
+    "best_score": 1.92903654028972
+  },
+  "config": {
+    "out_dir": "artifacts/context_smoke",
+    "device": null,
+    "seed": 0,
+    "fast": true,
+    "ca": "eca",
+    "mode": "context",
+    "context": 4,
+    "length": 96,
+    "rules_limit": 128,
+    "train_steps": 900,
+    "batch_size": 32,
+    "unroll": 3,
+    "hidden": 48,
+    "depth": 4,
+    "lr": 0.0003,
+    "eval_steps": 24,
+    "eval_batch": 8,
+    "train_frac": 0.7,
+    "val_frac": 0.1,
+    "ensemble": 2,
+    "ensemble_steps": 500,
+    "ensemble_unroll": 3,
+    "ensemble_bagging": 0.8,
+    "hybrid_batch": 16,
+    "hybrid_steps": 16,
+    "surrogate_cost": 0.01,
+    "exact_cost": 1.0,
+    "discovery_steps": 24,
+    "discovery_ic": 8,
+    "discovery_top_k": 6,
+    "fitness": "entropy",
+    "plots": true,
+    "save_checkpoints": true
+  }
+}

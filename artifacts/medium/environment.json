@@ -1,0 +1,9 @@
+{
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.13.3",
+  "torch": "2.7.1+cu118",
+  "device": "cuda",
+  "cuda": "True",
+  "cuda_device": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "cuda_capability": "8.9"
+}

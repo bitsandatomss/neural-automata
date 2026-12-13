@@ -1,0 +1,148 @@
+{
+  "history": {
+    "loss": [
+      [
+        1,
+        0.9204071760177612
+      ],
+      [
+        100,
+        0.23907050490379333
+      ],
+      [
+        200,
+        0.06064921244978905
+      ],
+      [
+        300,
+        0.005395232234150171
+      ],
+      [
+        400,
+        0.001163547858595848
+      ],
+      [
+        500,
+        0.0006301575340330601
+      ],
+      [
+        600,
+        0.0003535492578521371
+      ],
+      [
+        700,
+        0.0003518186858855188
+      ],
+      [
+        800,
+        0.0003046774072572589
+      ],
+      [
+        900,
+        0.00029410896240733564
+      ],
+      [
+        1000,
+        0.00024677065084688365
+      ],
+      [
+        1100,
+        0.00022689228353556246
+      ],
+      [
+        1200,
+        0.000192237930605188
+      ],
+      [
+        1300,
+        0.00020236868294887245
+      ],
+      [
+        1400,
+        0.00019116702605970204
+      ],
+      [
+        1500,
+        0.0001882352662505582
+      ]
+    ],
+    "val": [
+      {
+        "step": 250,
+        "teacher_forced_accuracy": 0.999348965783914,
+        "mean_cell_accuracy": 0.974609375,
+        "completion": 0.8333333730697632,
+        "score": 2.3906250273187957
+      },
+      {
+        "step": 500,
+        "teacher_forced_accuracy": 1.0,
+        "mean_cell_accuracy": 1.0,
+        "completion": 1.0,
+        "score": 2.5
+      },
+      {
+        "step": 750,
+        "teacher_forced_accuracy": 1.0,
+        "mean_cell_accuracy": 1.0,
+        "completion": 1.0,
+        "score": 2.5
+      },
+      {
+        "step": 1000,
+        "teacher_forced_accuracy": 1.0,
+        "mean_cell_accuracy": 1.0,
+        "completion": 1.0,
+        "score": 2.5
+      },
+      {
+        "step": 1250,
+        "teacher_forced_accuracy": 1.0,
+        "mean_cell_accuracy": 1.0,
+        "completion": 1.0,
+        "score": 2.5
+      },
+      {
+        "step": 1500,
+        "teacher_forced_accuracy": 1.0,
+        "mean_cell_accuracy": 1.0,
+        "completion": 1.0,
+        "score": 2.5
+      }
+    ],
+    "best_score": 2.5
+  },
+  "config": {
+    "out_dir": "artifacts/medium",
+    "device": null,
+    "seed": 0,
+    "fast": false,
+    "ca": "eca",
+    "length": 128,
+    "rules_limit": 256,
+    "train_steps": 1500,
+    "batch_size": 64,
+    "unroll": 4,
+    "hidden": 64,
+    "depth": 6,
+    "lr": 0.0003,
+    "eval_steps": 24,
+    "eval_batch": 12,
+    "train_frac": 0.7,
+    "val_frac": 0.1,
+    "ensemble": 2,
+    "ensemble_steps": 600,
+    "ensemble_unroll": 4,
+    "ensemble_bagging": 0.8,
+    "hybrid_batch": 24,
+    "hybrid_steps": 20,
+    "surrogate_cost": 0.01,
+    "exact_cost": 1.0,
+    "discovery_steps": 24,
+    "discovery_ic": 10,
+    "discovery_top_k": 8,
+    "fitness": "entropy",
+    "plots": true,
+    "save_checkpoints": true
+  }
+}

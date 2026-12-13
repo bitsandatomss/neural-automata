@@ -1,0 +1,3673 @@
+rule,trial,scenario,flip,known,policy,complete,cell,density_mae,certified,queries,inferences,prefix
+rule 6,0,natural,-1,6,neural,1,1.0,0.0,1,0,24,24
+rule 6,1,natural,-1,6,neural,1,1.0,0.0,1,0,24,24
+rule 6,2,natural,-1,7,neural,0,0.896484375,0.1028645858168602,0,0,24,0
+rule 6,3,natural,-1,6,neural,1,1.0,0.0,1,0,24,24
+rule 14,0,natural,-1,7,neural,1,1.0,0.0,1,0,24,24
+rule 14,1,natural,-1,8,neural,0,0.8977864384651184,0.0234375,0,0,24,0
+rule 14,2,natural,-1,8,neural,0,0.7887369990348816,0.0426432304084301,0,0,24,1
+rule 14,3,natural,-1,7,neural,1,1.0,0.0,1,0,24,24
+rule 15,0,natural,-1,8,neural,0,0.6318359375,0.02766927145421505,0,0,24,0
+rule 15,1,natural,-1,6,neural,0,0.94921875,0.02604166604578495,0,0,24,0
+rule 15,2,natural,-1,6,neural,0,0.94921875,0.02604166604578495,0,0,24,0
+rule 15,3,natural,-1,8,neural,0,0.75,0.25,0,0,24,0
+rule 19,0,natural,-1,8,neural,0,0.9593098759651184,0.010091145522892475,0,0,24,0
+rule 19,1,natural,-1,8,neural,1,1.0,0.0,1,0,24,24
+rule 19,2,natural,-1,8,neural,1,1.0,0.0,1,0,24,24
+rule 19,3,natural,-1,8,neural,1,1.0,0.0,1,0,24,24
+rule 22,0,natural,-1,8,neural,0,0.5882161259651184,0.0667317733168602,0,0,24,0
+rule 22,1,natural,-1,8,neural,0,0.5654296875,0.0784505233168602,0,0,24,0
+rule 22,2,natural,-1,7,neural,0,0.9375,0.0625,0,0,24,0
+rule 22,3,natural,-1,8,neural,0,0.728515625,0.068359375,0,0,24,0
+rule 25,0,natural,-1,8,neural,0,0.5205078125,0.1285807341337204,0,0,24,0
+rule 25,1,natural,-1,8,neural,0,0.7122395634651184,0.1263020783662796,0,0,24,0
+rule 25,2,natural,-1,8,neural,0,0.9163411259651184,0.0478515625,0,0,24,0
+rule 25,3,natural,-1,8,neural,0,0.7005208134651184,0.150390625,0,0,24,0
+rule 32,0,natural,-1,4,neural,1,1.0,0.0,1,0,24,24
+rule 32,1,natural,-1,6,neural,1,1.0,0.0,1,0,24,24
+rule 32,2,natural,-1,4,neural,1,1.0,0.0,1,0,24,24
+rule 32,3,natural,-1,4,neural,1,1.0,0.0,1,0,24,24
+rule 37,0,natural,-1,8,neural,0,0.94921875,0.05078125,0,0,24,0
+rule 37,1,natural,-1,8,neural,0,0.5052083134651184,0.1197916641831398,0,0,24,0
+rule 37,2,natural,-1,8,neural,0,0.94921875,0.05078125,0,0,24,0
+rule 37,3,natural,-1,8,neural,0,0.5325520634651184,0.0989583358168602,0,0,24,0
+rule 41,0,natural,-1,8,neural,0,0.5576171875,0.0563151054084301,0,0,24,0
+rule 41,1,natural,-1,8,neural,0,0.6822916865348816,0.1822916716337204,0,0,24,0
+rule 41,2,natural,-1,8,neural,0,0.8079426884651184,0.1028645858168602,0,0,24,0
+rule 41,3,natural,-1,8,neural,0,0.9381510615348816,0.05078125,0,0,24,0
+rule 42,0,natural,-1,4,neural,1,1.0,0.0,1,0,24,24
+rule 42,1,natural,-1,6,neural,1,1.0,0.0,1,0,24,24
+rule 42,2,natural,-1,4,neural,1,1.0,0.0,1,0,24,24
+rule 42,3,natural,-1,8,neural,1,1.0,0.0,1,0,24,24
+rule 52,0,natural,-1,6,neural,1,1.0,0.0,1,0,24,24
+rule 52,1,natural,-1,6,neural,1,1.0,0.0,1,0,24,24
+rule 52,2,natural,-1,6,neural,1,1.0,0.0,1,0,24,24
+rule 52,3,natural,-1,6,neural,1,1.0,0.0,1,0,24,24
+rule 58,0,natural,-1,5,neural,1,1.0,0.0,1,0,24,24
+rule 58,1,natural,-1,8,neural,1,1.0,0.0,1,0,24,24
+rule 58,2,natural,-1,8,neural,0,0.9026692509651184,0.0823567733168602,0,0,24,1
+rule 58,3,natural,-1,5,neural,0,0.5081380009651184,0.0035807292442768812,0,0,24,0
+rule 64,0,natural,-1,7,neural,1,1.0,0.0,1,0,24,24
+rule 64,1,natural,-1,4,neural,1,1.0,0.0,1,0,24,24
+rule 64,2,natural,-1,8,neural,1,1.0,0.0,1,0,24,24
+rule 64,3,natural,-1,4,neural,1,1.0,0.0,1,0,24,24
+rule 68,0,natural,-1,8,neural,1,1.0,0.0,1,0,24,24
+rule 68,1,natural,-1,4,neural,1,1.0,0.0,1,0,24,24
+rule 68,2,natural,-1,4,neural,1,1.0,0.0,1,0,24,24
+rule 68,3,natural,-1,4,neural,1,1.0,0.0,1,0,24,24
+rule 70,0,natural,-1,8,neural,0,0.9921875,0.0078125,0,0,24,0
+rule 70,1,natural,-1,2,neural,1,1.0,0.0,1,0,24,24
+rule 70,2,natural,-1,7,neural,0,0.9986979365348816,0.0006510416860692203,0,0,24,0
+rule 70,3,natural,-1,7,neural,0,0.9964192509651184,0.0016276041278615594,0,0,24,0
+rule 82,0,natural,-1,5,neural,0,0.8736979365348816,0.06640625,0,0,24,1
+rule 82,1,natural,-1,8,neural,0,0.5777994990348816,0.0758463516831398,0,0,24,0
+rule 82,2,natural,-1,8,neural,0,0.6129557490348816,0.1826171875,0,0,24,0
+rule 82,3,natural,-1,8,neural,0,0.5891926884651184,0.1184895858168602,0,0,24,0
+rule 6,0,natural,-1,6,lookup,1,1.0,0.0,1,0,0,24
+rule 6,1,natural,-1,6,lookup,1,1.0,0.0,1,0,0,24
+rule 6,2,natural,-1,7,lookup,1,1.0,0.0,1,0,0,24
+rule 6,3,natural,-1,6,lookup,1,1.0,0.0,1,0,0,24
+rule 14,0,natural,-1,7,lookup,1,1.0,0.0,1,0,0,24
+rule 14,1,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 14,2,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 14,3,natural,-1,7,lookup,1,1.0,0.0,1,0,0,24
+rule 15,0,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 15,1,natural,-1,6,lookup,1,1.0,0.0,1,0,0,24
+rule 15,2,natural,-1,6,lookup,1,1.0,0.0,1,0,0,24
+rule 15,3,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 19,0,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 19,1,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 19,2,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 19,3,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 22,0,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 22,1,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 22,2,natural,-1,7,lookup,1,1.0,0.0,0,0,0,24
+rule 22,3,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 25,0,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 25,1,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 25,2,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 25,3,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 32,0,natural,-1,4,lookup,1,1.0,0.0,1,0,0,24
+rule 32,1,natural,-1,6,lookup,1,1.0,0.0,1,0,0,24
+rule 32,2,natural,-1,4,lookup,1,1.0,0.0,1,0,0,24
+rule 32,3,natural,-1,4,lookup,1,1.0,0.0,1,0,0,24
+rule 37,0,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 37,1,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 37,2,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 37,3,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 41,0,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 41,1,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 41,2,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 41,3,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 42,0,natural,-1,4,lookup,1,1.0,0.0,1,0,0,24
+rule 42,1,natural,-1,6,lookup,1,1.0,0.0,1,0,0,24
+rule 42,2,natural,-1,4,lookup,1,1.0,0.0,1,0,0,24
+rule 42,3,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 52,0,natural,-1,6,lookup,1,1.0,0.0,1,0,0,24
+rule 52,1,natural,-1,6,lookup,1,1.0,0.0,1,0,0,24
+rule 52,2,natural,-1,6,lookup,1,1.0,0.0,1,0,0,24
+rule 52,3,natural,-1,6,lookup,1,1.0,0.0,1,0,0,24
+rule 58,0,natural,-1,5,lookup,1,1.0,0.0,1,0,0,24
+rule 58,1,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 58,2,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 58,3,natural,-1,5,lookup,0,0.4557291567325592,0.0703125,0,0,0,0
+rule 64,0,natural,-1,7,lookup,1,1.0,0.0,1,0,0,24
+rule 64,1,natural,-1,4,lookup,1,1.0,0.0,1,0,0,24
+rule 64,2,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 64,3,natural,-1,4,lookup,1,1.0,0.0,1,0,0,24
+rule 68,0,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 68,1,natural,-1,4,lookup,1,1.0,0.0,1,0,0,24
+rule 68,2,natural,-1,4,lookup,1,1.0,0.0,1,0,0,24
+rule 68,3,natural,-1,4,lookup,1,1.0,0.0,1,0,0,24
+rule 70,0,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 70,1,natural,-1,2,lookup,1,1.0,0.0,1,0,0,24
+rule 70,2,natural,-1,7,lookup,1,1.0,0.0,0,0,0,24
+rule 70,3,natural,-1,7,lookup,1,1.0,0.0,0,0,0,24
+rule 82,0,natural,-1,5,lookup,0,0.8977864384651184,0.017578125,0,0,0,3
+rule 82,1,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 82,2,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 82,3,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 6,0,natural,-1,6,constrained,1,1.0,0.0,1,0,0,24
+rule 6,1,natural,-1,6,constrained,1,1.0,0.0,1,0,0,24
+rule 6,2,natural,-1,7,constrained,1,1.0,0.0,1,0,0,24
+rule 6,3,natural,-1,6,constrained,1,1.0,0.0,1,0,0,24
+rule 14,0,natural,-1,7,constrained,1,1.0,0.0,1,0,0,24
+rule 14,1,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 14,2,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 14,3,natural,-1,7,constrained,1,1.0,0.0,1,0,0,24
+rule 15,0,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 15,1,natural,-1,6,constrained,1,1.0,0.0,1,0,0,24
+rule 15,2,natural,-1,6,constrained,1,1.0,0.0,1,0,0,24
+rule 15,3,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 19,0,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 19,1,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 19,2,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 19,3,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 22,0,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 22,1,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 22,2,natural,-1,7,constrained,0,0.9375,0.0625,0,0,12,0
+rule 22,3,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 25,0,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 25,1,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 25,2,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 25,3,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 32,0,natural,-1,4,constrained,1,1.0,0.0,1,0,0,24
+rule 32,1,natural,-1,6,constrained,1,1.0,0.0,1,0,0,24
+rule 32,2,natural,-1,4,constrained,1,1.0,0.0,1,0,0,24
+rule 32,3,natural,-1,4,constrained,1,1.0,0.0,1,0,0,24
+rule 37,0,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 37,1,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 37,2,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 37,3,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 41,0,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 41,1,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 41,2,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 41,3,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 42,0,natural,-1,4,constrained,1,1.0,0.0,1,0,0,24
+rule 42,1,natural,-1,6,constrained,1,1.0,0.0,1,0,0,24
+rule 42,2,natural,-1,4,constrained,1,1.0,0.0,1,0,0,24
+rule 42,3,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 52,0,natural,-1,6,constrained,1,1.0,0.0,1,0,0,24
+rule 52,1,natural,-1,6,constrained,1,1.0,0.0,1,0,0,24
+rule 52,2,natural,-1,6,constrained,1,1.0,0.0,1,0,0,24
+rule 52,3,natural,-1,6,constrained,1,1.0,0.0,1,0,0,24
+rule 58,0,natural,-1,5,constrained,1,1.0,0.0,1,0,0,24
+rule 58,1,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 58,2,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 58,3,natural,-1,5,constrained,0,0.5078125,0.0,0,0,24,0
+rule 64,0,natural,-1,7,constrained,1,1.0,0.0,1,0,0,24
+rule 64,1,natural,-1,4,constrained,1,1.0,0.0,1,0,0,24
+rule 64,2,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 64,3,natural,-1,4,constrained,1,1.0,0.0,1,0,0,24
+rule 68,0,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 68,1,natural,-1,4,constrained,1,1.0,0.0,1,0,0,24
+rule 68,2,natural,-1,4,constrained,1,1.0,0.0,1,0,0,24
+rule 68,3,natural,-1,4,constrained,1,1.0,0.0,1,0,0,24
+rule 70,0,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 70,1,natural,-1,2,constrained,1,1.0,0.0,1,0,0,24
+rule 70,2,natural,-1,7,constrained,0,0.9986979365348816,0.0006510416860692203,0,0,24,0
+rule 70,3,natural,-1,7,constrained,0,0.9986979365348816,0.0006510416860692203,0,0,24,0
+rule 82,0,natural,-1,5,constrained,0,0.9462890625,0.0439453125,0,0,21,3
+rule 82,1,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 82,2,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 82,3,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 6,0,natural,-1,6,random 1,1,1.0,0.0,1,1,0,24
+rule 6,1,natural,-1,6,random 1,1,1.0,0.0,1,1,0,24
+rule 6,2,natural,-1,7,random 1,1,1.0,0.0,1,1,0,24
+rule 6,3,natural,-1,6,random 1,1,1.0,0.0,1,1,0,24
+rule 14,0,natural,-1,7,random 1,1,1.0,0.0,1,1,0,24
+rule 14,1,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 14,2,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 14,3,natural,-1,7,random 1,1,1.0,0.0,1,1,0,24
+rule 15,0,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 15,1,natural,-1,6,random 1,1,1.0,0.0,1,1,0,24
+rule 15,2,natural,-1,6,random 1,1,1.0,0.0,1,1,0,24
+rule 15,3,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 19,0,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 19,1,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 19,2,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 19,3,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 22,0,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 22,1,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 22,2,natural,-1,7,random 1,0,0.94140625,0.0377604179084301,0,1,5,0
+rule 22,3,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 25,0,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 25,1,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 25,2,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 25,3,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 32,0,natural,-1,4,random 1,1,1.0,0.0,1,1,0,24
+rule 32,1,natural,-1,6,random 1,1,1.0,0.0,1,1,0,24
+rule 32,2,natural,-1,4,random 1,1,1.0,0.0,1,1,0,24
+rule 32,3,natural,-1,4,random 1,1,1.0,0.0,1,1,0,24
+rule 37,0,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 37,1,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 37,2,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 37,3,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 41,0,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 41,1,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 41,2,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 41,3,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 42,0,natural,-1,4,random 1,1,1.0,0.0,1,1,0,24
+rule 42,1,natural,-1,6,random 1,1,1.0,0.0,1,1,0,24
+rule 42,2,natural,-1,4,random 1,1,1.0,0.0,1,1,0,24
+rule 42,3,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 52,0,natural,-1,6,random 1,1,1.0,0.0,1,1,0,24
+rule 52,1,natural,-1,6,random 1,1,1.0,0.0,1,1,0,24
+rule 52,2,natural,-1,6,random 1,1,1.0,0.0,1,1,0,24
+rule 52,3,natural,-1,6,random 1,1,1.0,0.0,1,1,0,24
+rule 58,0,natural,-1,5,random 1,1,1.0,0.0,1,1,0,24
+rule 58,1,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 58,2,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 58,3,natural,-1,5,random 1,0,0.6888020634651184,0.0,0,1,8,0
+rule 64,0,natural,-1,7,random 1,1,1.0,0.0,1,1,0,24
+rule 64,1,natural,-1,4,random 1,1,1.0,0.0,1,1,0,24
+rule 64,2,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 64,3,natural,-1,4,random 1,1,1.0,0.0,1,1,0,24
+rule 68,0,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 68,1,natural,-1,4,random 1,1,1.0,0.0,1,1,0,24
+rule 68,2,natural,-1,4,random 1,1,1.0,0.0,1,1,0,24
+rule 68,3,natural,-1,4,random 1,1,1.0,0.0,1,1,0,24
+rule 70,0,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 70,1,natural,-1,2,random 1,1,1.0,0.0,1,1,0,24
+rule 70,2,natural,-1,7,random 1,0,0.9986979365348816,0.0006510416860692203,0,1,13,0
+rule 70,3,natural,-1,7,random 1,0,0.9986979365348816,0.0006510416860692203,0,1,13,0
+rule 82,0,natural,-1,5,random 1,0,0.9518229365348816,0.0423177070915699,0,1,16,3
+rule 82,1,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 82,2,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 82,3,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 6,0,natural,-1,6,active 1,1,1.0,0.0,1,0,0,24
+rule 6,1,natural,-1,6,active 1,1,1.0,0.0,1,0,0,24
+rule 6,2,natural,-1,7,active 1,1,1.0,0.0,1,0,0,24
+rule 6,3,natural,-1,6,active 1,1,1.0,0.0,1,0,0,24
+rule 14,0,natural,-1,7,active 1,1,1.0,0.0,1,0,0,24
+rule 14,1,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 14,2,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 14,3,natural,-1,7,active 1,1,1.0,0.0,1,0,0,24
+rule 15,0,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 15,1,natural,-1,6,active 1,1,1.0,0.0,1,0,0,24
+rule 15,2,natural,-1,6,active 1,1,1.0,0.0,1,0,0,24
+rule 15,3,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 19,0,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 19,1,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 19,2,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 19,3,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 22,0,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 22,1,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 22,2,natural,-1,7,active 1,1,1.0,0.0,1,1,0,24
+rule 22,3,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 25,0,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 25,1,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 25,2,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 25,3,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 32,0,natural,-1,4,active 1,1,1.0,0.0,1,0,0,24
+rule 32,1,natural,-1,6,active 1,1,1.0,0.0,1,0,0,24
+rule 32,2,natural,-1,4,active 1,1,1.0,0.0,1,0,0,24
+rule 32,3,natural,-1,4,active 1,1,1.0,0.0,1,0,0,24
+rule 37,0,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 37,1,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 37,2,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 37,3,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 41,0,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 41,1,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 41,2,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 41,3,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 42,0,natural,-1,4,active 1,1,1.0,0.0,1,0,0,24
+rule 42,1,natural,-1,6,active 1,1,1.0,0.0,1,0,0,24
+rule 42,2,natural,-1,4,active 1,1,1.0,0.0,1,0,0,24
+rule 42,3,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 52,0,natural,-1,6,active 1,1,1.0,0.0,1,0,0,24
+rule 52,1,natural,-1,6,active 1,1,1.0,0.0,1,0,0,24
+rule 52,2,natural,-1,6,active 1,1,1.0,0.0,1,0,0,24
+rule 52,3,natural,-1,6,active 1,1,1.0,0.0,1,0,0,24
+rule 58,0,natural,-1,5,active 1,1,1.0,0.0,1,0,0,24
+rule 58,1,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 58,2,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 58,3,natural,-1,5,active 1,1,1.0,0.0,1,1,0,24
+rule 64,0,natural,-1,7,active 1,1,1.0,0.0,1,0,0,24
+rule 64,1,natural,-1,4,active 1,1,1.0,0.0,1,0,0,24
+rule 64,2,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 64,3,natural,-1,4,active 1,1,1.0,0.0,1,0,0,24
+rule 68,0,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 68,1,natural,-1,4,active 1,1,1.0,0.0,1,0,0,24
+rule 68,2,natural,-1,4,active 1,1,1.0,0.0,1,0,0,24
+rule 68,3,natural,-1,4,active 1,1,1.0,0.0,1,0,0,24
+rule 70,0,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 70,1,natural,-1,2,active 1,1,1.0,0.0,1,0,0,24
+rule 70,2,natural,-1,7,active 1,1,1.0,0.0,1,1,0,24
+rule 70,3,natural,-1,7,active 1,1,1.0,0.0,1,1,0,24
+rule 82,0,natural,-1,5,active 1,1,1.0,0.0,1,1,0,24
+rule 82,1,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 82,2,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 82,3,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 6,0,natural,-1,6,random 2,1,1.0,0.0,1,2,0,24
+rule 6,1,natural,-1,6,random 2,1,1.0,0.0,1,2,0,24
+rule 6,2,natural,-1,7,random 2,1,1.0,0.0,1,2,0,24
+rule 6,3,natural,-1,6,random 2,1,1.0,0.0,1,2,0,24
+rule 14,0,natural,-1,7,random 2,1,1.0,0.0,1,2,0,24
+rule 14,1,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 14,2,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 14,3,natural,-1,7,random 2,1,1.0,0.0,1,2,0,24
+rule 15,0,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 15,1,natural,-1,6,random 2,1,1.0,0.0,1,2,0,24
+rule 15,2,natural,-1,6,random 2,1,1.0,0.0,1,2,0,24
+rule 15,3,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 19,0,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 19,1,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 19,2,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 19,3,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 22,0,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 22,1,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 22,2,natural,-1,7,random 2,0,0.94140625,0.0377604179084301,0,2,5,0
+rule 22,3,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 25,0,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 25,1,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 25,2,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 25,3,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 32,0,natural,-1,4,random 2,1,1.0,0.0,1,2,0,24
+rule 32,1,natural,-1,6,random 2,1,1.0,0.0,1,2,0,24
+rule 32,2,natural,-1,4,random 2,1,1.0,0.0,1,2,0,24
+rule 32,3,natural,-1,4,random 2,1,1.0,0.0,1,2,0,24
+rule 37,0,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 37,1,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 37,2,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 37,3,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 41,0,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 41,1,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 41,2,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 41,3,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 42,0,natural,-1,4,random 2,1,1.0,0.0,1,2,0,24
+rule 42,1,natural,-1,6,random 2,1,1.0,0.0,1,2,0,24
+rule 42,2,natural,-1,4,random 2,1,1.0,0.0,1,2,0,24
+rule 42,3,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 52,0,natural,-1,6,random 2,1,1.0,0.0,1,2,0,24
+rule 52,1,natural,-1,6,random 2,1,1.0,0.0,1,2,0,24
+rule 52,2,natural,-1,6,random 2,1,1.0,0.0,1,2,0,24
+rule 52,3,natural,-1,6,random 2,1,1.0,0.0,1,2,0,24
+rule 58,0,natural,-1,5,random 2,1,1.0,0.0,1,2,0,24
+rule 58,1,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 58,2,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 58,3,natural,-1,5,random 2,0,0.6888020634651184,0.0,0,2,8,0
+rule 64,0,natural,-1,7,random 2,1,1.0,0.0,1,2,0,24
+rule 64,1,natural,-1,4,random 2,1,1.0,0.0,1,2,0,24
+rule 64,2,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 64,3,natural,-1,4,random 2,1,1.0,0.0,1,2,0,24
+rule 68,0,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 68,1,natural,-1,4,random 2,1,1.0,0.0,1,2,0,24
+rule 68,2,natural,-1,4,random 2,1,1.0,0.0,1,2,0,24
+rule 68,3,natural,-1,4,random 2,1,1.0,0.0,1,2,0,24
+rule 70,0,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 70,1,natural,-1,2,random 2,1,1.0,0.0,1,2,0,24
+rule 70,2,natural,-1,7,random 2,0,0.9986979365348816,0.0006510416860692203,0,2,4,0
+rule 70,3,natural,-1,7,random 2,0,0.9986979365348816,0.0006510416860692203,0,2,7,0
+rule 82,0,natural,-1,5,random 2,0,0.9518229365348816,0.0423177070915699,0,2,16,3
+rule 82,1,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 82,2,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 82,3,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 6,0,natural,-1,6,active 2,1,1.0,0.0,1,0,0,24
+rule 6,1,natural,-1,6,active 2,1,1.0,0.0,1,0,0,24
+rule 6,2,natural,-1,7,active 2,1,1.0,0.0,1,0,0,24
+rule 6,3,natural,-1,6,active 2,1,1.0,0.0,1,0,0,24
+rule 14,0,natural,-1,7,active 2,1,1.0,0.0,1,0,0,24
+rule 14,1,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 14,2,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 14,3,natural,-1,7,active 2,1,1.0,0.0,1,0,0,24
+rule 15,0,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 15,1,natural,-1,6,active 2,1,1.0,0.0,1,0,0,24
+rule 15,2,natural,-1,6,active 2,1,1.0,0.0,1,0,0,24
+rule 15,3,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 19,0,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 19,1,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 19,2,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 19,3,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 22,0,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 22,1,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 22,2,natural,-1,7,active 2,1,1.0,0.0,1,1,0,24
+rule 22,3,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 25,0,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 25,1,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 25,2,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 25,3,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 32,0,natural,-1,4,active 2,1,1.0,0.0,1,0,0,24
+rule 32,1,natural,-1,6,active 2,1,1.0,0.0,1,0,0,24
+rule 32,2,natural,-1,4,active 2,1,1.0,0.0,1,0,0,24
+rule 32,3,natural,-1,4,active 2,1,1.0,0.0,1,0,0,24
+rule 37,0,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 37,1,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 37,2,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 37,3,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 41,0,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 41,1,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 41,2,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 41,3,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 42,0,natural,-1,4,active 2,1,1.0,0.0,1,0,0,24
+rule 42,1,natural,-1,6,active 2,1,1.0,0.0,1,0,0,24
+rule 42,2,natural,-1,4,active 2,1,1.0,0.0,1,0,0,24
+rule 42,3,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 52,0,natural,-1,6,active 2,1,1.0,0.0,1,0,0,24
+rule 52,1,natural,-1,6,active 2,1,1.0,0.0,1,0,0,24
+rule 52,2,natural,-1,6,active 2,1,1.0,0.0,1,0,0,24
+rule 52,3,natural,-1,6,active 2,1,1.0,0.0,1,0,0,24
+rule 58,0,natural,-1,5,active 2,1,1.0,0.0,1,0,0,24
+rule 58,1,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 58,2,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 58,3,natural,-1,5,active 2,1,1.0,0.0,1,1,0,24
+rule 64,0,natural,-1,7,active 2,1,1.0,0.0,1,0,0,24
+rule 64,1,natural,-1,4,active 2,1,1.0,0.0,1,0,0,24
+rule 64,2,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 64,3,natural,-1,4,active 2,1,1.0,0.0,1,0,0,24
+rule 68,0,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 68,1,natural,-1,4,active 2,1,1.0,0.0,1,0,0,24
+rule 68,2,natural,-1,4,active 2,1,1.0,0.0,1,0,0,24
+rule 68,3,natural,-1,4,active 2,1,1.0,0.0,1,0,0,24
+rule 70,0,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 70,1,natural,-1,2,active 2,1,1.0,0.0,1,0,0,24
+rule 70,2,natural,-1,7,active 2,1,1.0,0.0,1,1,0,24
+rule 70,3,natural,-1,7,active 2,1,1.0,0.0,1,1,0,24
+rule 82,0,natural,-1,5,active 2,1,1.0,0.0,1,1,0,24
+rule 82,1,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 82,2,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 82,3,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 6,0,natural,-1,6,random 4,1,1.0,0.0,1,4,0,24
+rule 6,1,natural,-1,6,random 4,1,1.0,0.0,1,4,0,24
+rule 6,2,natural,-1,7,random 4,1,1.0,0.0,1,4,0,24
+rule 6,3,natural,-1,6,random 4,1,1.0,0.0,1,4,0,24
+rule 14,0,natural,-1,7,random 4,1,1.0,0.0,1,4,0,24
+rule 14,1,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 14,2,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 14,3,natural,-1,7,random 4,1,1.0,0.0,1,4,0,24
+rule 15,0,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 15,1,natural,-1,6,random 4,1,1.0,0.0,1,4,0,24
+rule 15,2,natural,-1,6,random 4,1,1.0,0.0,1,4,0,24
+rule 15,3,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 19,0,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 19,1,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 19,2,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 19,3,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 22,0,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 22,1,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 22,2,natural,-1,7,random 4,1,1.0,0.0,1,4,0,24
+rule 22,3,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 25,0,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 25,1,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 25,2,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 25,3,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 32,0,natural,-1,4,random 4,1,1.0,0.0,1,4,0,24
+rule 32,1,natural,-1,6,random 4,1,1.0,0.0,1,4,0,24
+rule 32,2,natural,-1,4,random 4,1,1.0,0.0,1,4,0,24
+rule 32,3,natural,-1,4,random 4,1,1.0,0.0,1,4,0,24
+rule 37,0,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 37,1,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 37,2,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 37,3,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 41,0,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 41,1,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 41,2,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 41,3,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 42,0,natural,-1,4,random 4,1,1.0,0.0,1,4,0,24
+rule 42,1,natural,-1,6,random 4,1,1.0,0.0,1,4,0,24
+rule 42,2,natural,-1,4,random 4,1,1.0,0.0,1,4,0,24
+rule 42,3,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 52,0,natural,-1,6,random 4,1,1.0,0.0,1,4,0,24
+rule 52,1,natural,-1,6,random 4,1,1.0,0.0,1,4,0,24
+rule 52,2,natural,-1,6,random 4,1,1.0,0.0,1,4,0,24
+rule 52,3,natural,-1,6,random 4,1,1.0,0.0,1,4,0,24
+rule 58,0,natural,-1,5,random 4,1,1.0,0.0,1,4,0,24
+rule 58,1,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 58,2,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 58,3,natural,-1,5,random 4,0,0.8216145634651184,0.0,0,4,7,0
+rule 64,0,natural,-1,7,random 4,1,1.0,0.0,1,4,0,24
+rule 64,1,natural,-1,4,random 4,1,1.0,0.0,1,4,0,24
+rule 64,2,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 64,3,natural,-1,4,random 4,1,1.0,0.0,1,4,0,24
+rule 68,0,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 68,1,natural,-1,4,random 4,1,1.0,0.0,1,4,0,24
+rule 68,2,natural,-1,4,random 4,1,1.0,0.0,1,4,0,24
+rule 68,3,natural,-1,4,random 4,1,1.0,0.0,1,4,0,24
+rule 70,0,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 70,1,natural,-1,2,random 4,1,1.0,0.0,1,4,0,24
+rule 70,2,natural,-1,7,random 4,0,0.9986979365348816,0.0006510416860692203,0,4,4,0
+rule 70,3,natural,-1,7,random 4,0,0.9986979365348816,0.0006510416860692203,0,4,6,0
+rule 82,0,natural,-1,5,random 4,0,0.9501953125,0.0224609375,0,4,1,3
+rule 82,1,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 82,2,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 82,3,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 6,0,natural,-1,6,active 4,1,1.0,0.0,1,0,0,24
+rule 6,1,natural,-1,6,active 4,1,1.0,0.0,1,0,0,24
+rule 6,2,natural,-1,7,active 4,1,1.0,0.0,1,0,0,24
+rule 6,3,natural,-1,6,active 4,1,1.0,0.0,1,0,0,24
+rule 14,0,natural,-1,7,active 4,1,1.0,0.0,1,0,0,24
+rule 14,1,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 14,2,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 14,3,natural,-1,7,active 4,1,1.0,0.0,1,0,0,24
+rule 15,0,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 15,1,natural,-1,6,active 4,1,1.0,0.0,1,0,0,24
+rule 15,2,natural,-1,6,active 4,1,1.0,0.0,1,0,0,24
+rule 15,3,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 19,0,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 19,1,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 19,2,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 19,3,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 22,0,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 22,1,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 22,2,natural,-1,7,active 4,1,1.0,0.0,1,1,0,24
+rule 22,3,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 25,0,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 25,1,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 25,2,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 25,3,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 32,0,natural,-1,4,active 4,1,1.0,0.0,1,0,0,24
+rule 32,1,natural,-1,6,active 4,1,1.0,0.0,1,0,0,24
+rule 32,2,natural,-1,4,active 4,1,1.0,0.0,1,0,0,24
+rule 32,3,natural,-1,4,active 4,1,1.0,0.0,1,0,0,24
+rule 37,0,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 37,1,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 37,2,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 37,3,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 41,0,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 41,1,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 41,2,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 41,3,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 42,0,natural,-1,4,active 4,1,1.0,0.0,1,0,0,24
+rule 42,1,natural,-1,6,active 4,1,1.0,0.0,1,0,0,24
+rule 42,2,natural,-1,4,active 4,1,1.0,0.0,1,0,0,24
+rule 42,3,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 52,0,natural,-1,6,active 4,1,1.0,0.0,1,0,0,24
+rule 52,1,natural,-1,6,active 4,1,1.0,0.0,1,0,0,24
+rule 52,2,natural,-1,6,active 4,1,1.0,0.0,1,0,0,24
+rule 52,3,natural,-1,6,active 4,1,1.0,0.0,1,0,0,24
+rule 58,0,natural,-1,5,active 4,1,1.0,0.0,1,0,0,24
+rule 58,1,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 58,2,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 58,3,natural,-1,5,active 4,1,1.0,0.0,1,1,0,24
+rule 64,0,natural,-1,7,active 4,1,1.0,0.0,1,0,0,24
+rule 64,1,natural,-1,4,active 4,1,1.0,0.0,1,0,0,24
+rule 64,2,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 64,3,natural,-1,4,active 4,1,1.0,0.0,1,0,0,24
+rule 68,0,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 68,1,natural,-1,4,active 4,1,1.0,0.0,1,0,0,24
+rule 68,2,natural,-1,4,active 4,1,1.0,0.0,1,0,0,24
+rule 68,3,natural,-1,4,active 4,1,1.0,0.0,1,0,0,24
+rule 70,0,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 70,1,natural,-1,2,active 4,1,1.0,0.0,1,0,0,24
+rule 70,2,natural,-1,7,active 4,1,1.0,0.0,1,1,0,24
+rule 70,3,natural,-1,7,active 4,1,1.0,0.0,1,1,0,24
+rule 82,0,natural,-1,5,active 4,1,1.0,0.0,1,1,0,24
+rule 82,1,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 82,2,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 82,3,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 6,0,flip,114,6,neural,0,0.98046875,0.00390625,0,0,24,0
+rule 6,1,flip,62,6,neural,0,0.98046875,0.00390625,0,0,24,0
+rule 6,2,flip,112,7,neural,0,0.8974609375,0.0693359375,0,0,24,0
+rule 6,3,flip,93,6,neural,0,0.99609375,0.00390625,0,0,24,0
+rule 14,0,flip,98,7,neural,0,0.9697265625,0.015299479477107525,0,0,24,0
+rule 14,1,flip,47,8,neural,0,0.8821614384651184,0.0234375,0,0,24,0
+rule 14,2,flip,62,8,neural,0,0.7734375,0.0553385429084301,0,0,24,0
+rule 14,3,flip,77,7,neural,0,0.9768880009651184,0.013997395522892475,0,0,24,0
+rule 15,0,flip,11,8,neural,0,0.6295573115348816,0.015625,0,0,24,0
+rule 15,1,flip,27,6,neural,0,0.9427083134651184,0.0234375,0,0,24,0
+rule 15,2,flip,43,6,neural,0,0.94140625,0.0234375,0,0,24,0
+rule 15,3,flip,92,8,neural,0,0.7578125,0.2421875,0,0,24,0
+rule 19,0,flip,42,8,neural,0,0.958984375,0.010416666977107525,0,0,24,0
+rule 19,1,flip,16,8,neural,0,0.99609375,0.00390625,0,0,24,1
+rule 19,2,flip,39,8,neural,1,1.0,0.0,1,0,24,24
+rule 19,3,flip,48,8,neural,1,1.0,0.0,1,0,24,24
+rule 22,0,flip,84,8,neural,0,0.5911458134651184,0.0696614608168602,0,0,24,0
+rule 22,1,flip,56,8,neural,0,0.5719401240348816,0.0498046875,0,0,24,0
+rule 22,2,flip,86,7,neural,0,0.8850911259651184,0.0634765625,0,0,24,0
+rule 22,3,flip,83,8,neural,0,0.6975911259651184,0.0478515625,0,0,24,0
+rule 25,0,flip,63,8,neural,0,0.5237630009651184,0.1279296875,0,0,24,0
+rule 25,1,flip,74,8,neural,0,0.712890625,0.1243489608168602,0,0,24,0
+rule 25,2,flip,56,8,neural,0,0.8841145634651184,0.0234375,0,0,24,0
+rule 25,3,flip,120,8,neural,0,0.7034505009651184,0.1240234375,0,0,24,0
+rule 32,0,flip,97,4,neural,0,0.9996744990348816,0.00032552084303461015,0,0,24,1
+rule 32,1,flip,73,6,neural,0,0.9921875,0.0078125,0,0,24,0
+rule 32,2,flip,73,4,neural,0,0.9921875,0.0078125,0,0,24,0
+rule 32,3,flip,106,4,neural,0,0.9921875,0.0078125,0,0,24,0
+rule 37,0,flip,123,8,neural,0,0.9195963740348816,0.0263671875,0,0,24,0
+rule 37,1,flip,69,8,neural,0,0.5078125,0.1126302108168602,0,0,24,0
+rule 37,2,flip,99,8,neural,0,0.9453125,0.0546875,0,0,24,0
+rule 37,3,flip,87,8,neural,0,0.5485026240348816,0.0660807266831398,0,0,24,0
+rule 41,0,flip,75,8,neural,0,0.5667317509651184,0.0550130195915699,0,0,24,0
+rule 41,1,flip,42,8,neural,0,0.6555989384651184,0.1588541716337204,0,0,24,0
+rule 41,2,flip,118,8,neural,0,0.7718098759651184,0.0712890625,0,0,24,0
+rule 41,3,flip,22,8,neural,0,0.90234375,0.0416666679084301,0,0,24,0
+rule 42,0,flip,26,4,neural,0,0.9847005009651184,0.015299479477107525,0,0,24,0
+rule 42,1,flip,57,6,neural,0,0.9733073115348816,0.011067708022892475,0,0,24,0
+rule 42,2,flip,120,4,neural,0,0.984375,0.0,0,0,24,0
+rule 42,3,flip,108,8,neural,0,0.9680989384651184,0.011067708022892475,0,0,24,0
+rule 52,0,flip,36,6,neural,0,0.99609375,0.00390625,0,0,24,0
+rule 52,1,flip,5,6,neural,0,0.99609375,0.00390625,0,0,24,1
+rule 52,2,flip,64,6,neural,0,0.99609375,0.00390625,0,0,24,0
+rule 52,3,flip,5,6,neural,0,0.98828125,0.01171875,0,0,24,0
+rule 58,0,flip,49,5,neural,0,0.90234375,0.09765625,0,0,24,0
+rule 58,1,flip,21,8,neural,0,0.9069010615348816,0.0735677108168602,0,0,24,1
+rule 58,2,flip,104,8,neural,0,0.8040364384651184,0.014322916977107525,0,0,24,0
+rule 58,3,flip,87,5,neural,0,0.5133463740348816,0.0166015625,0,0,24,0
+rule 64,0,flip,24,7,neural,0,0.9921875,0.0078125,0,0,24,0
+rule 64,1,flip,124,4,neural,0,0.9921875,0.0078125,0,0,24,0
+rule 64,2,flip,78,8,neural,0,0.9996744990348816,0.00032552084303461015,0,0,24,1
+rule 64,3,flip,89,4,neural,0,0.9921875,0.0078125,0,0,24,0
+rule 68,0,flip,71,8,neural,0,0.9847005009651184,0.00032552084303461015,0,0,24,0
+rule 68,1,flip,50,4,neural,0,0.9879557490348816,0.0035807292442768812,0,0,24,0
+rule 68,2,flip,87,4,neural,0,0.984375,0.0,0,0,24,0
+rule 68,3,flip,47,4,neural,1,1.0,0.0,0,0,24,24
+rule 70,0,flip,101,8,neural,0,0.9912109375,0.0074869790114462376,0,0,24,0
+rule 70,1,flip,124,2,neural,0,0.9993489384651184,0.0,0,0,24,0
+rule 70,2,flip,69,7,neural,0,0.9322916865348816,0.0501302070915699,0,0,24,0
+rule 70,3,flip,117,7,neural,0,0.9244791865348816,0.0462239570915699,0,0,24,0
+rule 82,0,flip,98,5,neural,0,0.8597005009651184,0.0999348983168602,0,0,24,0
+rule 82,1,flip,105,8,neural,0,0.6025390625,0.1500651091337204,0,0,24,0
+rule 82,2,flip,64,8,neural,0,0.6370442509651184,0.2067057341337204,0,0,24,0
+rule 82,3,flip,59,8,neural,0,0.5869140625,0.1227213516831398,0,0,24,0
+rule 6,0,flip,114,6,lookup,1,1.0,0.0,1,0,0,24
+rule 6,1,flip,62,6,lookup,1,1.0,0.0,1,0,0,24
+rule 6,2,flip,112,7,lookup,1,1.0,0.0,1,0,0,24
+rule 6,3,flip,93,6,lookup,1,1.0,0.0,1,0,0,24
+rule 14,0,flip,98,7,lookup,1,1.0,0.0,1,0,0,24
+rule 14,1,flip,47,8,lookup,1,1.0,0.0,1,0,0,24
+rule 14,2,flip,62,8,lookup,1,1.0,0.0,1,0,0,24
+rule 14,3,flip,77,7,lookup,1,1.0,0.0,1,0,0,24
+rule 15,0,flip,11,8,lookup,1,1.0,0.0,1,0,0,24
+rule 15,1,flip,27,6,lookup,0,0.9925130009651184,0.0074869790114462376,0,0,0,1
+rule 15,2,flip,43,6,lookup,0,0.9925130009651184,0.0074869790114462376,0,0,0,1
+rule 15,3,flip,92,8,lookup,1,1.0,0.0,1,0,0,24
+rule 19,0,flip,42,8,lookup,1,1.0,0.0,1,0,0,24
+rule 19,1,flip,16,8,lookup,1,1.0,0.0,1,0,0,24
+rule 19,2,flip,39,8,lookup,1,1.0,0.0,1,0,0,24
+rule 19,3,flip,48,8,lookup,1,1.0,0.0,1,0,0,24
+rule 22,0,flip,84,8,lookup,1,1.0,0.0,1,0,0,24
+rule 22,1,flip,56,8,lookup,1,1.0,0.0,1,0,0,24
+rule 22,2,flip,86,7,lookup,1,1.0,0.0,0,0,0,24
+rule 22,3,flip,83,8,lookup,1,1.0,0.0,1,0,0,24
+rule 25,0,flip,63,8,lookup,1,1.0,0.0,1,0,0,24
+rule 25,1,flip,74,8,lookup,1,1.0,0.0,1,0,0,24
+rule 25,2,flip,56,8,lookup,1,1.0,0.0,1,0,0,24
+rule 25,3,flip,120,8,lookup,1,1.0,0.0,1,0,0,24
+rule 32,0,flip,97,4,lookup,1,1.0,0.0,1,0,0,24
+rule 32,1,flip,73,6,lookup,1,1.0,0.0,0,0,0,24
+rule 32,2,flip,73,4,lookup,1,1.0,0.0,1,0,0,24
+rule 32,3,flip,106,4,lookup,1,1.0,0.0,1,0,0,24
+rule 37,0,flip,123,8,lookup,1,1.0,0.0,1,0,0,24
+rule 37,1,flip,69,8,lookup,1,1.0,0.0,1,0,0,24
+rule 37,2,flip,99,8,lookup,1,1.0,0.0,1,0,0,24
+rule 37,3,flip,87,8,lookup,1,1.0,0.0,1,0,0,24
+rule 41,0,flip,75,8,lookup,1,1.0,0.0,1,0,0,24
+rule 41,1,flip,42,8,lookup,1,1.0,0.0,1,0,0,24
+rule 41,2,flip,118,8,lookup,1,1.0,0.0,1,0,0,24
+rule 41,3,flip,22,8,lookup,1,1.0,0.0,1,0,0,24
+rule 42,0,flip,26,4,lookup,0,0.984375,0.015625,0,0,0,0
+rule 42,1,flip,57,6,lookup,1,1.0,0.0,1,0,0,24
+rule 42,2,flip,120,4,lookup,1,1.0,0.0,1,0,0,24
+rule 42,3,flip,108,8,lookup,1,1.0,0.0,1,0,0,24
+rule 52,0,flip,36,6,lookup,1,1.0,0.0,1,0,0,24
+rule 52,1,flip,5,6,lookup,1,1.0,0.0,0,0,0,24
+rule 52,2,flip,64,6,lookup,1,1.0,0.0,1,0,0,24
+rule 52,3,flip,5,6,lookup,0,0.984375,0.0078125,0,0,0,0
+rule 58,0,flip,49,5,lookup,1,1.0,0.0,1,0,0,24
+rule 58,1,flip,21,8,lookup,1,1.0,0.0,1,0,0,24
+rule 58,2,flip,104,8,lookup,1,1.0,0.0,1,0,0,24
+rule 58,3,flip,87,5,lookup,0,0.4583333432674408,0.0703125,0,0,0,0
+rule 64,0,flip,24,7,lookup,1,1.0,0.0,1,0,0,24
+rule 64,1,flip,124,4,lookup,1,1.0,0.0,1,0,0,24
+rule 64,2,flip,78,8,lookup,1,1.0,0.0,1,0,0,24
+rule 64,3,flip,89,4,lookup,1,1.0,0.0,1,0,0,24
+rule 68,0,flip,71,8,lookup,1,1.0,0.0,1,0,0,24
+rule 68,1,flip,50,4,lookup,1,1.0,0.0,1,0,0,24
+rule 68,2,flip,87,4,lookup,1,1.0,0.0,1,0,0,24
+rule 68,3,flip,47,4,lookup,0,0.9921875,0.0078125,0,0,0,0
+rule 70,0,flip,101,8,lookup,1,1.0,0.0,1,0,0,24
+rule 70,1,flip,124,2,lookup,0,0.9921875,0.0078125,0,0,0,0
+rule 70,2,flip,69,7,lookup,1,1.0,0.0,0,0,0,24
+rule 70,3,flip,117,7,lookup,1,1.0,0.0,0,0,0,24
+rule 82,0,flip,98,5,lookup,0,0.8587239384651184,0.02669270895421505,0,0,0,3
+rule 82,1,flip,105,8,lookup,1,1.0,0.0,1,0,0,24
+rule 82,2,flip,64,8,lookup,1,1.0,0.0,1,0,0,24
+rule 82,3,flip,59,8,lookup,1,1.0,0.0,1,0,0,24
+rule 6,0,flip,114,6,constrained,1,1.0,0.0,1,0,0,24
+rule 6,1,flip,62,6,constrained,1,1.0,0.0,1,0,0,24
+rule 6,2,flip,112,7,constrained,1,1.0,0.0,1,0,0,24
+rule 6,3,flip,93,6,constrained,1,1.0,0.0,1,0,0,24
+rule 14,0,flip,98,7,constrained,1,1.0,0.0,1,0,0,24
+rule 14,1,flip,47,8,constrained,1,1.0,0.0,1,0,0,24
+rule 14,2,flip,62,8,constrained,1,1.0,0.0,1,0,0,24
+rule 14,3,flip,77,7,constrained,1,1.0,0.0,1,0,0,24
+rule 15,0,flip,11,8,constrained,1,1.0,0.0,1,0,0,24
+rule 15,1,flip,27,6,constrained,1,1.0,0.0,0,0,24,24
+rule 15,2,flip,43,6,constrained,1,1.0,0.0,0,0,24,24
+rule 15,3,flip,92,8,constrained,1,1.0,0.0,1,0,0,24
+rule 19,0,flip,42,8,constrained,1,1.0,0.0,1,0,0,24
+rule 19,1,flip,16,8,constrained,1,1.0,0.0,1,0,0,24
+rule 19,2,flip,39,8,constrained,1,1.0,0.0,1,0,0,24
+rule 19,3,flip,48,8,constrained,1,1.0,0.0,1,0,0,24
+rule 22,0,flip,84,8,constrained,1,1.0,0.0,1,0,0,24
+rule 22,1,flip,56,8,constrained,1,1.0,0.0,1,0,0,24
+rule 22,2,flip,86,7,constrained,0,0.8935546875,0.0953776016831398,0,0,23,0
+rule 22,3,flip,83,8,constrained,1,1.0,0.0,1,0,0,24
+rule 25,0,flip,63,8,constrained,1,1.0,0.0,1,0,0,24
+rule 25,1,flip,74,8,constrained,1,1.0,0.0,1,0,0,24
+rule 25,2,flip,56,8,constrained,1,1.0,0.0,1,0,0,24
+rule 25,3,flip,120,8,constrained,1,1.0,0.0,1,0,0,24
+rule 32,0,flip,97,4,constrained,1,1.0,0.0,1,0,0,24
+rule 32,1,flip,73,6,constrained,1,1.0,0.0,0,0,1,24
+rule 32,2,flip,73,4,constrained,1,1.0,0.0,1,0,0,24
+rule 32,3,flip,106,4,constrained,1,1.0,0.0,1,0,0,24
+rule 37,0,flip,123,8,constrained,1,1.0,0.0,1,0,0,24
+rule 37,1,flip,69,8,constrained,1,1.0,0.0,1,0,0,24
+rule 37,2,flip,99,8,constrained,1,1.0,0.0,1,0,0,24
+rule 37,3,flip,87,8,constrained,1,1.0,0.0,1,0,0,24
+rule 41,0,flip,75,8,constrained,1,1.0,0.0,1,0,0,24
+rule 41,1,flip,42,8,constrained,1,1.0,0.0,1,0,0,24
+rule 41,2,flip,118,8,constrained,1,1.0,0.0,1,0,0,24
+rule 41,3,flip,22,8,constrained,1,1.0,0.0,1,0,0,24
+rule 42,0,flip,26,4,constrained,0,0.9921875,0.0078125,0,0,1,0
+rule 42,1,flip,57,6,constrained,1,1.0,0.0,1,0,0,24
+rule 42,2,flip,120,4,constrained,1,1.0,0.0,1,0,0,24
+rule 42,3,flip,108,8,constrained,1,1.0,0.0,1,0,0,24
+rule 52,0,flip,36,6,constrained,1,1.0,0.0,1,0,0,24
+rule 52,1,flip,5,6,constrained,1,1.0,0.0,0,0,1,24
+rule 52,2,flip,64,6,constrained,1,1.0,0.0,1,0,0,24
+rule 52,3,flip,5,6,constrained,0,0.984375,0.0078125,0,0,1,0
+rule 58,0,flip,49,5,constrained,1,1.0,0.0,1,0,0,24
+rule 58,1,flip,21,8,constrained,1,1.0,0.0,1,0,0,24
+rule 58,2,flip,104,8,constrained,1,1.0,0.0,1,0,0,24
+rule 58,3,flip,87,5,constrained,0,0.509765625,0.0,0,0,24,0
+rule 64,0,flip,24,7,constrained,1,1.0,0.0,1,0,0,24
+rule 64,1,flip,124,4,constrained,1,1.0,0.0,1,0,0,24
+rule 64,2,flip,78,8,constrained,1,1.0,0.0,1,0,0,24
+rule 64,3,flip,89,4,constrained,1,1.0,0.0,1,0,0,24
+rule 68,0,flip,71,8,constrained,1,1.0,0.0,1,0,0,24
+rule 68,1,flip,50,4,constrained,1,1.0,0.0,1,0,0,24
+rule 68,2,flip,87,4,constrained,1,1.0,0.0,1,0,0,24
+rule 68,3,flip,47,4,constrained,1,1.0,0.0,0,0,1,24
+rule 70,0,flip,101,8,constrained,1,1.0,0.0,1,0,0,24
+rule 70,1,flip,124,2,constrained,0,0.9993489384651184,0.0,0,0,1,0
+rule 70,2,flip,69,7,constrained,0,0.9986979365348816,0.0006510416860692203,0,0,24,0
+rule 70,3,flip,117,7,constrained,0,0.9986979365348816,0.0006510416860692203,0,0,24,0
+rule 82,0,flip,98,5,constrained,0,0.9127604365348816,0.044921875,0,0,20,3
+rule 82,1,flip,105,8,constrained,1,1.0,0.0,1,0,0,24
+rule 82,2,flip,64,8,constrained,1,1.0,0.0,1,0,0,24
+rule 82,3,flip,59,8,constrained,1,1.0,0.0,1,0,0,24
+rule 6,0,flip,114,6,random 1,1,1.0,0.0,1,1,0,24
+rule 6,1,flip,62,6,random 1,1,1.0,0.0,1,1,0,24
+rule 6,2,flip,112,7,random 1,1,1.0,0.0,1,1,0,24
+rule 6,3,flip,93,6,random 1,1,1.0,0.0,1,1,0,24
+rule 14,0,flip,98,7,random 1,1,1.0,0.0,1,1,0,24
+rule 14,1,flip,47,8,random 1,1,1.0,0.0,1,1,0,24
+rule 14,2,flip,62,8,random 1,1,1.0,0.0,1,1,0,24
+rule 14,3,flip,77,7,random 1,1,1.0,0.0,1,1,0,24
+rule 15,0,flip,11,8,random 1,1,1.0,0.0,1,1,0,24
+rule 15,1,flip,27,6,random 1,1,1.0,0.0,0,1,13,24
+rule 15,2,flip,43,6,random 1,1,1.0,0.0,0,1,21,24
+rule 15,3,flip,92,8,random 1,1,1.0,0.0,1,1,0,24
+rule 19,0,flip,42,8,random 1,1,1.0,0.0,1,1,0,24
+rule 19,1,flip,16,8,random 1,1,1.0,0.0,1,1,0,24
+rule 19,2,flip,39,8,random 1,1,1.0,0.0,1,1,0,24
+rule 19,3,flip,48,8,random 1,1,1.0,0.0,1,1,0,24
+rule 22,0,flip,84,8,random 1,1,1.0,0.0,1,1,0,24
+rule 22,1,flip,56,8,random 1,1,1.0,0.0,1,1,0,24
+rule 22,2,flip,86,7,random 1,0,0.9016926884651184,0.0514322929084301,0,1,9,0
+rule 22,3,flip,83,8,random 1,1,1.0,0.0,1,1,0,24
+rule 25,0,flip,63,8,random 1,1,1.0,0.0,1,1,0,24
+rule 25,1,flip,74,8,random 1,1,1.0,0.0,1,1,0,24
+rule 25,2,flip,56,8,random 1,1,1.0,0.0,1,1,0,24
+rule 25,3,flip,120,8,random 1,1,1.0,0.0,1,1,0,24
+rule 32,0,flip,97,4,random 1,1,1.0,0.0,1,1,0,24
+rule 32,1,flip,73,6,random 1,1,1.0,0.0,0,1,1,24
+rule 32,2,flip,73,4,random 1,1,1.0,0.0,1,1,0,24
+rule 32,3,flip,106,4,random 1,1,1.0,0.0,1,1,0,24
+rule 37,0,flip,123,8,random 1,1,1.0,0.0,1,1,0,24
+rule 37,1,flip,69,8,random 1,1,1.0,0.0,1,1,0,24
+rule 37,2,flip,99,8,random 1,1,1.0,0.0,1,1,0,24
+rule 37,3,flip,87,8,random 1,1,1.0,0.0,1,1,0,24
+rule 41,0,flip,75,8,random 1,1,1.0,0.0,1,1,0,24
+rule 41,1,flip,42,8,random 1,1,1.0,0.0,1,1,0,24
+rule 41,2,flip,118,8,random 1,1,1.0,0.0,1,1,0,24
+rule 41,3,flip,22,8,random 1,1,1.0,0.0,1,1,0,24
+rule 42,0,flip,26,4,random 1,0,0.9921875,0.0078125,0,1,1,0
+rule 42,1,flip,57,6,random 1,1,1.0,0.0,1,1,0,24
+rule 42,2,flip,120,4,random 1,1,1.0,0.0,1,1,0,24
+rule 42,3,flip,108,8,random 1,1,1.0,0.0,1,1,0,24
+rule 52,0,flip,36,6,random 1,1,1.0,0.0,1,1,0,24
+rule 52,1,flip,5,6,random 1,1,1.0,0.0,0,1,1,24
+rule 52,2,flip,64,6,random 1,1,1.0,0.0,1,1,0,24
+rule 52,3,flip,5,6,random 1,0,0.984375,0.0078125,0,1,1,0
+rule 58,0,flip,49,5,random 1,1,1.0,0.0,1,1,0,24
+rule 58,1,flip,21,8,random 1,1,1.0,0.0,1,1,0,24
+rule 58,2,flip,104,8,random 1,1,1.0,0.0,1,1,0,24
+rule 58,3,flip,87,5,random 1,0,0.6998698115348816,0.0,0,1,8,0
+rule 64,0,flip,24,7,random 1,1,1.0,0.0,1,1,0,24
+rule 64,1,flip,124,4,random 1,1,1.0,0.0,1,1,0,24
+rule 64,2,flip,78,8,random 1,1,1.0,0.0,1,1,0,24
+rule 64,3,flip,89,4,random 1,1,1.0,0.0,1,1,0,24
+rule 68,0,flip,71,8,random 1,1,1.0,0.0,1,1,0,24
+rule 68,1,flip,50,4,random 1,1,1.0,0.0,1,1,0,24
+rule 68,2,flip,87,4,random 1,1,1.0,0.0,1,1,0,24
+rule 68,3,flip,47,4,random 1,1,1.0,0.0,0,1,1,24
+rule 70,0,flip,101,8,random 1,1,1.0,0.0,1,1,0,24
+rule 70,1,flip,124,2,random 1,0,0.9993489384651184,0.0,0,1,1,0
+rule 70,2,flip,69,7,random 1,0,0.9986979365348816,0.0006510416860692203,0,1,13,0
+rule 70,3,flip,117,7,random 1,0,0.9986979365348816,0.0006510416860692203,0,1,13,0
+rule 82,0,flip,98,5,random 1,0,0.9150390625,0.0458984375,0,1,13,3
+rule 82,1,flip,105,8,random 1,1,1.0,0.0,1,1,0,24
+rule 82,2,flip,64,8,random 1,1,1.0,0.0,1,1,0,24
+rule 82,3,flip,59,8,random 1,1,1.0,0.0,1,1,0,24
+rule 6,0,flip,114,6,active 1,1,1.0,0.0,1,0,0,24
+rule 6,1,flip,62,6,active 1,1,1.0,0.0,1,0,0,24
+rule 6,2,flip,112,7,active 1,1,1.0,0.0,1,0,0,24
+rule 6,3,flip,93,6,active 1,1,1.0,0.0,1,0,0,24
+rule 14,0,flip,98,7,active 1,1,1.0,0.0,1,0,0,24
+rule 14,1,flip,47,8,active 1,1,1.0,0.0,1,0,0,24
+rule 14,2,flip,62,8,active 1,1,1.0,0.0,1,0,0,24
+rule 14,3,flip,77,7,active 1,1,1.0,0.0,1,0,0,24
+rule 15,0,flip,11,8,active 1,1,1.0,0.0,1,0,0,24
+rule 15,1,flip,27,6,active 1,1,1.0,0.0,0,1,12,24
+rule 15,2,flip,43,6,active 1,1,1.0,0.0,0,1,12,24
+rule 15,3,flip,92,8,active 1,1,1.0,0.0,1,0,0,24
+rule 19,0,flip,42,8,active 1,1,1.0,0.0,1,0,0,24
+rule 19,1,flip,16,8,active 1,1,1.0,0.0,1,0,0,24
+rule 19,2,flip,39,8,active 1,1,1.0,0.0,1,0,0,24
+rule 19,3,flip,48,8,active 1,1,1.0,0.0,1,0,0,24
+rule 22,0,flip,84,8,active 1,1,1.0,0.0,1,0,0,24
+rule 22,1,flip,56,8,active 1,1,1.0,0.0,1,0,0,24
+rule 22,2,flip,86,7,active 1,1,1.0,0.0,1,1,0,24
+rule 22,3,flip,83,8,active 1,1,1.0,0.0,1,0,0,24
+rule 25,0,flip,63,8,active 1,1,1.0,0.0,1,0,0,24
+rule 25,1,flip,74,8,active 1,1,1.0,0.0,1,0,0,24
+rule 25,2,flip,56,8,active 1,1,1.0,0.0,1,0,0,24
+rule 25,3,flip,120,8,active 1,1,1.0,0.0,1,0,0,24
+rule 32,0,flip,97,4,active 1,1,1.0,0.0,1,0,0,24
+rule 32,1,flip,73,6,active 1,1,1.0,0.0,1,1,0,24
+rule 32,2,flip,73,4,active 1,1,1.0,0.0,1,0,0,24
+rule 32,3,flip,106,4,active 1,1,1.0,0.0,1,0,0,24
+rule 37,0,flip,123,8,active 1,1,1.0,0.0,1,0,0,24
+rule 37,1,flip,69,8,active 1,1,1.0,0.0,1,0,0,24
+rule 37,2,flip,99,8,active 1,1,1.0,0.0,1,0,0,24
+rule 37,3,flip,87,8,active 1,1,1.0,0.0,1,0,0,24
+rule 41,0,flip,75,8,active 1,1,1.0,0.0,1,0,0,24
+rule 41,1,flip,42,8,active 1,1,1.0,0.0,1,0,0,24
+rule 41,2,flip,118,8,active 1,1,1.0,0.0,1,0,0,24
+rule 41,3,flip,22,8,active 1,1,1.0,0.0,1,0,0,24
+rule 42,0,flip,26,4,active 1,1,1.0,0.0,1,1,0,24
+rule 42,1,flip,57,6,active 1,1,1.0,0.0,1,0,0,24
+rule 42,2,flip,120,4,active 1,1,1.0,0.0,1,0,0,24
+rule 42,3,flip,108,8,active 1,1,1.0,0.0,1,0,0,24
+rule 52,0,flip,36,6,active 1,1,1.0,0.0,1,0,0,24
+rule 52,1,flip,5,6,active 1,1,1.0,0.0,1,1,0,24
+rule 52,2,flip,64,6,active 1,1,1.0,0.0,1,0,0,24
+rule 52,3,flip,5,6,active 1,1,1.0,0.0,1,1,0,24
+rule 58,0,flip,49,5,active 1,1,1.0,0.0,1,0,0,24
+rule 58,1,flip,21,8,active 1,1,1.0,0.0,1,0,0,24
+rule 58,2,flip,104,8,active 1,1,1.0,0.0,1,0,0,24
+rule 58,3,flip,87,5,active 1,1,1.0,0.0,1,1,0,24
+rule 64,0,flip,24,7,active 1,1,1.0,0.0,1,0,0,24
+rule 64,1,flip,124,4,active 1,1,1.0,0.0,1,0,0,24
+rule 64,2,flip,78,8,active 1,1,1.0,0.0,1,0,0,24
+rule 64,3,flip,89,4,active 1,1,1.0,0.0,1,0,0,24
+rule 68,0,flip,71,8,active 1,1,1.0,0.0,1,0,0,24
+rule 68,1,flip,50,4,active 1,1,1.0,0.0,1,0,0,24
+rule 68,2,flip,87,4,active 1,1,1.0,0.0,1,0,0,24
+rule 68,3,flip,47,4,active 1,1,1.0,0.0,1,1,0,24
+rule 70,0,flip,101,8,active 1,1,1.0,0.0,1,0,0,24
+rule 70,1,flip,124,2,active 1,1,1.0,0.0,0,1,1,24
+rule 70,2,flip,69,7,active 1,1,1.0,0.0,1,1,0,24
+rule 70,3,flip,117,7,active 1,1,1.0,0.0,1,1,0,24
+rule 82,0,flip,98,5,active 1,1,1.0,0.0,1,1,0,24
+rule 82,1,flip,105,8,active 1,1,1.0,0.0,1,0,0,24
+rule 82,2,flip,64,8,active 1,1,1.0,0.0,1,0,0,24
+rule 82,3,flip,59,8,active 1,1,1.0,0.0,1,0,0,24
+rule 6,0,flip,114,6,random 2,1,1.0,0.0,1,2,0,24
+rule 6,1,flip,62,6,random 2,1,1.0,0.0,1,2,0,24
+rule 6,2,flip,112,7,random 2,1,1.0,0.0,1,2,0,24
+rule 6,3,flip,93,6,random 2,1,1.0,0.0,1,2,0,24
+rule 14,0,flip,98,7,random 2,1,1.0,0.0,1,2,0,24
+rule 14,1,flip,47,8,random 2,1,1.0,0.0,1,2,0,24
+rule 14,2,flip,62,8,random 2,1,1.0,0.0,1,2,0,24
+rule 14,3,flip,77,7,random 2,1,1.0,0.0,1,2,0,24
+rule 15,0,flip,11,8,random 2,1,1.0,0.0,1,2,0,24
+rule 15,1,flip,27,6,random 2,1,1.0,0.0,0,2,13,24
+rule 15,2,flip,43,6,random 2,1,1.0,0.0,0,2,14,24
+rule 15,3,flip,92,8,random 2,1,1.0,0.0,1,2,0,24
+rule 19,0,flip,42,8,random 2,1,1.0,0.0,1,2,0,24
+rule 19,1,flip,16,8,random 2,1,1.0,0.0,1,2,0,24
+rule 19,2,flip,39,8,random 2,1,1.0,0.0,1,2,0,24
+rule 19,3,flip,48,8,random 2,1,1.0,0.0,1,2,0,24
+rule 22,0,flip,84,8,random 2,1,1.0,0.0,1,2,0,24
+rule 22,1,flip,56,8,random 2,1,1.0,0.0,1,2,0,24
+rule 22,2,flip,86,7,random 2,0,0.9016926884651184,0.0514322929084301,0,2,9,0
+rule 22,3,flip,83,8,random 2,1,1.0,0.0,1,2,0,24
+rule 25,0,flip,63,8,random 2,1,1.0,0.0,1,2,0,24
+rule 25,1,flip,74,8,random 2,1,1.0,0.0,1,2,0,24
+rule 25,2,flip,56,8,random 2,1,1.0,0.0,1,2,0,24
+rule 25,3,flip,120,8,random 2,1,1.0,0.0,1,2,0,24
+rule 32,0,flip,97,4,random 2,1,1.0,0.0,1,2,0,24
+rule 32,1,flip,73,6,random 2,1,1.0,0.0,0,2,1,24
+rule 32,2,flip,73,4,random 2,1,1.0,0.0,1,2,0,24
+rule 32,3,flip,106,4,random 2,1,1.0,0.0,1,2,0,24
+rule 37,0,flip,123,8,random 2,1,1.0,0.0,1,2,0,24
+rule 37,1,flip,69,8,random 2,1,1.0,0.0,1,2,0,24
+rule 37,2,flip,99,8,random 2,1,1.0,0.0,1,2,0,24
+rule 37,3,flip,87,8,random 2,1,1.0,0.0,1,2,0,24
+rule 41,0,flip,75,8,random 2,1,1.0,0.0,1,2,0,24
+rule 41,1,flip,42,8,random 2,1,1.0,0.0,1,2,0,24
+rule 41,2,flip,118,8,random 2,1,1.0,0.0,1,2,0,24
+rule 41,3,flip,22,8,random 2,1,1.0,0.0,1,2,0,24
+rule 42,0,flip,26,4,random 2,0,0.9921875,0.0078125,0,2,1,0
+rule 42,1,flip,57,6,random 2,1,1.0,0.0,1,2,0,24
+rule 42,2,flip,120,4,random 2,1,1.0,0.0,1,2,0,24
+rule 42,3,flip,108,8,random 2,1,1.0,0.0,1,2,0,24
+rule 52,0,flip,36,6,random 2,1,1.0,0.0,1,2,0,24
+rule 52,1,flip,5,6,random 2,1,1.0,0.0,0,2,1,24
+rule 52,2,flip,64,6,random 2,1,1.0,0.0,1,2,0,24
+rule 52,3,flip,5,6,random 2,0,0.984375,0.0078125,0,2,1,0
+rule 58,0,flip,49,5,random 2,1,1.0,0.0,1,2,0,24
+rule 58,1,flip,21,8,random 2,1,1.0,0.0,1,2,0,24
+rule 58,2,flip,104,8,random 2,1,1.0,0.0,1,2,0,24
+rule 58,3,flip,87,5,random 2,0,0.6998698115348816,0.0,0,2,8,0
+rule 64,0,flip,24,7,random 2,1,1.0,0.0,1,2,0,24
+rule 64,1,flip,124,4,random 2,1,1.0,0.0,1,2,0,24
+rule 64,2,flip,78,8,random 2,1,1.0,0.0,1,2,0,24
+rule 64,3,flip,89,4,random 2,1,1.0,0.0,1,2,0,24
+rule 68,0,flip,71,8,random 2,1,1.0,0.0,1,2,0,24
+rule 68,1,flip,50,4,random 2,1,1.0,0.0,1,2,0,24
+rule 68,2,flip,87,4,random 2,1,1.0,0.0,1,2,0,24
+rule 68,3,flip,47,4,random 2,1,1.0,0.0,0,2,1,24
+rule 70,0,flip,101,8,random 2,1,1.0,0.0,1,2,0,24
+rule 70,1,flip,124,2,random 2,0,0.9993489384651184,0.0,0,2,1,0
+rule 70,2,flip,69,7,random 2,0,0.9986979365348816,0.0006510416860692203,0,2,4,0
+rule 70,3,flip,117,7,random 2,0,0.9986979365348816,0.0006510416860692203,0,2,7,0
+rule 82,0,flip,98,5,random 2,0,0.9150390625,0.0458984375,0,2,13,3
+rule 82,1,flip,105,8,random 2,1,1.0,0.0,1,2,0,24
+rule 82,2,flip,64,8,random 2,1,1.0,0.0,1,2,0,24
+rule 82,3,flip,59,8,random 2,1,1.0,0.0,1,2,0,24
+rule 6,0,flip,114,6,active 2,1,1.0,0.0,1,0,0,24
+rule 6,1,flip,62,6,active 2,1,1.0,0.0,1,0,0,24
+rule 6,2,flip,112,7,active 2,1,1.0,0.0,1,0,0,24
+rule 6,3,flip,93,6,active 2,1,1.0,0.0,1,0,0,24
+rule 14,0,flip,98,7,active 2,1,1.0,0.0,1,0,0,24
+rule 14,1,flip,47,8,active 2,1,1.0,0.0,1,0,0,24
+rule 14,2,flip,62,8,active 2,1,1.0,0.0,1,0,0,24
+rule 14,3,flip,77,7,active 2,1,1.0,0.0,1,0,0,24
+rule 15,0,flip,11,8,active 2,1,1.0,0.0,1,0,0,24
+rule 15,1,flip,27,6,active 2,1,1.0,0.0,1,2,0,24
+rule 15,2,flip,43,6,active 2,1,1.0,0.0,1,2,0,24
+rule 15,3,flip,92,8,active 2,1,1.0,0.0,1,0,0,24
+rule 19,0,flip,42,8,active 2,1,1.0,0.0,1,0,0,24
+rule 19,1,flip,16,8,active 2,1,1.0,0.0,1,0,0,24
+rule 19,2,flip,39,8,active 2,1,1.0,0.0,1,0,0,24
+rule 19,3,flip,48,8,active 2,1,1.0,0.0,1,0,0,24
+rule 22,0,flip,84,8,active 2,1,1.0,0.0,1,0,0,24
+rule 22,1,flip,56,8,active 2,1,1.0,0.0,1,0,0,24
+rule 22,2,flip,86,7,active 2,1,1.0,0.0,1,1,0,24
+rule 22,3,flip,83,8,active 2,1,1.0,0.0,1,0,0,24
+rule 25,0,flip,63,8,active 2,1,1.0,0.0,1,0,0,24
+rule 25,1,flip,74,8,active 2,1,1.0,0.0,1,0,0,24
+rule 25,2,flip,56,8,active 2,1,1.0,0.0,1,0,0,24
+rule 25,3,flip,120,8,active 2,1,1.0,0.0,1,0,0,24
+rule 32,0,flip,97,4,active 2,1,1.0,0.0,1,0,0,24
+rule 32,1,flip,73,6,active 2,1,1.0,0.0,1,1,0,24
+rule 32,2,flip,73,4,active 2,1,1.0,0.0,1,0,0,24
+rule 32,3,flip,106,4,active 2,1,1.0,0.0,1,0,0,24
+rule 37,0,flip,123,8,active 2,1,1.0,0.0,1,0,0,24
+rule 37,1,flip,69,8,active 2,1,1.0,0.0,1,0,0,24
+rule 37,2,flip,99,8,active 2,1,1.0,0.0,1,0,0,24
+rule 37,3,flip,87,8,active 2,1,1.0,0.0,1,0,0,24
+rule 41,0,flip,75,8,active 2,1,1.0,0.0,1,0,0,24
+rule 41,1,flip,42,8,active 2,1,1.0,0.0,1,0,0,24
+rule 41,2,flip,118,8,active 2,1,1.0,0.0,1,0,0,24
+rule 41,3,flip,22,8,active 2,1,1.0,0.0,1,0,0,24
+rule 42,0,flip,26,4,active 2,1,1.0,0.0,1,1,0,24
+rule 42,1,flip,57,6,active 2,1,1.0,0.0,1,0,0,24
+rule 42,2,flip,120,4,active 2,1,1.0,0.0,1,0,0,24
+rule 42,3,flip,108,8,active 2,1,1.0,0.0,1,0,0,24
+rule 52,0,flip,36,6,active 2,1,1.0,0.0,1,0,0,24
+rule 52,1,flip,5,6,active 2,1,1.0,0.0,1,1,0,24
+rule 52,2,flip,64,6,active 2,1,1.0,0.0,1,0,0,24
+rule 52,3,flip,5,6,active 2,1,1.0,0.0,1,1,0,24
+rule 58,0,flip,49,5,active 2,1,1.0,0.0,1,0,0,24
+rule 58,1,flip,21,8,active 2,1,1.0,0.0,1,0,0,24
+rule 58,2,flip,104,8,active 2,1,1.0,0.0,1,0,0,24
+rule 58,3,flip,87,5,active 2,1,1.0,0.0,1,1,0,24
+rule 64,0,flip,24,7,active 2,1,1.0,0.0,1,0,0,24
+rule 64,1,flip,124,4,active 2,1,1.0,0.0,1,0,0,24
+rule 64,2,flip,78,8,active 2,1,1.0,0.0,1,0,0,24
+rule 64,3,flip,89,4,active 2,1,1.0,0.0,1,0,0,24
+rule 68,0,flip,71,8,active 2,1,1.0,0.0,1,0,0,24
+rule 68,1,flip,50,4,active 2,1,1.0,0.0,1,0,0,24
+rule 68,2,flip,87,4,active 2,1,1.0,0.0,1,0,0,24
+rule 68,3,flip,47,4,active 2,1,1.0,0.0,1,1,0,24
+rule 70,0,flip,101,8,active 2,1,1.0,0.0,1,0,0,24
+rule 70,1,flip,124,2,active 2,1,1.0,0.0,1,2,0,24
+rule 70,2,flip,69,7,active 2,1,1.0,0.0,1,1,0,24
+rule 70,3,flip,117,7,active 2,1,1.0,0.0,1,1,0,24
+rule 82,0,flip,98,5,active 2,1,1.0,0.0,1,1,0,24
+rule 82,1,flip,105,8,active 2,1,1.0,0.0,1,0,0,24
+rule 82,2,flip,64,8,active 2,1,1.0,0.0,1,0,0,24
+rule 82,3,flip,59,8,active 2,1,1.0,0.0,1,0,0,24
+rule 6,0,flip,114,6,random 4,1,1.0,0.0,1,4,0,24
+rule 6,1,flip,62,6,random 4,1,1.0,0.0,1,4,0,24
+rule 6,2,flip,112,7,random 4,1,1.0,0.0,1,4,0,24
+rule 6,3,flip,93,6,random 4,1,1.0,0.0,1,4,0,24
+rule 14,0,flip,98,7,random 4,1,1.0,0.0,1,4,0,24
+rule 14,1,flip,47,8,random 4,1,1.0,0.0,1,4,0,24
+rule 14,2,flip,62,8,random 4,1,1.0,0.0,1,4,0,24
+rule 14,3,flip,77,7,random 4,1,1.0,0.0,1,4,0,24
+rule 15,0,flip,11,8,random 4,1,1.0,0.0,1,4,0,24
+rule 15,1,flip,27,6,random 4,1,1.0,0.0,0,4,6,24
+rule 15,2,flip,43,6,random 4,1,1.0,0.0,0,4,12,24
+rule 15,3,flip,92,8,random 4,1,1.0,0.0,1,4,0,24
+rule 19,0,flip,42,8,random 4,1,1.0,0.0,1,4,0,24
+rule 19,1,flip,16,8,random 4,1,1.0,0.0,1,4,0,24
+rule 19,2,flip,39,8,random 4,1,1.0,0.0,1,4,0,24
+rule 19,3,flip,48,8,random 4,1,1.0,0.0,1,4,0,24
+rule 22,0,flip,84,8,random 4,1,1.0,0.0,1,4,0,24
+rule 22,1,flip,56,8,random 4,1,1.0,0.0,1,4,0,24
+rule 22,2,flip,86,7,random 4,1,1.0,0.0,1,4,0,24
+rule 22,3,flip,83,8,random 4,1,1.0,0.0,1,4,0,24
+rule 25,0,flip,63,8,random 4,1,1.0,0.0,1,4,0,24
+rule 25,1,flip,74,8,random 4,1,1.0,0.0,1,4,0,24
+rule 25,2,flip,56,8,random 4,1,1.0,0.0,1,4,0,24
+rule 25,3,flip,120,8,random 4,1,1.0,0.0,1,4,0,24
+rule 32,0,flip,97,4,random 4,1,1.0,0.0,1,4,0,24
+rule 32,1,flip,73,6,random 4,1,1.0,0.0,0,4,1,24
+rule 32,2,flip,73,4,random 4,1,1.0,0.0,1,4,0,24
+rule 32,3,flip,106,4,random 4,1,1.0,0.0,1,4,0,24
+rule 37,0,flip,123,8,random 4,1,1.0,0.0,1,4,0,24
+rule 37,1,flip,69,8,random 4,1,1.0,0.0,1,4,0,24
+rule 37,2,flip,99,8,random 4,1,1.0,0.0,1,4,0,24
+rule 37,3,flip,87,8,random 4,1,1.0,0.0,1,4,0,24
+rule 41,0,flip,75,8,random 4,1,1.0,0.0,1,4,0,24
+rule 41,1,flip,42,8,random 4,1,1.0,0.0,1,4,0,24
+rule 41,2,flip,118,8,random 4,1,1.0,0.0,1,4,0,24
+rule 41,3,flip,22,8,random 4,1,1.0,0.0,1,4,0,24
+rule 42,0,flip,26,4,random 4,0,0.9921875,0.0078125,0,4,1,0
+rule 42,1,flip,57,6,random 4,1,1.0,0.0,1,4,0,24
+rule 42,2,flip,120,4,random 4,1,1.0,0.0,1,4,0,24
+rule 42,3,flip,108,8,random 4,1,1.0,0.0,1,4,0,24
+rule 52,0,flip,36,6,random 4,1,1.0,0.0,1,4,0,24
+rule 52,1,flip,5,6,random 4,1,1.0,0.0,0,4,1,24
+rule 52,2,flip,64,6,random 4,1,1.0,0.0,1,4,0,24
+rule 52,3,flip,5,6,random 4,0,0.984375,0.0078125,0,4,1,0
+rule 58,0,flip,49,5,random 4,1,1.0,0.0,1,4,0,24
+rule 58,1,flip,21,8,random 4,1,1.0,0.0,1,4,0,24
+rule 58,2,flip,104,8,random 4,1,1.0,0.0,1,4,0,24
+rule 58,3,flip,87,5,random 4,0,0.810546875,0.0,0,4,7,0
+rule 64,0,flip,24,7,random 4,1,1.0,0.0,1,4,0,24
+rule 64,1,flip,124,4,random 4,1,1.0,0.0,1,4,0,24
+rule 64,2,flip,78,8,random 4,1,1.0,0.0,1,4,0,24
+rule 64,3,flip,89,4,random 4,1,1.0,0.0,1,4,0,24
+rule 68,0,flip,71,8,random 4,1,1.0,0.0,1,4,0,24
+rule 68,1,flip,50,4,random 4,1,1.0,0.0,1,4,0,24
+rule 68,2,flip,87,4,random 4,1,1.0,0.0,1,4,0,24
+rule 68,3,flip,47,4,random 4,1,1.0,0.0,0,4,1,24
+rule 70,0,flip,101,8,random 4,1,1.0,0.0,1,4,0,24
+rule 70,1,flip,124,2,random 4,0,0.9993489384651184,0.0,0,4,1,0
+rule 70,2,flip,69,7,random 4,0,0.9986979365348816,0.0006510416860692203,0,4,4,0
+rule 70,3,flip,117,7,random 4,0,0.9986979365348816,0.0006510416860692203,0,4,6,0
+rule 82,0,flip,98,5,random 4,0,0.9501953125,0.0224609375,0,4,1,3
+rule 82,1,flip,105,8,random 4,1,1.0,0.0,1,4,0,24
+rule 82,2,flip,64,8,random 4,1,1.0,0.0,1,4,0,24
+rule 82,3,flip,59,8,random 4,1,1.0,0.0,1,4,0,24
+rule 6,0,flip,114,6,active 4,1,1.0,0.0,1,0,0,24
+rule 6,1,flip,62,6,active 4,1,1.0,0.0,1,0,0,24
+rule 6,2,flip,112,7,active 4,1,1.0,0.0,1,0,0,24
+rule 6,3,flip,93,6,active 4,1,1.0,0.0,1,0,0,24
+rule 14,0,flip,98,7,active 4,1,1.0,0.0,1,0,0,24
+rule 14,1,flip,47,8,active 4,1,1.0,0.0,1,0,0,24
+rule 14,2,flip,62,8,active 4,1,1.0,0.0,1,0,0,24
+rule 14,3,flip,77,7,active 4,1,1.0,0.0,1,0,0,24
+rule 15,0,flip,11,8,active 4,1,1.0,0.0,1,0,0,24
+rule 15,1,flip,27,6,active 4,1,1.0,0.0,1,2,0,24
+rule 15,2,flip,43,6,active 4,1,1.0,0.0,1,2,0,24
+rule 15,3,flip,92,8,active 4,1,1.0,0.0,1,0,0,24
+rule 19,0,flip,42,8,active 4,1,1.0,0.0,1,0,0,24
+rule 19,1,flip,16,8,active 4,1,1.0,0.0,1,0,0,24
+rule 19,2,flip,39,8,active 4,1,1.0,0.0,1,0,0,24
+rule 19,3,flip,48,8,active 4,1,1.0,0.0,1,0,0,24
+rule 22,0,flip,84,8,active 4,1,1.0,0.0,1,0,0,24
+rule 22,1,flip,56,8,active 4,1,1.0,0.0,1,0,0,24
+rule 22,2,flip,86,7,active 4,1,1.0,0.0,1,1,0,24
+rule 22,3,flip,83,8,active 4,1,1.0,0.0,1,0,0,24
+rule 25,0,flip,63,8,active 4,1,1.0,0.0,1,0,0,24
+rule 25,1,flip,74,8,active 4,1,1.0,0.0,1,0,0,24
+rule 25,2,flip,56,8,active 4,1,1.0,0.0,1,0,0,24
+rule 25,3,flip,120,8,active 4,1,1.0,0.0,1,0,0,24
+rule 32,0,flip,97,4,active 4,1,1.0,0.0,1,0,0,24
+rule 32,1,flip,73,6,active 4,1,1.0,0.0,1,1,0,24
+rule 32,2,flip,73,4,active 4,1,1.0,0.0,1,0,0,24
+rule 32,3,flip,106,4,active 4,1,1.0,0.0,1,0,0,24
+rule 37,0,flip,123,8,active 4,1,1.0,0.0,1,0,0,24
+rule 37,1,flip,69,8,active 4,1,1.0,0.0,1,0,0,24
+rule 37,2,flip,99,8,active 4,1,1.0,0.0,1,0,0,24
+rule 37,3,flip,87,8,active 4,1,1.0,0.0,1,0,0,24
+rule 41,0,flip,75,8,active 4,1,1.0,0.0,1,0,0,24
+rule 41,1,flip,42,8,active 4,1,1.0,0.0,1,0,0,24
+rule 41,2,flip,118,8,active 4,1,1.0,0.0,1,0,0,24
+rule 41,3,flip,22,8,active 4,1,1.0,0.0,1,0,0,24
+rule 42,0,flip,26,4,active 4,1,1.0,0.0,1,1,0,24
+rule 42,1,flip,57,6,active 4,1,1.0,0.0,1,0,0,24
+rule 42,2,flip,120,4,active 4,1,1.0,0.0,1,0,0,24
+rule 42,3,flip,108,8,active 4,1,1.0,0.0,1,0,0,24
+rule 52,0,flip,36,6,active 4,1,1.0,0.0,1,0,0,24
+rule 52,1,flip,5,6,active 4,1,1.0,0.0,1,1,0,24
+rule 52,2,flip,64,6,active 4,1,1.0,0.0,1,0,0,24
+rule 52,3,flip,5,6,active 4,1,1.0,0.0,1,1,0,24
+rule 58,0,flip,49,5,active 4,1,1.0,0.0,1,0,0,24
+rule 58,1,flip,21,8,active 4,1,1.0,0.0,1,0,0,24
+rule 58,2,flip,104,8,active 4,1,1.0,0.0,1,0,0,24
+rule 58,3,flip,87,5,active 4,1,1.0,0.0,1,1,0,24
+rule 64,0,flip,24,7,active 4,1,1.0,0.0,1,0,0,24
+rule 64,1,flip,124,4,active 4,1,1.0,0.0,1,0,0,24
+rule 64,2,flip,78,8,active 4,1,1.0,0.0,1,0,0,24
+rule 64,3,flip,89,4,active 4,1,1.0,0.0,1,0,0,24
+rule 68,0,flip,71,8,active 4,1,1.0,0.0,1,0,0,24
+rule 68,1,flip,50,4,active 4,1,1.0,0.0,1,0,0,24
+rule 68,2,flip,87,4,active 4,1,1.0,0.0,1,0,0,24
+rule 68,3,flip,47,4,active 4,1,1.0,0.0,1,1,0,24
+rule 70,0,flip,101,8,active 4,1,1.0,0.0,1,0,0,24
+rule 70,1,flip,124,2,active 4,1,1.0,0.0,1,2,0,24
+rule 70,2,flip,69,7,active 4,1,1.0,0.0,1,1,0,24
+rule 70,3,flip,117,7,active 4,1,1.0,0.0,1,1,0,24
+rule 82,0,flip,98,5,active 4,1,1.0,0.0,1,1,0,24
+rule 82,1,flip,105,8,active 4,1,1.0,0.0,1,0,0,24
+rule 82,2,flip,64,8,active 4,1,1.0,0.0,1,0,0,24
+rule 82,3,flip,59,8,active 4,1,1.0,0.0,1,0,0,24
+rule 83,0,natural,-1,8,neural,0,0.9169921875,0.0335286445915699,0,0,24,0
+rule 83,1,natural,-1,8,neural,0,0.99609375,0.00390625,0,0,24,1
+rule 83,2,natural,-1,6,neural,1,1.0,0.0,1,0,24,24
+rule 83,3,natural,-1,8,neural,0,0.8626301884651184,0.0364583320915699,0,0,24,0
+rule 90,0,natural,-1,5,neural,0,0.8251953125,0.1331380158662796,0,0,24,0
+rule 90,1,natural,-1,5,neural,0,0.9759114384651184,0.01888020895421505,0,0,24,3
+rule 90,2,natural,-1,5,neural,0,0.9759114384651184,0.01888020895421505,0,0,24,3
+rule 90,3,natural,-1,7,neural,0,0.8883463740348816,0.0602213554084301,0,0,24,0
+rule 97,0,natural,-1,8,neural,0,0.9137369990348816,0.0862630233168602,0,0,24,0
+rule 97,1,natural,-1,8,neural,0,0.8984375,0.02473958395421505,0,0,24,0
+rule 97,2,natural,-1,8,neural,0,0.880859375,0.1106770858168602,0,0,24,1
+rule 97,3,natural,-1,8,neural,0,0.9222005009651184,0.02506510354578495,0,0,24,0
+rule 100,0,natural,-1,7,neural,1,1.0,0.0,1,0,24,24
+rule 100,1,natural,-1,4,neural,1,1.0,0.0,1,0,24,24
+rule 100,2,natural,-1,4,neural,1,1.0,0.0,1,0,24,24
+rule 100,3,natural,-1,4,neural,1,1.0,0.0,1,0,24,24
+rule 104,0,natural,-1,4,neural,1,1.0,0.0,1,0,24,24
+rule 104,1,natural,-1,8,neural,0,0.9215494990348816,0.0341796875,0,0,24,0
+rule 104,2,natural,-1,4,neural,1,1.0,0.0,1,0,24,24
+rule 104,3,natural,-1,4,neural,1,1.0,0.0,1,0,24,24
+rule 108,0,natural,-1,4,neural,1,1.0,0.0,1,0,24,24
+rule 108,1,natural,-1,4,neural,1,1.0,0.0,1,0,24,24
+rule 108,2,natural,-1,4,neural,1,1.0,0.0,1,0,24,24
+rule 108,3,natural,-1,7,neural,1,1.0,0.0,1,0,24,24
+rule 111,0,natural,-1,8,neural,0,0.6341145634651184,0.08203125,0,0,24,0
+rule 111,1,natural,-1,8,neural,0,0.63671875,0.0768229141831398,0,0,24,0
+rule 111,2,natural,-1,8,neural,0,0.5631510615348816,0.0358072929084301,0,0,24,0
+rule 111,3,natural,-1,8,neural,0,0.9456380009651184,0.0335286445915699,0,0,24,0
+rule 112,0,natural,-1,4,neural,1,1.0,0.0,1,0,24,24
+rule 112,1,natural,-1,8,neural,1,1.0,0.0,1,0,24,24
+rule 112,2,natural,-1,6,neural,1,1.0,0.0,1,0,24,24
+rule 112,3,natural,-1,4,neural,1,1.0,0.0,1,0,24,24
+rule 116,0,natural,-1,6,neural,1,1.0,0.0,1,0,24,24
+rule 116,1,natural,-1,8,neural,1,1.0,0.0,1,0,24,24
+rule 116,2,natural,-1,6,neural,1,1.0,0.0,1,0,24,24
+rule 116,3,natural,-1,4,neural,1,1.0,0.0,1,0,24,24
+rule 118,0,natural,-1,8,neural,0,0.5,0.125,0,0,24,0
+rule 118,1,natural,-1,6,neural,1,1.0,0.0,1,0,24,24
+rule 118,2,natural,-1,8,neural,0,0.5419921875,0.2060546875,0,0,24,0
+rule 118,3,natural,-1,8,neural,0,0.8938801884651184,0.0540364570915699,0,0,24,0
+rule 122,0,natural,-1,6,neural,0,0.8610026240348816,0.0901692733168602,0,0,24,0
+rule 122,1,natural,-1,5,neural,1,1.0,0.0,1,0,24,24
+rule 122,2,natural,-1,6,neural,0,0.8707682490348816,0.0960286483168602,0,0,24,0
+rule 122,3,natural,-1,5,neural,1,1.0,0.0,1,0,24,24
+rule 124,0,natural,-1,7,neural,0,0.9537760615348816,0.009114583022892475,0,0,24,0
+rule 124,1,natural,-1,7,neural,0,0.6822916865348816,0.1510416716337204,0,0,24,0
+rule 124,2,natural,-1,7,neural,0,0.9326171875,0.013346354477107525,0,0,24,0
+rule 124,3,natural,-1,7,neural,0,0.9537760615348816,0.009114583022892475,0,0,24,0
+rule 126,0,natural,-1,7,neural,0,0.8896484375,0.0745442733168602,0,0,24,0
+rule 126,1,natural,-1,8,neural,0,0.6341145634651184,0.0807291641831398,0,0,24,0
+rule 126,2,natural,-1,8,neural,0,0.7119140625,0.0641276016831398,0,0,24,0
+rule 126,3,natural,-1,7,neural,0,0.8740234375,0.0634765625,0,0,24,0
+rule 134,0,natural,-1,6,neural,1,1.0,0.0,1,0,24,24
+rule 134,1,natural,-1,6,neural,1,1.0,0.0,1,0,24,24
+rule 134,2,natural,-1,6,neural,1,1.0,0.0,1,0,24,24
+rule 134,3,natural,-1,6,neural,1,1.0,0.0,1,0,24,24
+rule 135,0,natural,-1,8,neural,0,0.6520182490348816,0.1865234375,0,0,24,0
+rule 135,1,natural,-1,8,neural,0,0.8821614384651184,0.0234375,0,0,24,0
+rule 135,2,natural,-1,8,neural,0,0.9095051884651184,0.0677083358168602,0,0,24,0
+rule 135,3,natural,-1,8,neural,0,0.9095051884651184,0.0677083358168602,0,0,24,0
+rule 145,0,natural,-1,8,neural,0,0.7288411259651184,0.0725911483168602,0,0,24,1
+rule 145,1,natural,-1,8,neural,0,0.9192708134651184,0.015625,0,0,24,1
+rule 145,2,natural,-1,8,neural,0,0.6982421875,0.0953776016831398,0,0,24,0
+rule 145,3,natural,-1,8,neural,0,0.6168619990348816,0.1083984375,0,0,24,0
+rule 83,0,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 83,1,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 83,2,natural,-1,6,lookup,1,1.0,0.0,1,0,0,24
+rule 83,3,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 90,0,natural,-1,5,lookup,1,1.0,0.0,1,0,0,24
+rule 90,1,natural,-1,5,lookup,1,1.0,0.0,1,0,0,24
+rule 90,2,natural,-1,5,lookup,1,1.0,0.0,1,0,0,24
+rule 90,3,natural,-1,7,lookup,1,1.0,0.0,0,0,0,24
+rule 97,0,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 97,1,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 97,2,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 97,3,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 100,0,natural,-1,7,lookup,1,1.0,0.0,1,0,0,24
+rule 100,1,natural,-1,4,lookup,1,1.0,0.0,1,0,0,24
+rule 100,2,natural,-1,4,lookup,1,1.0,0.0,1,0,0,24
+rule 100,3,natural,-1,4,lookup,1,1.0,0.0,1,0,0,24
+rule 104,0,natural,-1,4,lookup,1,1.0,0.0,1,0,0,24
+rule 104,1,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 104,2,natural,-1,4,lookup,1,1.0,0.0,1,0,0,24
+rule 104,3,natural,-1,4,lookup,1,1.0,0.0,1,0,0,24
+rule 108,0,natural,-1,4,lookup,1,1.0,0.0,1,0,0,24
+rule 108,1,natural,-1,4,lookup,1,1.0,0.0,1,0,0,24
+rule 108,2,natural,-1,4,lookup,1,1.0,0.0,1,0,0,24
+rule 108,3,natural,-1,7,lookup,1,1.0,0.0,1,0,0,24
+rule 111,0,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 111,1,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 111,2,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 111,3,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 112,0,natural,-1,4,lookup,1,1.0,0.0,1,0,0,24
+rule 112,1,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 112,2,natural,-1,6,lookup,1,1.0,0.0,1,0,0,24
+rule 112,3,natural,-1,4,lookup,1,1.0,0.0,1,0,0,24
+rule 116,0,natural,-1,6,lookup,1,1.0,0.0,1,0,0,24
+rule 116,1,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 116,2,natural,-1,6,lookup,1,1.0,0.0,1,0,0,24
+rule 116,3,natural,-1,4,lookup,1,1.0,0.0,1,0,0,24
+rule 118,0,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 118,1,natural,-1,6,lookup,1,1.0,0.0,1,0,0,24
+rule 118,2,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 118,3,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 122,0,natural,-1,6,lookup,1,1.0,0.0,1,0,0,24
+rule 122,1,natural,-1,5,lookup,1,1.0,0.0,1,0,0,24
+rule 122,2,natural,-1,6,lookup,0,0.953125,0.02083333395421505,0,0,0,0
+rule 122,3,natural,-1,5,lookup,1,1.0,0.0,1,0,0,24
+rule 124,0,natural,-1,7,lookup,0,0.9537760615348816,0.009114583022892475,0,0,0,0
+rule 124,1,natural,-1,7,lookup,0,0.6822916865348816,0.1510416716337204,0,0,0,0
+rule 124,2,natural,-1,7,lookup,0,0.9329426884651184,0.013020833022892475,0,0,0,0
+rule 124,3,natural,-1,7,lookup,0,0.9537760615348816,0.009114583022892475,0,0,0,0
+rule 126,0,natural,-1,7,lookup,1,1.0,0.0,1,0,0,24
+rule 126,1,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 126,2,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 126,3,natural,-1,7,lookup,1,1.0,0.0,1,0,0,24
+rule 134,0,natural,-1,6,lookup,1,1.0,0.0,1,0,0,24
+rule 134,1,natural,-1,6,lookup,1,1.0,0.0,1,0,0,24
+rule 134,2,natural,-1,6,lookup,1,1.0,0.0,1,0,0,24
+rule 134,3,natural,-1,6,lookup,1,1.0,0.0,1,0,0,24
+rule 135,0,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 135,1,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 135,2,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 135,3,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 145,0,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 145,1,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 145,2,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 145,3,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 83,0,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 83,1,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 83,2,natural,-1,6,constrained,1,1.0,0.0,1,0,0,24
+rule 83,3,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 90,0,natural,-1,5,constrained,1,1.0,0.0,1,0,0,24
+rule 90,1,natural,-1,5,constrained,1,1.0,0.0,1,0,0,24
+rule 90,2,natural,-1,5,constrained,1,1.0,0.0,1,0,0,24
+rule 90,3,natural,-1,7,constrained,0,0.9078776240348816,0.0530598945915699,0,0,19,0
+rule 97,0,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 97,1,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 97,2,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 97,3,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 100,0,natural,-1,7,constrained,1,1.0,0.0,1,0,0,24
+rule 100,1,natural,-1,4,constrained,1,1.0,0.0,1,0,0,24
+rule 100,2,natural,-1,4,constrained,1,1.0,0.0,1,0,0,24
+rule 100,3,natural,-1,4,constrained,1,1.0,0.0,1,0,0,24
+rule 104,0,natural,-1,4,constrained,1,1.0,0.0,1,0,0,24
+rule 104,1,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 104,2,natural,-1,4,constrained,1,1.0,0.0,1,0,0,24
+rule 104,3,natural,-1,4,constrained,1,1.0,0.0,1,0,0,24
+rule 108,0,natural,-1,4,constrained,1,1.0,0.0,1,0,0,24
+rule 108,1,natural,-1,4,constrained,1,1.0,0.0,1,0,0,24
+rule 108,2,natural,-1,4,constrained,1,1.0,0.0,1,0,0,24
+rule 108,3,natural,-1,7,constrained,1,1.0,0.0,1,0,0,24
+rule 111,0,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 111,1,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 111,2,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 111,3,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 112,0,natural,-1,4,constrained,1,1.0,0.0,1,0,0,24
+rule 112,1,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 112,2,natural,-1,6,constrained,1,1.0,0.0,1,0,0,24
+rule 112,3,natural,-1,4,constrained,1,1.0,0.0,1,0,0,24
+rule 116,0,natural,-1,6,constrained,1,1.0,0.0,1,0,0,24
+rule 116,1,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 116,2,natural,-1,6,constrained,1,1.0,0.0,1,0,0,24
+rule 116,3,natural,-1,4,constrained,1,1.0,0.0,1,0,0,24
+rule 118,0,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 118,1,natural,-1,6,constrained,1,1.0,0.0,1,0,0,24
+rule 118,2,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 118,3,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 122,0,natural,-1,6,constrained,1,1.0,0.0,1,0,0,24
+rule 122,1,natural,-1,5,constrained,1,1.0,0.0,1,0,0,24
+rule 122,2,natural,-1,6,constrained,0,0.8990885615348816,0.0514322929084301,0,0,24,0
+rule 122,3,natural,-1,5,constrained,1,1.0,0.0,1,0,0,24
+rule 124,0,natural,-1,7,constrained,0,0.9537760615348816,0.009114583022892475,0,0,24,0
+rule 124,1,natural,-1,7,constrained,0,0.6822916865348816,0.1510416716337204,0,0,24,0
+rule 124,2,natural,-1,7,constrained,0,0.9329426884651184,0.013020833022892475,0,0,24,0
+rule 124,3,natural,-1,7,constrained,0,0.9537760615348816,0.009114583022892475,0,0,24,0
+rule 126,0,natural,-1,7,constrained,1,1.0,0.0,1,0,0,24
+rule 126,1,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 126,2,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 126,3,natural,-1,7,constrained,1,1.0,0.0,1,0,0,24
+rule 134,0,natural,-1,6,constrained,1,1.0,0.0,1,0,0,24
+rule 134,1,natural,-1,6,constrained,1,1.0,0.0,1,0,0,24
+rule 134,2,natural,-1,6,constrained,1,1.0,0.0,1,0,0,24
+rule 134,3,natural,-1,6,constrained,1,1.0,0.0,1,0,0,24
+rule 135,0,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 135,1,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 135,2,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 135,3,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 145,0,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 145,1,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 145,2,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 145,3,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 83,0,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 83,1,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 83,2,natural,-1,6,random 1,1,1.0,0.0,1,1,0,24
+rule 83,3,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 90,0,natural,-1,5,random 1,1,1.0,0.0,1,1,0,24
+rule 90,1,natural,-1,5,random 1,1,1.0,0.0,1,1,0,24
+rule 90,2,natural,-1,5,random 1,1,1.0,0.0,1,1,0,24
+rule 90,3,natural,-1,7,random 1,0,0.9085286259651184,0.0517578125,0,1,17,0
+rule 97,0,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 97,1,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 97,2,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 97,3,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 100,0,natural,-1,7,random 1,1,1.0,0.0,1,1,0,24
+rule 100,1,natural,-1,4,random 1,1,1.0,0.0,1,1,0,24
+rule 100,2,natural,-1,4,random 1,1,1.0,0.0,1,1,0,24
+rule 100,3,natural,-1,4,random 1,1,1.0,0.0,1,1,0,24
+rule 104,0,natural,-1,4,random 1,1,1.0,0.0,1,1,0,24
+rule 104,1,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 104,2,natural,-1,4,random 1,1,1.0,0.0,1,1,0,24
+rule 104,3,natural,-1,4,random 1,1,1.0,0.0,1,1,0,24
+rule 108,0,natural,-1,4,random 1,1,1.0,0.0,1,1,0,24
+rule 108,1,natural,-1,4,random 1,1,1.0,0.0,1,1,0,24
+rule 108,2,natural,-1,4,random 1,1,1.0,0.0,1,1,0,24
+rule 108,3,natural,-1,7,random 1,1,1.0,0.0,1,1,0,24
+rule 111,0,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 111,1,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 111,2,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 111,3,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 112,0,natural,-1,4,random 1,1,1.0,0.0,1,1,0,24
+rule 112,1,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 112,2,natural,-1,6,random 1,1,1.0,0.0,1,1,0,24
+rule 112,3,natural,-1,4,random 1,1,1.0,0.0,1,1,0,24
+rule 116,0,natural,-1,6,random 1,1,1.0,0.0,1,1,0,24
+rule 116,1,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 116,2,natural,-1,6,random 1,1,1.0,0.0,1,1,0,24
+rule 116,3,natural,-1,4,random 1,1,1.0,0.0,1,1,0,24
+rule 118,0,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 118,1,natural,-1,6,random 1,1,1.0,0.0,1,1,0,24
+rule 118,2,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 118,3,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 122,0,natural,-1,6,random 1,1,1.0,0.0,1,1,0,24
+rule 122,1,natural,-1,5,random 1,1,1.0,0.0,1,1,0,24
+rule 122,2,natural,-1,6,random 1,0,0.890625,0.0631510391831398,0,1,4,0
+rule 122,3,natural,-1,5,random 1,1,1.0,0.0,1,1,0,24
+rule 124,0,natural,-1,7,random 1,0,0.9599609375,0.013346354477107525,0,1,7,0
+rule 124,1,natural,-1,7,random 1,0,0.609375,0.2864583432674408,0,1,16,0
+rule 124,2,natural,-1,7,random 1,0,0.9319661259651184,0.01790364645421505,0,1,23,0
+rule 124,3,natural,-1,7,random 1,0,0.953125,0.01953125,0,1,19,0
+rule 126,0,natural,-1,7,random 1,1,1.0,0.0,1,1,0,24
+rule 126,1,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 126,2,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 126,3,natural,-1,7,random 1,1,1.0,0.0,1,1,0,24
+rule 134,0,natural,-1,6,random 1,1,1.0,0.0,1,1,0,24
+rule 134,1,natural,-1,6,random 1,1,1.0,0.0,1,1,0,24
+rule 134,2,natural,-1,6,random 1,1,1.0,0.0,1,1,0,24
+rule 134,3,natural,-1,6,random 1,1,1.0,0.0,1,1,0,24
+rule 135,0,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 135,1,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 135,2,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 135,3,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 145,0,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 145,1,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 145,2,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 145,3,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 83,0,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 83,1,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 83,2,natural,-1,6,active 1,1,1.0,0.0,1,0,0,24
+rule 83,3,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 90,0,natural,-1,5,active 1,1,1.0,0.0,1,0,0,24
+rule 90,1,natural,-1,5,active 1,1,1.0,0.0,1,0,0,24
+rule 90,2,natural,-1,5,active 1,1,1.0,0.0,1,0,0,24
+rule 90,3,natural,-1,7,active 1,1,1.0,0.0,1,1,0,24
+rule 97,0,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 97,1,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 97,2,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 97,3,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 100,0,natural,-1,7,active 1,1,1.0,0.0,1,0,0,24
+rule 100,1,natural,-1,4,active 1,1,1.0,0.0,1,0,0,24
+rule 100,2,natural,-1,4,active 1,1,1.0,0.0,1,0,0,24
+rule 100,3,natural,-1,4,active 1,1,1.0,0.0,1,0,0,24
+rule 104,0,natural,-1,4,active 1,1,1.0,0.0,1,0,0,24
+rule 104,1,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 104,2,natural,-1,4,active 1,1,1.0,0.0,1,0,0,24
+rule 104,3,natural,-1,4,active 1,1,1.0,0.0,1,0,0,24
+rule 108,0,natural,-1,4,active 1,1,1.0,0.0,1,0,0,24
+rule 108,1,natural,-1,4,active 1,1,1.0,0.0,1,0,0,24
+rule 108,2,natural,-1,4,active 1,1,1.0,0.0,1,0,0,24
+rule 108,3,natural,-1,7,active 1,1,1.0,0.0,1,0,0,24
+rule 111,0,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 111,1,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 111,2,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 111,3,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 112,0,natural,-1,4,active 1,1,1.0,0.0,1,0,0,24
+rule 112,1,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 112,2,natural,-1,6,active 1,1,1.0,0.0,1,0,0,24
+rule 112,3,natural,-1,4,active 1,1,1.0,0.0,1,0,0,24
+rule 116,0,natural,-1,6,active 1,1,1.0,0.0,1,0,0,24
+rule 116,1,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 116,2,natural,-1,6,active 1,1,1.0,0.0,1,0,0,24
+rule 116,3,natural,-1,4,active 1,1,1.0,0.0,1,0,0,24
+rule 118,0,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 118,1,natural,-1,6,active 1,1,1.0,0.0,1,0,0,24
+rule 118,2,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 118,3,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 122,0,natural,-1,6,active 1,1,1.0,0.0,1,0,0,24
+rule 122,1,natural,-1,5,active 1,1,1.0,0.0,1,0,0,24
+rule 122,2,natural,-1,6,active 1,1,1.0,0.0,1,1,0,24
+rule 122,3,natural,-1,5,active 1,1,1.0,0.0,1,0,0,24
+rule 124,0,natural,-1,7,active 1,1,1.0,0.0,1,1,0,24
+rule 124,1,natural,-1,7,active 1,1,1.0,0.0,1,1,0,24
+rule 124,2,natural,-1,7,active 1,1,1.0,0.0,1,1,0,24
+rule 124,3,natural,-1,7,active 1,1,1.0,0.0,1,1,0,24
+rule 126,0,natural,-1,7,active 1,1,1.0,0.0,1,0,0,24
+rule 126,1,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 126,2,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 126,3,natural,-1,7,active 1,1,1.0,0.0,1,0,0,24
+rule 134,0,natural,-1,6,active 1,1,1.0,0.0,1,0,0,24
+rule 134,1,natural,-1,6,active 1,1,1.0,0.0,1,0,0,24
+rule 134,2,natural,-1,6,active 1,1,1.0,0.0,1,0,0,24
+rule 134,3,natural,-1,6,active 1,1,1.0,0.0,1,0,0,24
+rule 135,0,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 135,1,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 135,2,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 135,3,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 145,0,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 145,1,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 145,2,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 145,3,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 83,0,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 83,1,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 83,2,natural,-1,6,random 2,1,1.0,0.0,1,2,0,24
+rule 83,3,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 90,0,natural,-1,5,random 2,1,1.0,0.0,1,2,0,24
+rule 90,1,natural,-1,5,random 2,1,1.0,0.0,1,2,0,24
+rule 90,2,natural,-1,5,random 2,1,1.0,0.0,1,2,0,24
+rule 90,3,natural,-1,7,random 2,0,0.9085286259651184,0.0517578125,0,2,17,0
+rule 97,0,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 97,1,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 97,2,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 97,3,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 100,0,natural,-1,7,random 2,1,1.0,0.0,1,2,0,24
+rule 100,1,natural,-1,4,random 2,1,1.0,0.0,1,2,0,24
+rule 100,2,natural,-1,4,random 2,1,1.0,0.0,1,2,0,24
+rule 100,3,natural,-1,4,random 2,1,1.0,0.0,1,2,0,24
+rule 104,0,natural,-1,4,random 2,1,1.0,0.0,1,2,0,24
+rule 104,1,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 104,2,natural,-1,4,random 2,1,1.0,0.0,1,2,0,24
+rule 104,3,natural,-1,4,random 2,1,1.0,0.0,1,2,0,24
+rule 108,0,natural,-1,4,random 2,1,1.0,0.0,1,2,0,24
+rule 108,1,natural,-1,4,random 2,1,1.0,0.0,1,2,0,24
+rule 108,2,natural,-1,4,random 2,1,1.0,0.0,1,2,0,24
+rule 108,3,natural,-1,7,random 2,1,1.0,0.0,1,2,0,24
+rule 111,0,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 111,1,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 111,2,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 111,3,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 112,0,natural,-1,4,random 2,1,1.0,0.0,1,2,0,24
+rule 112,1,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 112,2,natural,-1,6,random 2,1,1.0,0.0,1,2,0,24
+rule 112,3,natural,-1,4,random 2,1,1.0,0.0,1,2,0,24
+rule 116,0,natural,-1,6,random 2,1,1.0,0.0,1,2,0,24
+rule 116,1,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 116,2,natural,-1,6,random 2,1,1.0,0.0,1,2,0,24
+rule 116,3,natural,-1,4,random 2,1,1.0,0.0,1,2,0,24
+rule 118,0,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 118,1,natural,-1,6,random 2,1,1.0,0.0,1,2,0,24
+rule 118,2,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 118,3,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 122,0,natural,-1,6,random 2,1,1.0,0.0,1,2,0,24
+rule 122,1,natural,-1,5,random 2,1,1.0,0.0,1,2,0,24
+rule 122,2,natural,-1,6,random 2,0,0.890625,0.0631510391831398,0,2,4,0
+rule 122,3,natural,-1,5,random 2,1,1.0,0.0,1,2,0,24
+rule 124,0,natural,-1,7,random 2,0,0.9612630009651184,0.010091145522892475,0,2,4,0
+rule 124,1,natural,-1,7,random 2,0,0.7552083134651184,0.1822916716337204,0,2,1,0
+rule 124,2,natural,-1,7,random 2,0,0.9391276240348816,0.0283203125,0,2,15,0
+rule 124,3,natural,-1,7,random 2,0,0.95703125,0.02473958395421505,0,2,16,0
+rule 126,0,natural,-1,7,random 2,1,1.0,0.0,1,2,0,24
+rule 126,1,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 126,2,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 126,3,natural,-1,7,random 2,1,1.0,0.0,1,2,0,24
+rule 134,0,natural,-1,6,random 2,1,1.0,0.0,1,2,0,24
+rule 134,1,natural,-1,6,random 2,1,1.0,0.0,1,2,0,24
+rule 134,2,natural,-1,6,random 2,1,1.0,0.0,1,2,0,24
+rule 134,3,natural,-1,6,random 2,1,1.0,0.0,1,2,0,24
+rule 135,0,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 135,1,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 135,2,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 135,3,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 145,0,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 145,1,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 145,2,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 145,3,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 83,0,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 83,1,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 83,2,natural,-1,6,active 2,1,1.0,0.0,1,0,0,24
+rule 83,3,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 90,0,natural,-1,5,active 2,1,1.0,0.0,1,0,0,24
+rule 90,1,natural,-1,5,active 2,1,1.0,0.0,1,0,0,24
+rule 90,2,natural,-1,5,active 2,1,1.0,0.0,1,0,0,24
+rule 90,3,natural,-1,7,active 2,1,1.0,0.0,1,1,0,24
+rule 97,0,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 97,1,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 97,2,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 97,3,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 100,0,natural,-1,7,active 2,1,1.0,0.0,1,0,0,24
+rule 100,1,natural,-1,4,active 2,1,1.0,0.0,1,0,0,24
+rule 100,2,natural,-1,4,active 2,1,1.0,0.0,1,0,0,24
+rule 100,3,natural,-1,4,active 2,1,1.0,0.0,1,0,0,24
+rule 104,0,natural,-1,4,active 2,1,1.0,0.0,1,0,0,24
+rule 104,1,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 104,2,natural,-1,4,active 2,1,1.0,0.0,1,0,0,24
+rule 104,3,natural,-1,4,active 2,1,1.0,0.0,1,0,0,24
+rule 108,0,natural,-1,4,active 2,1,1.0,0.0,1,0,0,24
+rule 108,1,natural,-1,4,active 2,1,1.0,0.0,1,0,0,24
+rule 108,2,natural,-1,4,active 2,1,1.0,0.0,1,0,0,24
+rule 108,3,natural,-1,7,active 2,1,1.0,0.0,1,0,0,24
+rule 111,0,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 111,1,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 111,2,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 111,3,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 112,0,natural,-1,4,active 2,1,1.0,0.0,1,0,0,24
+rule 112,1,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 112,2,natural,-1,6,active 2,1,1.0,0.0,1,0,0,24
+rule 112,3,natural,-1,4,active 2,1,1.0,0.0,1,0,0,24
+rule 116,0,natural,-1,6,active 2,1,1.0,0.0,1,0,0,24
+rule 116,1,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 116,2,natural,-1,6,active 2,1,1.0,0.0,1,0,0,24
+rule 116,3,natural,-1,4,active 2,1,1.0,0.0,1,0,0,24
+rule 118,0,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 118,1,natural,-1,6,active 2,1,1.0,0.0,1,0,0,24
+rule 118,2,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 118,3,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 122,0,natural,-1,6,active 2,1,1.0,0.0,1,0,0,24
+rule 122,1,natural,-1,5,active 2,1,1.0,0.0,1,0,0,24
+rule 122,2,natural,-1,6,active 2,1,1.0,0.0,1,1,0,24
+rule 122,3,natural,-1,5,active 2,1,1.0,0.0,1,0,0,24
+rule 124,0,natural,-1,7,active 2,1,1.0,0.0,1,1,0,24
+rule 124,1,natural,-1,7,active 2,1,1.0,0.0,1,1,0,24
+rule 124,2,natural,-1,7,active 2,1,1.0,0.0,1,1,0,24
+rule 124,3,natural,-1,7,active 2,1,1.0,0.0,1,1,0,24
+rule 126,0,natural,-1,7,active 2,1,1.0,0.0,1,0,0,24
+rule 126,1,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 126,2,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 126,3,natural,-1,7,active 2,1,1.0,0.0,1,0,0,24
+rule 134,0,natural,-1,6,active 2,1,1.0,0.0,1,0,0,24
+rule 134,1,natural,-1,6,active 2,1,1.0,0.0,1,0,0,24
+rule 134,2,natural,-1,6,active 2,1,1.0,0.0,1,0,0,24
+rule 134,3,natural,-1,6,active 2,1,1.0,0.0,1,0,0,24
+rule 135,0,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 135,1,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 135,2,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 135,3,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 145,0,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 145,1,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 145,2,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 145,3,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 83,0,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 83,1,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 83,2,natural,-1,6,random 4,1,1.0,0.0,1,4,0,24
+rule 83,3,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 90,0,natural,-1,5,random 4,1,1.0,0.0,1,4,0,24
+rule 90,1,natural,-1,5,random 4,1,1.0,0.0,1,4,0,24
+rule 90,2,natural,-1,5,random 4,1,1.0,0.0,1,4,0,24
+rule 90,3,natural,-1,7,random 4,0,0.9046223759651184,0.0472005195915699,0,4,9,0
+rule 97,0,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 97,1,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 97,2,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 97,3,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 100,0,natural,-1,7,random 4,1,1.0,0.0,1,4,0,24
+rule 100,1,natural,-1,4,random 4,1,1.0,0.0,1,4,0,24
+rule 100,2,natural,-1,4,random 4,1,1.0,0.0,1,4,0,24
+rule 100,3,natural,-1,4,random 4,1,1.0,0.0,1,4,0,24
+rule 104,0,natural,-1,4,random 4,1,1.0,0.0,1,4,0,24
+rule 104,1,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 104,2,natural,-1,4,random 4,1,1.0,0.0,1,4,0,24
+rule 104,3,natural,-1,4,random 4,1,1.0,0.0,1,4,0,24
+rule 108,0,natural,-1,4,random 4,1,1.0,0.0,1,4,0,24
+rule 108,1,natural,-1,4,random 4,1,1.0,0.0,1,4,0,24
+rule 108,2,natural,-1,4,random 4,1,1.0,0.0,1,4,0,24
+rule 108,3,natural,-1,7,random 4,1,1.0,0.0,1,4,0,24
+rule 111,0,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 111,1,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 111,2,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 111,3,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 112,0,natural,-1,4,random 4,1,1.0,0.0,1,4,0,24
+rule 112,1,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 112,2,natural,-1,6,random 4,1,1.0,0.0,1,4,0,24
+rule 112,3,natural,-1,4,random 4,1,1.0,0.0,1,4,0,24
+rule 116,0,natural,-1,6,random 4,1,1.0,0.0,1,4,0,24
+rule 116,1,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 116,2,natural,-1,6,random 4,1,1.0,0.0,1,4,0,24
+rule 116,3,natural,-1,4,random 4,1,1.0,0.0,1,4,0,24
+rule 118,0,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 118,1,natural,-1,6,random 4,1,1.0,0.0,1,4,0,24
+rule 118,2,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 118,3,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 122,0,natural,-1,6,random 4,1,1.0,0.0,1,4,0,24
+rule 122,1,natural,-1,5,random 4,1,1.0,0.0,1,4,0,24
+rule 122,2,natural,-1,6,random 4,0,0.890625,0.0631510391831398,0,4,4,0
+rule 122,3,natural,-1,5,random 4,1,1.0,0.0,1,4,0,24
+rule 124,0,natural,-1,7,random 4,0,0.9612630009651184,0.010091145522892475,0,4,4,0
+rule 124,1,natural,-1,7,random 4,0,0.7552083134651184,0.1822916716337204,0,4,1,0
+rule 124,2,natural,-1,7,random 4,0,0.9261067509651184,0.015299479477107525,0,4,1,0
+rule 124,3,natural,-1,7,random 4,0,0.9612630009651184,0.010091145522892475,0,4,4,0
+rule 126,0,natural,-1,7,random 4,1,1.0,0.0,1,4,0,24
+rule 126,1,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 126,2,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 126,3,natural,-1,7,random 4,1,1.0,0.0,1,4,0,24
+rule 134,0,natural,-1,6,random 4,1,1.0,0.0,1,4,0,24
+rule 134,1,natural,-1,6,random 4,1,1.0,0.0,1,4,0,24
+rule 134,2,natural,-1,6,random 4,1,1.0,0.0,1,4,0,24
+rule 134,3,natural,-1,6,random 4,1,1.0,0.0,1,4,0,24
+rule 135,0,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 135,1,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 135,2,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 135,3,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 145,0,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 145,1,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 145,2,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 145,3,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 83,0,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 83,1,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 83,2,natural,-1,6,active 4,1,1.0,0.0,1,0,0,24
+rule 83,3,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 90,0,natural,-1,5,active 4,1,1.0,0.0,1,0,0,24
+rule 90,1,natural,-1,5,active 4,1,1.0,0.0,1,0,0,24
+rule 90,2,natural,-1,5,active 4,1,1.0,0.0,1,0,0,24
+rule 90,3,natural,-1,7,active 4,1,1.0,0.0,1,1,0,24
+rule 97,0,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 97,1,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 97,2,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 97,3,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 100,0,natural,-1,7,active 4,1,1.0,0.0,1,0,0,24
+rule 100,1,natural,-1,4,active 4,1,1.0,0.0,1,0,0,24
+rule 100,2,natural,-1,4,active 4,1,1.0,0.0,1,0,0,24
+rule 100,3,natural,-1,4,active 4,1,1.0,0.0,1,0,0,24
+rule 104,0,natural,-1,4,active 4,1,1.0,0.0,1,0,0,24
+rule 104,1,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 104,2,natural,-1,4,active 4,1,1.0,0.0,1,0,0,24
+rule 104,3,natural,-1,4,active 4,1,1.0,0.0,1,0,0,24
+rule 108,0,natural,-1,4,active 4,1,1.0,0.0,1,0,0,24
+rule 108,1,natural,-1,4,active 4,1,1.0,0.0,1,0,0,24
+rule 108,2,natural,-1,4,active 4,1,1.0,0.0,1,0,0,24
+rule 108,3,natural,-1,7,active 4,1,1.0,0.0,1,0,0,24
+rule 111,0,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 111,1,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 111,2,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 111,3,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 112,0,natural,-1,4,active 4,1,1.0,0.0,1,0,0,24
+rule 112,1,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 112,2,natural,-1,6,active 4,1,1.0,0.0,1,0,0,24
+rule 112,3,natural,-1,4,active 4,1,1.0,0.0,1,0,0,24
+rule 116,0,natural,-1,6,active 4,1,1.0,0.0,1,0,0,24
+rule 116,1,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 116,2,natural,-1,6,active 4,1,1.0,0.0,1,0,0,24
+rule 116,3,natural,-1,4,active 4,1,1.0,0.0,1,0,0,24
+rule 118,0,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 118,1,natural,-1,6,active 4,1,1.0,0.0,1,0,0,24
+rule 118,2,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 118,3,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 122,0,natural,-1,6,active 4,1,1.0,0.0,1,0,0,24
+rule 122,1,natural,-1,5,active 4,1,1.0,0.0,1,0,0,24
+rule 122,2,natural,-1,6,active 4,1,1.0,0.0,1,1,0,24
+rule 122,3,natural,-1,5,active 4,1,1.0,0.0,1,0,0,24
+rule 124,0,natural,-1,7,active 4,1,1.0,0.0,1,1,0,24
+rule 124,1,natural,-1,7,active 4,1,1.0,0.0,1,1,0,24
+rule 124,2,natural,-1,7,active 4,1,1.0,0.0,1,1,0,24
+rule 124,3,natural,-1,7,active 4,1,1.0,0.0,1,1,0,24
+rule 126,0,natural,-1,7,active 4,1,1.0,0.0,1,0,0,24
+rule 126,1,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 126,2,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 126,3,natural,-1,7,active 4,1,1.0,0.0,1,0,0,24
+rule 134,0,natural,-1,6,active 4,1,1.0,0.0,1,0,0,24
+rule 134,1,natural,-1,6,active 4,1,1.0,0.0,1,0,0,24
+rule 134,2,natural,-1,6,active 4,1,1.0,0.0,1,0,0,24
+rule 134,3,natural,-1,6,active 4,1,1.0,0.0,1,0,0,24
+rule 135,0,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 135,1,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 135,2,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 135,3,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 145,0,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 145,1,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 145,2,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 145,3,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 83,0,flip,53,8,neural,0,0.8098958134651184,0.09765625,0,0,24,0
+rule 83,1,flip,106,8,neural,0,0.98828125,0.00390625,0,0,24,0
+rule 83,2,flip,92,6,neural,0,0.9921875,0.0078125,0,0,24,0
+rule 83,3,flip,113,8,neural,0,0.833984375,0.0475260429084301,0,0,24,0
+rule 90,0,flip,49,5,neural,0,0.8033854365348816,0.125,0,0,24,0
+rule 90,1,flip,117,5,neural,0,0.9388020634651184,0.0533854179084301,0,0,24,0
+rule 90,2,flip,105,5,neural,0,0.9388020634651184,0.0533854179084301,0,0,24,0
+rule 90,3,flip,68,7,neural,0,0.8636067509651184,0.0543619804084301,0,0,24,0
+rule 97,0,flip,29,8,neural,0,0.8776041865348816,0.052734375,0,0,24,0
+rule 97,1,flip,22,8,neural,0,0.8942057490348816,0.0361328125,0,0,24,0
+rule 97,2,flip,118,8,neural,0,0.8287760615348816,0.0592447929084301,0,0,24,0
+rule 97,3,flip,84,8,neural,0,0.8938801884651184,0.0442708320915699,0,0,24,0
+rule 100,0,flip,119,7,neural,0,0.984375,0.0,0,0,24,0
+rule 100,1,flip,89,4,neural,0,0.9856770634651184,0.0013020833721384406,0,0,24,0
+rule 100,2,flip,117,4,neural,0,0.984375,0.0,0,0,24,0
+rule 100,3,flip,46,4,neural,0,0.9921875,0.0078125,0,0,24,0
+rule 104,0,flip,20,4,neural,0,0.9921875,0.0078125,0,0,24,0
+rule 104,1,flip,19,8,neural,0,0.9124348759651184,0.02766927145421505,0,0,24,0
+rule 104,2,flip,22,4,neural,0,0.9921875,0.0078125,0,0,24,0
+rule 104,3,flip,67,4,neural,0,0.9921875,0.0078125,0,0,24,0
+rule 108,0,flip,20,4,neural,0,0.9921875,0.0078125,0,0,24,0
+rule 108,1,flip,20,4,neural,0,0.9921875,0.0078125,0,0,24,0
+rule 108,2,flip,0,4,neural,0,0.9921875,0.0078125,0,0,24,0
+rule 108,3,flip,14,7,neural,0,0.9899088740348816,0.0055338540114462376,0,0,24,0
+rule 111,0,flip,16,8,neural,0,0.634765625,0.0904947891831398,0,0,24,0
+rule 111,1,flip,50,8,neural,0,0.6350911259651184,0.0797526016831398,0,0,24,0
+rule 111,2,flip,62,8,neural,0,0.5641276240348816,0.0458984375,0,0,24,0
+rule 111,3,flip,13,8,neural,0,0.9085286259651184,0.02311197854578495,0,0,24,0
+rule 112,0,flip,58,4,neural,0,0.99609375,0.00390625,0,0,24,0
+rule 112,1,flip,82,8,neural,0,0.9921875,0.0078125,0,0,24,0
+rule 112,2,flip,49,6,neural,0,0.9921875,0.0078125,0,0,24,0
+rule 112,3,flip,123,4,neural,1,1.0,0.0,1,0,24,24
+rule 116,0,flip,33,6,neural,0,0.9921875,0.0078125,0,0,24,0
+rule 116,1,flip,5,8,neural,0,0.9694010615348816,0.0006510416860692203,0,0,24,0
+rule 116,2,flip,108,6,neural,0,0.9921875,0.0078125,0,0,24,0
+rule 116,3,flip,48,4,neural,0,0.9775390625,0.008138020522892475,0,0,24,0
+rule 118,0,flip,5,8,neural,0,0.4990234375,0.1246744766831398,0,0,24,0
+rule 118,1,flip,116,6,neural,0,0.8684895634651184,0.1315104216337204,0,0,24,0
+rule 118,2,flip,117,8,neural,0,0.5419921875,0.1962890625,0,0,24,0
+rule 118,3,flip,68,8,neural,0,0.7822265625,0.0843098983168602,0,0,24,0
+rule 122,0,flip,6,6,neural,0,0.771484375,0.0436197929084301,0,0,24,0
+rule 122,1,flip,96,5,neural,0,0.90234375,0.09765625,0,0,24,0
+rule 122,2,flip,76,6,neural,0,0.7819010615348816,0.0598958320915699,0,0,24,0
+rule 122,3,flip,50,5,neural,0,0.99609375,0.00390625,0,0,24,1
+rule 124,0,flip,117,7,neural,0,0.9046223759651184,0.0550130195915699,0,0,24,0
+rule 124,1,flip,0,7,neural,0,0.6806640625,0.1344401091337204,0,0,24,0
+rule 124,2,flip,12,7,neural,0,0.8736979365348816,0.0670572891831398,0,0,24,0
+rule 124,3,flip,42,7,neural,0,0.9176432490348816,0.0380859375,0,0,24,0
+rule 126,0,flip,26,7,neural,0,0.8268229365348816,0.1184895858168602,0,0,24,0
+rule 126,1,flip,70,8,neural,0,0.57421875,0.0540364570915699,0,0,24,0
+rule 126,2,flip,115,8,neural,0,0.6640625,0.064453125,0,0,24,0
+rule 126,3,flip,2,7,neural,0,0.8043619990348816,0.0973307266831398,0,0,24,0
+rule 134,0,flip,57,6,neural,0,0.9775390625,0.0185546875,0,0,24,0
+rule 134,1,flip,88,6,neural,0,0.9807942509651184,0.0042317709885537624,0,0,24,0
+rule 134,2,flip,96,6,neural,0,0.9807942509651184,0.0048828125,0,0,24,0
+rule 134,3,flip,103,6,neural,0,0.9697265625,0.0022786457557231188,0,0,24,0
+rule 135,0,flip,16,8,neural,0,0.6197916865348816,0.0670572891831398,0,0,24,0
+rule 135,1,flip,44,8,neural,0,0.8024088740348816,0.0738932266831398,0,0,24,0
+rule 135,2,flip,77,8,neural,0,0.8138020634651184,0.0930989608168602,0,0,24,0
+rule 135,3,flip,100,8,neural,0,0.810546875,0.1041666641831398,0,0,24,0
+rule 145,0,flip,57,8,neural,0,0.6842448115348816,0.1243489608168602,0,0,24,0
+rule 145,1,flip,55,8,neural,0,0.8766276240348816,0.02766927145421505,0,0,24,0
+rule 145,2,flip,53,8,neural,0,0.6396484375,0.1044921875,0,0,24,0
+rule 145,3,flip,86,8,neural,0,0.59765625,0.0911458358168602,0,0,24,0
+rule 83,0,flip,53,8,lookup,1,1.0,0.0,1,0,0,24
+rule 83,1,flip,106,8,lookup,1,1.0,0.0,1,0,0,24
+rule 83,2,flip,92,6,lookup,1,1.0,0.0,0,0,0,24
+rule 83,3,flip,113,8,lookup,1,1.0,0.0,1,0,0,24
+rule 90,0,flip,49,5,lookup,1,1.0,0.0,1,0,0,24
+rule 90,1,flip,117,5,lookup,0,0.9778645634651184,0.0078125,0,0,0,14
+rule 90,2,flip,105,5,lookup,0,0.9778645634651184,0.0078125,0,0,0,14
+rule 90,3,flip,68,7,lookup,1,1.0,0.0,0,0,0,24
+rule 97,0,flip,29,8,lookup,1,1.0,0.0,1,0,0,24
+rule 97,1,flip,22,8,lookup,1,1.0,0.0,1,0,0,24
+rule 97,2,flip,118,8,lookup,1,1.0,0.0,1,0,0,24
+rule 97,3,flip,84,8,lookup,1,1.0,0.0,1,0,0,24
+rule 100,0,flip,119,7,lookup,1,1.0,0.0,1,0,0,24
+rule 100,1,flip,89,4,lookup,1,1.0,0.0,1,0,0,24
+rule 100,2,flip,117,4,lookup,1,1.0,0.0,1,0,0,24
+rule 100,3,flip,46,4,lookup,1,1.0,0.0,0,0,0,24
+rule 104,0,flip,20,4,lookup,1,1.0,0.0,1,0,0,24
+rule 104,1,flip,19,8,lookup,1,1.0,0.0,1,0,0,24
+rule 104,2,flip,22,4,lookup,1,1.0,0.0,1,0,0,24
+rule 104,3,flip,67,4,lookup,1,1.0,0.0,1,0,0,24
+rule 108,0,flip,20,4,lookup,0,0.984375,0.015625,0,0,0,0
+rule 108,1,flip,20,4,lookup,0,0.984375,0.015625,0,0,0,0
+rule 108,2,flip,0,4,lookup,1,1.0,0.0,1,0,0,24
+rule 108,3,flip,14,7,lookup,1,1.0,0.0,1,0,0,24
+rule 111,0,flip,16,8,lookup,1,1.0,0.0,1,0,0,24
+rule 111,1,flip,50,8,lookup,1,1.0,0.0,1,0,0,24
+rule 111,2,flip,62,8,lookup,1,1.0,0.0,1,0,0,24
+rule 111,3,flip,13,8,lookup,1,1.0,0.0,1,0,0,24
+rule 112,0,flip,58,4,lookup,0,0.9921875,0.0078125,0,0,0,0
+rule 112,1,flip,82,8,lookup,1,1.0,0.0,1,0,0,24
+rule 112,2,flip,49,6,lookup,1,1.0,0.0,0,0,0,24
+rule 112,3,flip,123,4,lookup,1,1.0,0.0,1,0,0,24
+rule 116,0,flip,33,6,lookup,0,0.9921875,0.0078125,0,0,0,0
+rule 116,1,flip,5,8,lookup,1,1.0,0.0,1,0,0,24
+rule 116,2,flip,108,6,lookup,0,0.9921875,0.0078125,0,0,0,0
+rule 116,3,flip,48,4,lookup,0,0.9772135615348816,0.0078125,0,0,0,0
+rule 118,0,flip,5,8,lookup,1,1.0,0.0,1,0,0,24
+rule 118,1,flip,116,6,lookup,0,0.9075520634651184,0.046875,0,0,0,1
+rule 118,2,flip,117,8,lookup,1,1.0,0.0,1,0,0,24
+rule 118,3,flip,68,8,lookup,1,1.0,0.0,1,0,0,24
+rule 122,0,flip,6,6,lookup,0,0.9306640625,0.0530598945915699,0,0,0,1
+rule 122,1,flip,96,5,lookup,1,1.0,0.0,1,0,0,24
+rule 122,2,flip,76,6,lookup,0,0.8883463740348816,0.0524088554084301,0,0,0,0
+rule 122,3,flip,50,5,lookup,1,1.0,0.0,1,0,0,24
+rule 124,0,flip,117,7,lookup,0,0.9228515625,0.015299479477107525,0,0,0,0
+rule 124,1,flip,0,7,lookup,0,0.6832682490348816,0.1337890625,0,0,0,0
+rule 124,2,flip,12,7,lookup,0,0.8974609375,0.0166015625,0,0,0,0
+rule 124,3,flip,42,7,lookup,0,0.9368489384651184,0.013020833022892475,0,0,0,0
+rule 126,0,flip,26,7,lookup,0,0.916015625,0.033203125,0,0,0,2
+rule 126,1,flip,70,8,lookup,1,1.0,0.0,1,0,0,24
+rule 126,2,flip,115,8,lookup,1,1.0,0.0,1,0,0,24
+rule 126,3,flip,2,7,lookup,0,0.8958333134651184,0.0462239570915699,0,0,0,0
+rule 134,0,flip,57,6,lookup,1,1.0,0.0,1,0,0,24
+rule 134,1,flip,88,6,lookup,1,1.0,0.0,1,0,0,24
+rule 134,2,flip,96,6,lookup,1,1.0,0.0,1,0,0,24
+rule 134,3,flip,103,6,lookup,0,0.9886067509651184,0.011393229477107525,0,0,0,0
+rule 135,0,flip,16,8,lookup,1,1.0,0.0,1,0,0,24
+rule 135,1,flip,44,8,lookup,1,1.0,0.0,1,0,0,24
+rule 135,2,flip,77,8,lookup,1,1.0,0.0,1,0,0,24
+rule 135,3,flip,100,8,lookup,1,1.0,0.0,1,0,0,24
+rule 145,0,flip,57,8,lookup,1,1.0,0.0,1,0,0,24
+rule 145,1,flip,55,8,lookup,1,1.0,0.0,1,0,0,24
+rule 145,2,flip,53,8,lookup,1,1.0,0.0,1,0,0,24
+rule 145,3,flip,86,8,lookup,1,1.0,0.0,1,0,0,24
+rule 83,0,flip,53,8,constrained,1,1.0,0.0,1,0,0,24
+rule 83,1,flip,106,8,constrained,1,1.0,0.0,1,0,0,24
+rule 83,2,flip,92,6,constrained,0,0.9925130009651184,0.0074869790114462376,0,0,2,1
+rule 83,3,flip,113,8,constrained,1,1.0,0.0,1,0,0,24
+rule 90,0,flip,49,5,constrained,1,1.0,0.0,1,0,0,24
+rule 90,1,flip,117,5,constrained,0,0.9899088740348816,0.0042317709885537624,0,0,7,18
+rule 90,2,flip,105,5,constrained,0,0.9899088740348816,0.0042317709885537624,0,0,7,18
+rule 90,3,flip,68,7,constrained,0,0.8932291865348816,0.044921875,0,0,24,0
+rule 97,0,flip,29,8,constrained,1,1.0,0.0,1,0,0,24
+rule 97,1,flip,22,8,constrained,1,1.0,0.0,1,0,0,24
+rule 97,2,flip,118,8,constrained,1,1.0,0.0,1,0,0,24
+rule 97,3,flip,84,8,constrained,1,1.0,0.0,1,0,0,24
+rule 100,0,flip,119,7,constrained,1,1.0,0.0,1,0,0,24
+rule 100,1,flip,89,4,constrained,1,1.0,0.0,1,0,0,24
+rule 100,2,flip,117,4,constrained,1,1.0,0.0,1,0,0,24
+rule 100,3,flip,46,4,constrained,1,1.0,0.0,0,0,24,24
+rule 104,0,flip,20,4,constrained,1,1.0,0.0,1,0,0,24
+rule 104,1,flip,19,8,constrained,1,1.0,0.0,1,0,0,24
+rule 104,2,flip,22,4,constrained,1,1.0,0.0,1,0,0,24
+rule 104,3,flip,67,4,constrained,1,1.0,0.0,1,0,0,24
+rule 108,0,flip,20,4,constrained,0,0.9921875,0.0078125,0,0,1,0
+rule 108,1,flip,20,4,constrained,0,0.9921875,0.0078125,0,0,1,0
+rule 108,2,flip,0,4,constrained,1,1.0,0.0,1,0,0,24
+rule 108,3,flip,14,7,constrained,1,1.0,0.0,1,0,0,24
+rule 111,0,flip,16,8,constrained,1,1.0,0.0,1,0,0,24
+rule 111,1,flip,50,8,constrained,1,1.0,0.0,1,0,0,24
+rule 111,2,flip,62,8,constrained,1,1.0,0.0,1,0,0,24
+rule 111,3,flip,13,8,constrained,1,1.0,0.0,1,0,0,24
+rule 112,0,flip,58,4,constrained,0,0.9921875,0.0078125,0,0,1,0
+rule 112,1,flip,82,8,constrained,1,1.0,0.0,1,0,0,24
+rule 112,2,flip,49,6,constrained,1,1.0,0.0,0,0,24,24
+rule 112,3,flip,123,4,constrained,1,1.0,0.0,1,0,0,24
+rule 116,0,flip,33,6,constrained,0,0.9921875,0.0078125,0,0,24,0
+rule 116,1,flip,5,8,constrained,1,1.0,0.0,1,0,0,24
+rule 116,2,flip,108,6,constrained,0,0.9921875,0.0078125,0,0,24,0
+rule 116,3,flip,48,4,constrained,0,0.9772135615348816,0.0078125,0,0,24,0
+rule 118,0,flip,5,8,constrained,1,1.0,0.0,1,0,0,24
+rule 118,1,flip,116,6,constrained,0,0.91015625,0.044921875,0,0,23,2
+rule 118,2,flip,117,8,constrained,1,1.0,0.0,1,0,0,24
+rule 118,3,flip,68,8,constrained,1,1.0,0.0,1,0,0,24
+rule 122,0,flip,6,6,constrained,0,0.9970703125,0.0009765625,0,0,24,20
+rule 122,1,flip,96,5,constrained,1,1.0,0.0,1,0,0,24
+rule 122,2,flip,76,6,constrained,0,0.8987630009651184,0.0511067695915699,0,0,24,0
+rule 122,3,flip,50,5,constrained,1,1.0,0.0,1,0,0,24
+rule 124,0,flip,117,7,constrained,0,0.9228515625,0.015299479477107525,0,0,24,0
+rule 124,1,flip,0,7,constrained,0,0.6832682490348816,0.1337890625,0,0,24,0
+rule 124,2,flip,12,7,constrained,0,0.8974609375,0.0166015625,0,0,24,0
+rule 124,3,flip,42,7,constrained,0,0.9368489384651184,0.013020833022892475,0,0,24,0
+rule 126,0,flip,26,7,constrained,0,0.916015625,0.033203125,0,0,22,2
+rule 126,1,flip,70,8,constrained,1,1.0,0.0,1,0,0,24
+rule 126,2,flip,115,8,constrained,1,1.0,0.0,1,0,0,24
+rule 126,3,flip,2,7,constrained,0,0.8958333134651184,0.0462239570915699,0,0,24,0
+rule 134,0,flip,57,6,constrained,1,1.0,0.0,1,0,0,24
+rule 134,1,flip,88,6,constrained,1,1.0,0.0,1,0,0,24
+rule 134,2,flip,96,6,constrained,1,1.0,0.0,1,0,0,24
+rule 134,3,flip,103,6,constrained,0,0.9983723759651184,0.00032552084303461015,0,0,1,0
+rule 135,0,flip,16,8,constrained,1,1.0,0.0,1,0,0,24
+rule 135,1,flip,44,8,constrained,1,1.0,0.0,1,0,0,24
+rule 135,2,flip,77,8,constrained,1,1.0,0.0,1,0,0,24
+rule 135,3,flip,100,8,constrained,1,1.0,0.0,1,0,0,24
+rule 145,0,flip,57,8,constrained,1,1.0,0.0,1,0,0,24
+rule 145,1,flip,55,8,constrained,1,1.0,0.0,1,0,0,24
+rule 145,2,flip,53,8,constrained,1,1.0,0.0,1,0,0,24
+rule 145,3,flip,86,8,constrained,1,1.0,0.0,1,0,0,24
+rule 83,0,flip,53,8,random 1,1,1.0,0.0,1,1,0,24
+rule 83,1,flip,106,8,random 1,1,1.0,0.0,1,1,0,24
+rule 83,2,flip,92,6,random 1,0,0.9925130009651184,0.0074869790114462376,0,1,2,1
+rule 83,3,flip,113,8,random 1,1,1.0,0.0,1,1,0,24
+rule 90,0,flip,49,5,random 1,1,1.0,0.0,1,1,0,24
+rule 90,1,flip,117,5,random 1,0,0.9964192509651184,0.0029296875,0,1,7,20
+rule 90,2,flip,105,5,random 1,0,0.9908854365348816,0.0045572915114462376,0,1,7,18
+rule 90,3,flip,68,7,random 1,0,0.89453125,0.0436197929084301,0,1,22,0
+rule 97,0,flip,29,8,random 1,1,1.0,0.0,1,1,0,24
+rule 97,1,flip,22,8,random 1,1,1.0,0.0,1,1,0,24
+rule 97,2,flip,118,8,random 1,1,1.0,0.0,1,1,0,24
+rule 97,3,flip,84,8,random 1,1,1.0,0.0,1,1,0,24
+rule 100,0,flip,119,7,random 1,1,1.0,0.0,1,1,0,24
+rule 100,1,flip,89,4,random 1,1,1.0,0.0,1,1,0,24
+rule 100,2,flip,117,4,random 1,1,1.0,0.0,1,1,0,24
+rule 100,3,flip,46,4,random 1,1,1.0,0.0,0,1,10,24
+rule 104,0,flip,20,4,random 1,1,1.0,0.0,1,1,0,24
+rule 104,1,flip,19,8,random 1,1,1.0,0.0,1,1,0,24
+rule 104,2,flip,22,4,random 1,1,1.0,0.0,1,1,0,24
+rule 104,3,flip,67,4,random 1,1,1.0,0.0,1,1,0,24
+rule 108,0,flip,20,4,random 1,0,0.9921875,0.0078125,0,1,1,0
+rule 108,1,flip,20,4,random 1,0,0.9921875,0.0078125,0,1,1,0
+rule 108,2,flip,0,4,random 1,1,1.0,0.0,1,1,0,24
+rule 108,3,flip,14,7,random 1,1,1.0,0.0,1,1,0,24
+rule 111,0,flip,16,8,random 1,1,1.0,0.0,1,1,0,24
+rule 111,1,flip,50,8,random 1,1,1.0,0.0,1,1,0,24
+rule 111,2,flip,62,8,random 1,1,1.0,0.0,1,1,0,24
+rule 111,3,flip,13,8,random 1,1,1.0,0.0,1,1,0,24
+rule 112,0,flip,58,4,random 1,0,0.9921875,0.0078125,0,1,1,0
+rule 112,1,flip,82,8,random 1,1,1.0,0.0,1,1,0,24
+rule 112,2,flip,49,6,random 1,1,1.0,0.0,0,1,21,24
+rule 112,3,flip,123,4,random 1,1,1.0,0.0,1,1,0,24
+rule 116,0,flip,33,6,random 1,0,0.9977213740348816,0.0022786457557231188,0,1,7,0
+rule 116,1,flip,5,8,random 1,1,1.0,0.0,1,1,0,24
+rule 116,2,flip,108,6,random 1,0,0.9957682490348816,0.0042317709885537624,0,1,13,0
+rule 116,3,flip,48,4,random 1,0,0.9501953125,0.02115885354578495,0,1,13,0
+rule 118,0,flip,5,8,random 1,1,1.0,0.0,1,1,0,24
+rule 118,1,flip,116,6,random 1,1,1.0,0.0,1,1,0,24
+rule 118,2,flip,117,8,random 1,1,1.0,0.0,1,1,0,24
+rule 118,3,flip,68,8,random 1,1,1.0,0.0,1,1,0,24
+rule 122,0,flip,6,6,random 1,0,0.9970703125,0.00032552084303461015,0,1,23,20
+rule 122,1,flip,96,5,random 1,1,1.0,0.0,1,1,0,24
+rule 122,2,flip,76,6,random 1,0,0.890625,0.0631510391831398,0,1,4,0
+rule 122,3,flip,50,5,random 1,1,1.0,0.0,1,1,0,24
+rule 124,0,flip,117,7,random 1,0,0.9326171875,0.013997395522892475,0,1,7,0
+rule 124,1,flip,0,7,random 1,0,0.6090494990348816,0.2770182192325592,0,1,16,0
+rule 124,2,flip,12,7,random 1,0,0.8968098759651184,0.02506510354578495,0,1,23,0
+rule 124,3,flip,42,7,random 1,0,0.9361979365348816,0.029296875,0,1,19,0
+rule 126,0,flip,26,7,random 1,0,0.9501953125,0.0224609375,0,1,12,2
+rule 126,1,flip,70,8,random 1,1,1.0,0.0,1,1,0,24
+rule 126,2,flip,115,8,random 1,1,1.0,0.0,1,1,0,24
+rule 126,3,flip,2,7,random 1,0,0.9189453125,0.0485026054084301,0,1,12,0
+rule 134,0,flip,57,6,random 1,1,1.0,0.0,1,1,0,24
+rule 134,1,flip,88,6,random 1,1,1.0,0.0,1,1,0,24
+rule 134,2,flip,96,6,random 1,1,1.0,0.0,1,1,0,24
+rule 134,3,flip,103,6,random 1,0,0.9983723759651184,0.00032552084303461015,0,1,1,0
+rule 135,0,flip,16,8,random 1,1,1.0,0.0,1,1,0,24
+rule 135,1,flip,44,8,random 1,1,1.0,0.0,1,1,0,24
+rule 135,2,flip,77,8,random 1,1,1.0,0.0,1,1,0,24
+rule 135,3,flip,100,8,random 1,1,1.0,0.0,1,1,0,24
+rule 145,0,flip,57,8,random 1,1,1.0,0.0,1,1,0,24
+rule 145,1,flip,55,8,random 1,1,1.0,0.0,1,1,0,24
+rule 145,2,flip,53,8,random 1,1,1.0,0.0,1,1,0,24
+rule 145,3,flip,86,8,random 1,1,1.0,0.0,1,1,0,24
+rule 83,0,flip,53,8,active 1,1,1.0,0.0,1,0,0,24
+rule 83,1,flip,106,8,active 1,1,1.0,0.0,1,0,0,24
+rule 83,2,flip,92,6,active 1,0,0.9925130009651184,0.0074869790114462376,0,1,1,1
+rule 83,3,flip,113,8,active 1,1,1.0,0.0,1,0,0,24
+rule 90,0,flip,49,5,active 1,1,1.0,0.0,1,0,0,24
+rule 90,1,flip,117,5,active 1,0,0.9964192509651184,0.0029296875,0,1,7,20
+rule 90,2,flip,105,5,active 1,0,0.9964192509651184,0.0029296875,0,1,7,20
+rule 90,3,flip,68,7,active 1,1,1.0,0.0,1,1,0,24
+rule 97,0,flip,29,8,active 1,1,1.0,0.0,1,0,0,24
+rule 97,1,flip,22,8,active 1,1,1.0,0.0,1,0,0,24
+rule 97,2,flip,118,8,active 1,1,1.0,0.0,1,0,0,24
+rule 97,3,flip,84,8,active 1,1,1.0,0.0,1,0,0,24
+rule 100,0,flip,119,7,active 1,1,1.0,0.0,1,0,0,24
+rule 100,1,flip,89,4,active 1,1,1.0,0.0,1,0,0,24
+rule 100,2,flip,117,4,active 1,1,1.0,0.0,1,0,0,24
+rule 100,3,flip,46,4,active 1,1,1.0,0.0,1,1,0,24
+rule 104,0,flip,20,4,active 1,1,1.0,0.0,1,0,0,24
+rule 104,1,flip,19,8,active 1,1,1.0,0.0,1,0,0,24
+rule 104,2,flip,22,4,active 1,1,1.0,0.0,1,0,0,24
+rule 104,3,flip,67,4,active 1,1,1.0,0.0,1,0,0,24
+rule 108,0,flip,20,4,active 1,1,1.0,0.0,1,1,0,24
+rule 108,1,flip,20,4,active 1,1,1.0,0.0,1,1,0,24
+rule 108,2,flip,0,4,active 1,1,1.0,0.0,1,0,0,24
+rule 108,3,flip,14,7,active 1,1,1.0,0.0,1,0,0,24
+rule 111,0,flip,16,8,active 1,1,1.0,0.0,1,0,0,24
+rule 111,1,flip,50,8,active 1,1,1.0,0.0,1,0,0,24
+rule 111,2,flip,62,8,active 1,1,1.0,0.0,1,0,0,24
+rule 111,3,flip,13,8,active 1,1,1.0,0.0,1,0,0,24
+rule 112,0,flip,58,4,active 1,1,1.0,0.0,1,1,0,24
+rule 112,1,flip,82,8,active 1,1,1.0,0.0,1,0,0,24
+rule 112,2,flip,49,6,active 1,1,1.0,0.0,1,1,0,24
+rule 112,3,flip,123,4,active 1,1,1.0,0.0,1,0,0,24
+rule 116,0,flip,33,6,active 1,1,1.0,0.0,1,1,0,24
+rule 116,1,flip,5,8,active 1,1,1.0,0.0,1,0,0,24
+rule 116,2,flip,108,6,active 1,1,1.0,0.0,1,1,0,24
+rule 116,3,flip,48,4,active 1,0,0.99609375,0.00390625,0,1,12,1
+rule 118,0,flip,5,8,active 1,1,1.0,0.0,1,0,0,24
+rule 118,1,flip,116,6,active 1,1,1.0,0.0,1,1,0,24
+rule 118,2,flip,117,8,active 1,1,1.0,0.0,1,0,0,24
+rule 118,3,flip,68,8,active 1,1,1.0,0.0,1,0,0,24
+rule 122,0,flip,6,6,active 1,0,0.9970703125,0.00032552084303461015,0,1,23,20
+rule 122,1,flip,96,5,active 1,1,1.0,0.0,1,0,0,24
+rule 122,2,flip,76,6,active 1,1,1.0,0.0,1,1,0,24
+rule 122,3,flip,50,5,active 1,1,1.0,0.0,1,0,0,24
+rule 124,0,flip,117,7,active 1,1,1.0,0.0,1,1,0,24
+rule 124,1,flip,0,7,active 1,1,1.0,0.0,1,1,0,24
+rule 124,2,flip,12,7,active 1,1,1.0,0.0,1,1,0,24
+rule 124,3,flip,42,7,active 1,1,1.0,0.0,1,1,0,24
+rule 126,0,flip,26,7,active 1,1,1.0,0.0,1,1,0,24
+rule 126,1,flip,70,8,active 1,1,1.0,0.0,1,0,0,24
+rule 126,2,flip,115,8,active 1,1,1.0,0.0,1,0,0,24
+rule 126,3,flip,2,7,active 1,1,1.0,0.0,1,1,0,24
+rule 134,0,flip,57,6,active 1,1,1.0,0.0,1,0,0,24
+rule 134,1,flip,88,6,active 1,1,1.0,0.0,1,0,0,24
+rule 134,2,flip,96,6,active 1,1,1.0,0.0,1,0,0,24
+rule 134,3,flip,103,6,active 1,1,1.0,0.0,1,1,0,24
+rule 135,0,flip,16,8,active 1,1,1.0,0.0,1,0,0,24
+rule 135,1,flip,44,8,active 1,1,1.0,0.0,1,0,0,24
+rule 135,2,flip,77,8,active 1,1,1.0,0.0,1,0,0,24
+rule 135,3,flip,100,8,active 1,1,1.0,0.0,1,0,0,24
+rule 145,0,flip,57,8,active 1,1,1.0,0.0,1,0,0,24
+rule 145,1,flip,55,8,active 1,1,1.0,0.0,1,0,0,24
+rule 145,2,flip,53,8,active 1,1,1.0,0.0,1,0,0,24
+rule 145,3,flip,86,8,active 1,1,1.0,0.0,1,0,0,24
+rule 83,0,flip,53,8,random 2,1,1.0,0.0,1,2,0,24
+rule 83,1,flip,106,8,random 2,1,1.0,0.0,1,2,0,24
+rule 83,2,flip,92,6,random 2,0,0.9925130009651184,0.0074869790114462376,0,2,2,1
+rule 83,3,flip,113,8,random 2,1,1.0,0.0,1,2,0,24
+rule 90,0,flip,49,5,random 2,1,1.0,0.0,1,2,0,24
+rule 90,1,flip,117,5,random 2,1,1.0,0.0,0,2,3,24
+rule 90,2,flip,105,5,random 2,0,0.9908854365348816,0.0045572915114462376,0,2,7,18
+rule 90,3,flip,68,7,random 2,0,0.89453125,0.0436197929084301,0,2,22,0
+rule 97,0,flip,29,8,random 2,1,1.0,0.0,1,2,0,24
+rule 97,1,flip,22,8,random 2,1,1.0,0.0,1,2,0,24
+rule 97,2,flip,118,8,random 2,1,1.0,0.0,1,2,0,24
+rule 97,3,flip,84,8,random 2,1,1.0,0.0,1,2,0,24
+rule 100,0,flip,119,7,random 2,1,1.0,0.0,1,2,0,24
+rule 100,1,flip,89,4,random 2,1,1.0,0.0,1,2,0,24
+rule 100,2,flip,117,4,random 2,1,1.0,0.0,1,2,0,24
+rule 100,3,flip,46,4,random 2,1,1.0,0.0,0,2,10,24
+rule 104,0,flip,20,4,random 2,1,1.0,0.0,1,2,0,24
+rule 104,1,flip,19,8,random 2,1,1.0,0.0,1,2,0,24
+rule 104,2,flip,22,4,random 2,1,1.0,0.0,1,2,0,24
+rule 104,3,flip,67,4,random 2,1,1.0,0.0,1,2,0,24
+rule 108,0,flip,20,4,random 2,0,0.9921875,0.0078125,0,2,1,0
+rule 108,1,flip,20,4,random 2,0,0.9921875,0.0078125,0,2,1,0
+rule 108,2,flip,0,4,random 2,1,1.0,0.0,1,2,0,24
+rule 108,3,flip,14,7,random 2,1,1.0,0.0,1,2,0,24
+rule 111,0,flip,16,8,random 2,1,1.0,0.0,1,2,0,24
+rule 111,1,flip,50,8,random 2,1,1.0,0.0,1,2,0,24
+rule 111,2,flip,62,8,random 2,1,1.0,0.0,1,2,0,24
+rule 111,3,flip,13,8,random 2,1,1.0,0.0,1,2,0,24
+rule 112,0,flip,58,4,random 2,0,0.9921875,0.0078125,0,2,1,0
+rule 112,1,flip,82,8,random 2,1,1.0,0.0,1,2,0,24
+rule 112,2,flip,49,6,random 2,1,1.0,0.0,0,2,14,24
+rule 112,3,flip,123,4,random 2,1,1.0,0.0,1,2,0,24
+rule 116,0,flip,33,6,random 2,0,0.9977213740348816,0.0022786457557231188,0,2,7,0
+rule 116,1,flip,5,8,random 2,1,1.0,0.0,1,2,0,24
+rule 116,2,flip,108,6,random 2,0,0.99609375,0.00390625,0,2,12,0
+rule 116,3,flip,48,4,random 2,0,0.9501953125,0.02115885354578495,0,2,13,0
+rule 118,0,flip,5,8,random 2,1,1.0,0.0,1,2,0,24
+rule 118,1,flip,116,6,random 2,1,1.0,0.0,1,2,0,24
+rule 118,2,flip,117,8,random 2,1,1.0,0.0,1,2,0,24
+rule 118,3,flip,68,8,random 2,1,1.0,0.0,1,2,0,24
+rule 122,0,flip,6,6,random 2,1,1.0,0.0,0,2,10,24
+rule 122,1,flip,96,5,random 2,1,1.0,0.0,1,2,0,24
+rule 122,2,flip,76,6,random 2,0,0.890625,0.0631510391831398,0,2,4,0
+rule 122,3,flip,50,5,random 2,1,1.0,0.0,1,2,0,24
+rule 124,0,flip,117,7,random 2,0,0.9313151240348816,0.013997395522892475,0,2,4,0
+rule 124,1,flip,0,7,random 2,0,0.7802734375,0.1637369841337204,0,2,1,0
+rule 124,2,flip,12,7,random 2,0,0.90625,0.0436197929084301,0,2,15,0
+rule 124,3,flip,42,7,random 2,0,0.9329426884651184,0.0377604179084301,0,2,16,0
+rule 126,0,flip,26,7,random 2,0,0.9501953125,0.0224609375,0,2,12,2
+rule 126,1,flip,70,8,random 2,1,1.0,0.0,1,2,0,24
+rule 126,2,flip,115,8,random 2,1,1.0,0.0,1,2,0,24
+rule 126,3,flip,2,7,random 2,0,0.9189453125,0.0485026054084301,0,2,12,0
+rule 134,0,flip,57,6,random 2,1,1.0,0.0,1,2,0,24
+rule 134,1,flip,88,6,random 2,1,1.0,0.0,1,2,0,24
+rule 134,2,flip,96,6,random 2,1,1.0,0.0,1,2,0,24
+rule 134,3,flip,103,6,random 2,0,0.9983723759651184,0.00032552084303461015,0,2,1,0
+rule 135,0,flip,16,8,random 2,1,1.0,0.0,1,2,0,24
+rule 135,1,flip,44,8,random 2,1,1.0,0.0,1,2,0,24
+rule 135,2,flip,77,8,random 2,1,1.0,0.0,1,2,0,24
+rule 135,3,flip,100,8,random 2,1,1.0,0.0,1,2,0,24
+rule 145,0,flip,57,8,random 2,1,1.0,0.0,1,2,0,24
+rule 145,1,flip,55,8,random 2,1,1.0,0.0,1,2,0,24
+rule 145,2,flip,53,8,random 2,1,1.0,0.0,1,2,0,24
+rule 145,3,flip,86,8,random 2,1,1.0,0.0,1,2,0,24
+rule 83,0,flip,53,8,active 2,1,1.0,0.0,1,0,0,24
+rule 83,1,flip,106,8,active 2,1,1.0,0.0,1,0,0,24
+rule 83,2,flip,92,6,active 2,1,1.0,0.0,1,2,0,24
+rule 83,3,flip,113,8,active 2,1,1.0,0.0,1,0,0,24
+rule 90,0,flip,49,5,active 2,1,1.0,0.0,1,0,0,24
+rule 90,1,flip,117,5,active 2,1,1.0,0.0,1,2,0,24
+rule 90,2,flip,105,5,active 2,1,1.0,0.0,1,2,0,24
+rule 90,3,flip,68,7,active 2,1,1.0,0.0,1,1,0,24
+rule 97,0,flip,29,8,active 2,1,1.0,0.0,1,0,0,24
+rule 97,1,flip,22,8,active 2,1,1.0,0.0,1,0,0,24
+rule 97,2,flip,118,8,active 2,1,1.0,0.0,1,0,0,24
+rule 97,3,flip,84,8,active 2,1,1.0,0.0,1,0,0,24
+rule 100,0,flip,119,7,active 2,1,1.0,0.0,1,0,0,24
+rule 100,1,flip,89,4,active 2,1,1.0,0.0,1,0,0,24
+rule 100,2,flip,117,4,active 2,1,1.0,0.0,1,0,0,24
+rule 100,3,flip,46,4,active 2,1,1.0,0.0,1,1,0,24
+rule 104,0,flip,20,4,active 2,1,1.0,0.0,1,0,0,24
+rule 104,1,flip,19,8,active 2,1,1.0,0.0,1,0,0,24
+rule 104,2,flip,22,4,active 2,1,1.0,0.0,1,0,0,24
+rule 104,3,flip,67,4,active 2,1,1.0,0.0,1,0,0,24
+rule 108,0,flip,20,4,active 2,1,1.0,0.0,1,1,0,24
+rule 108,1,flip,20,4,active 2,1,1.0,0.0,1,1,0,24
+rule 108,2,flip,0,4,active 2,1,1.0,0.0,1,0,0,24
+rule 108,3,flip,14,7,active 2,1,1.0,0.0,1,0,0,24
+rule 111,0,flip,16,8,active 2,1,1.0,0.0,1,0,0,24
+rule 111,1,flip,50,8,active 2,1,1.0,0.0,1,0,0,24
+rule 111,2,flip,62,8,active 2,1,1.0,0.0,1,0,0,24
+rule 111,3,flip,13,8,active 2,1,1.0,0.0,1,0,0,24
+rule 112,0,flip,58,4,active 2,1,1.0,0.0,1,1,0,24
+rule 112,1,flip,82,8,active 2,1,1.0,0.0,1,0,0,24
+rule 112,2,flip,49,6,active 2,1,1.0,0.0,1,1,0,24
+rule 112,3,flip,123,4,active 2,1,1.0,0.0,1,0,0,24
+rule 116,0,flip,33,6,active 2,1,1.0,0.0,1,1,0,24
+rule 116,1,flip,5,8,active 2,1,1.0,0.0,1,0,0,24
+rule 116,2,flip,108,6,active 2,1,1.0,0.0,1,1,0,24
+rule 116,3,flip,48,4,active 2,1,1.0,0.0,1,2,0,24
+rule 118,0,flip,5,8,active 2,1,1.0,0.0,1,0,0,24
+rule 118,1,flip,116,6,active 2,1,1.0,0.0,1,1,0,24
+rule 118,2,flip,117,8,active 2,1,1.0,0.0,1,0,0,24
+rule 118,3,flip,68,8,active 2,1,1.0,0.0,1,0,0,24
+rule 122,0,flip,6,6,active 2,1,1.0,0.0,1,2,0,24
+rule 122,1,flip,96,5,active 2,1,1.0,0.0,1,0,0,24
+rule 122,2,flip,76,6,active 2,1,1.0,0.0,1,1,0,24
+rule 122,3,flip,50,5,active 2,1,1.0,0.0,1,0,0,24
+rule 124,0,flip,117,7,active 2,1,1.0,0.0,1,1,0,24
+rule 124,1,flip,0,7,active 2,1,1.0,0.0,1,1,0,24
+rule 124,2,flip,12,7,active 2,1,1.0,0.0,1,1,0,24
+rule 124,3,flip,42,7,active 2,1,1.0,0.0,1,1,0,24
+rule 126,0,flip,26,7,active 2,1,1.0,0.0,1,1,0,24
+rule 126,1,flip,70,8,active 2,1,1.0,0.0,1,0,0,24
+rule 126,2,flip,115,8,active 2,1,1.0,0.0,1,0,0,24
+rule 126,3,flip,2,7,active 2,1,1.0,0.0,1,1,0,24
+rule 134,0,flip,57,6,active 2,1,1.0,0.0,1,0,0,24
+rule 134,1,flip,88,6,active 2,1,1.0,0.0,1,0,0,24
+rule 134,2,flip,96,6,active 2,1,1.0,0.0,1,0,0,24
+rule 134,3,flip,103,6,active 2,1,1.0,0.0,1,1,0,24
+rule 135,0,flip,16,8,active 2,1,1.0,0.0,1,0,0,24
+rule 135,1,flip,44,8,active 2,1,1.0,0.0,1,0,0,24
+rule 135,2,flip,77,8,active 2,1,1.0,0.0,1,0,0,24
+rule 135,3,flip,100,8,active 2,1,1.0,0.0,1,0,0,24
+rule 145,0,flip,57,8,active 2,1,1.0,0.0,1,0,0,24
+rule 145,1,flip,55,8,active 2,1,1.0,0.0,1,0,0,24
+rule 145,2,flip,53,8,active 2,1,1.0,0.0,1,0,0,24
+rule 145,3,flip,86,8,active 2,1,1.0,0.0,1,0,0,24
+rule 83,0,flip,53,8,random 4,1,1.0,0.0,1,4,0,24
+rule 83,1,flip,106,8,random 4,1,1.0,0.0,1,4,0,24
+rule 83,2,flip,92,6,random 4,0,0.9983723759651184,0.0016276041278615594,0,4,6,2
+rule 83,3,flip,113,8,random 4,1,1.0,0.0,1,4,0,24
+rule 90,0,flip,49,5,random 4,1,1.0,0.0,1,4,0,24
+rule 90,1,flip,117,5,random 4,1,1.0,0.0,0,4,2,24
+rule 90,2,flip,105,5,random 4,0,0.9908854365348816,0.0045572915114462376,0,4,7,18
+rule 90,3,flip,68,7,random 4,0,0.9264323115348816,0.0325520820915699,0,4,6,0
+rule 97,0,flip,29,8,random 4,1,1.0,0.0,1,4,0,24
+rule 97,1,flip,22,8,random 4,1,1.0,0.0,1,4,0,24
+rule 97,2,flip,118,8,random 4,1,1.0,0.0,1,4,0,24
+rule 97,3,flip,84,8,random 4,1,1.0,0.0,1,4,0,24
+rule 100,0,flip,119,7,random 4,1,1.0,0.0,1,4,0,24
+rule 100,1,flip,89,4,random 4,1,1.0,0.0,1,4,0,24
+rule 100,2,flip,117,4,random 4,1,1.0,0.0,1,4,0,24
+rule 100,3,flip,46,4,random 4,1,1.0,0.0,0,4,6,24
+rule 104,0,flip,20,4,random 4,1,1.0,0.0,1,4,0,24
+rule 104,1,flip,19,8,random 4,1,1.0,0.0,1,4,0,24
+rule 104,2,flip,22,4,random 4,1,1.0,0.0,1,4,0,24
+rule 104,3,flip,67,4,random 4,1,1.0,0.0,1,4,0,24
+rule 108,0,flip,20,4,random 4,1,1.0,0.0,1,4,0,24
+rule 108,1,flip,20,4,random 4,0,0.9921875,0.0078125,0,4,1,0
+rule 108,2,flip,0,4,random 4,1,1.0,0.0,1,4,0,24
+rule 108,3,flip,14,7,random 4,1,1.0,0.0,1,4,0,24
+rule 111,0,flip,16,8,random 4,1,1.0,0.0,1,4,0,24
+rule 111,1,flip,50,8,random 4,1,1.0,0.0,1,4,0,24
+rule 111,2,flip,62,8,random 4,1,1.0,0.0,1,4,0,24
+rule 111,3,flip,13,8,random 4,1,1.0,0.0,1,4,0,24
+rule 112,0,flip,58,4,random 4,1,1.0,0.0,1,4,0,24
+rule 112,1,flip,82,8,random 4,1,1.0,0.0,1,4,0,24
+rule 112,2,flip,49,6,random 4,1,1.0,0.0,0,4,14,24
+rule 112,3,flip,123,4,random 4,1,1.0,0.0,1,4,0,24
+rule 116,0,flip,33,6,random 4,0,0.9977213740348816,0.0022786457557231188,0,4,7,0
+rule 116,1,flip,5,8,random 4,1,1.0,0.0,1,4,0,24
+rule 116,2,flip,108,6,random 4,0,0.99609375,0.00390625,0,4,12,0
+rule 116,3,flip,48,4,random 4,0,0.9586588740348816,0.0126953125,0,4,5,0
+rule 118,0,flip,5,8,random 4,1,1.0,0.0,1,4,0,24
+rule 118,1,flip,116,6,random 4,1,1.0,0.0,1,4,0,24
+rule 118,2,flip,117,8,random 4,1,1.0,0.0,1,4,0,24
+rule 118,3,flip,68,8,random 4,1,1.0,0.0,1,4,0,24
+rule 122,0,flip,6,6,random 4,1,1.0,0.0,0,4,7,24
+rule 122,1,flip,96,5,random 4,1,1.0,0.0,1,4,0,24
+rule 122,2,flip,76,6,random 4,0,0.890625,0.0631510391831398,0,4,4,0
+rule 122,3,flip,50,5,random 4,1,1.0,0.0,1,4,0,24
+rule 124,0,flip,117,7,random 4,0,0.9313151240348816,0.013997395522892475,0,4,4,0
+rule 124,1,flip,0,7,random 4,0,0.7802734375,0.1637369841337204,0,4,1,0
+rule 124,2,flip,12,7,random 4,0,0.9261067509651184,0.015299479477107525,0,4,1,0
+rule 124,3,flip,42,7,random 4,0,0.9358723759651184,0.01725260354578495,0,4,4,0
+rule 126,0,flip,26,7,random 4,0,0.916015625,0.0520833320915699,0,4,10,2
+rule 126,1,flip,70,8,random 4,1,1.0,0.0,1,4,0,24
+rule 126,2,flip,115,8,random 4,1,1.0,0.0,1,4,0,24
+rule 126,3,flip,2,7,random 4,0,0.9137369990348816,0.0419921875,0,4,8,0
+rule 134,0,flip,57,6,random 4,1,1.0,0.0,1,4,0,24
+rule 134,1,flip,88,6,random 4,1,1.0,0.0,1,4,0,24
+rule 134,2,flip,96,6,random 4,1,1.0,0.0,1,4,0,24
+rule 134,3,flip,103,6,random 4,0,0.9983723759651184,0.00032552084303461015,0,4,1,0
+rule 135,0,flip,16,8,random 4,1,1.0,0.0,1,4,0,24
+rule 135,1,flip,44,8,random 4,1,1.0,0.0,1,4,0,24
+rule 135,2,flip,77,8,random 4,1,1.0,0.0,1,4,0,24
+rule 135,3,flip,100,8,random 4,1,1.0,0.0,1,4,0,24
+rule 145,0,flip,57,8,random 4,1,1.0,0.0,1,4,0,24
+rule 145,1,flip,55,8,random 4,1,1.0,0.0,1,4,0,24
+rule 145,2,flip,53,8,random 4,1,1.0,0.0,1,4,0,24
+rule 145,3,flip,86,8,random 4,1,1.0,0.0,1,4,0,24
+rule 83,0,flip,53,8,active 4,1,1.0,0.0,1,0,0,24
+rule 83,1,flip,106,8,active 4,1,1.0,0.0,1,0,0,24
+rule 83,2,flip,92,6,active 4,1,1.0,0.0,1,2,0,24
+rule 83,3,flip,113,8,active 4,1,1.0,0.0,1,0,0,24
+rule 90,0,flip,49,5,active 4,1,1.0,0.0,1,0,0,24
+rule 90,1,flip,117,5,active 4,1,1.0,0.0,1,2,0,24
+rule 90,2,flip,105,5,active 4,1,1.0,0.0,1,2,0,24
+rule 90,3,flip,68,7,active 4,1,1.0,0.0,1,1,0,24
+rule 97,0,flip,29,8,active 4,1,1.0,0.0,1,0,0,24
+rule 97,1,flip,22,8,active 4,1,1.0,0.0,1,0,0,24
+rule 97,2,flip,118,8,active 4,1,1.0,0.0,1,0,0,24
+rule 97,3,flip,84,8,active 4,1,1.0,0.0,1,0,0,24
+rule 100,0,flip,119,7,active 4,1,1.0,0.0,1,0,0,24
+rule 100,1,flip,89,4,active 4,1,1.0,0.0,1,0,0,24
+rule 100,2,flip,117,4,active 4,1,1.0,0.0,1,0,0,24
+rule 100,3,flip,46,4,active 4,1,1.0,0.0,1,1,0,24
+rule 104,0,flip,20,4,active 4,1,1.0,0.0,1,0,0,24
+rule 104,1,flip,19,8,active 4,1,1.0,0.0,1,0,0,24
+rule 104,2,flip,22,4,active 4,1,1.0,0.0,1,0,0,24
+rule 104,3,flip,67,4,active 4,1,1.0,0.0,1,0,0,24
+rule 108,0,flip,20,4,active 4,1,1.0,0.0,1,1,0,24
+rule 108,1,flip,20,4,active 4,1,1.0,0.0,1,1,0,24
+rule 108,2,flip,0,4,active 4,1,1.0,0.0,1,0,0,24
+rule 108,3,flip,14,7,active 4,1,1.0,0.0,1,0,0,24
+rule 111,0,flip,16,8,active 4,1,1.0,0.0,1,0,0,24
+rule 111,1,flip,50,8,active 4,1,1.0,0.0,1,0,0,24
+rule 111,2,flip,62,8,active 4,1,1.0,0.0,1,0,0,24
+rule 111,3,flip,13,8,active 4,1,1.0,0.0,1,0,0,24
+rule 112,0,flip,58,4,active 4,1,1.0,0.0,1,1,0,24
+rule 112,1,flip,82,8,active 4,1,1.0,0.0,1,0,0,24
+rule 112,2,flip,49,6,active 4,1,1.0,0.0,1,1,0,24
+rule 112,3,flip,123,4,active 4,1,1.0,0.0,1,0,0,24
+rule 116,0,flip,33,6,active 4,1,1.0,0.0,1,1,0,24
+rule 116,1,flip,5,8,active 4,1,1.0,0.0,1,0,0,24
+rule 116,2,flip,108,6,active 4,1,1.0,0.0,1,1,0,24
+rule 116,3,flip,48,4,active 4,1,1.0,0.0,1,2,0,24
+rule 118,0,flip,5,8,active 4,1,1.0,0.0,1,0,0,24
+rule 118,1,flip,116,6,active 4,1,1.0,0.0,1,1,0,24
+rule 118,2,flip,117,8,active 4,1,1.0,0.0,1,0,0,24
+rule 118,3,flip,68,8,active 4,1,1.0,0.0,1,0,0,24
+rule 122,0,flip,6,6,active 4,1,1.0,0.0,1,2,0,24
+rule 122,1,flip,96,5,active 4,1,1.0,0.0,1,0,0,24
+rule 122,2,flip,76,6,active 4,1,1.0,0.0,1,1,0,24
+rule 122,3,flip,50,5,active 4,1,1.0,0.0,1,0,0,24
+rule 124,0,flip,117,7,active 4,1,1.0,0.0,1,1,0,24
+rule 124,1,flip,0,7,active 4,1,1.0,0.0,1,1,0,24
+rule 124,2,flip,12,7,active 4,1,1.0,0.0,1,1,0,24
+rule 124,3,flip,42,7,active 4,1,1.0,0.0,1,1,0,24
+rule 126,0,flip,26,7,active 4,1,1.0,0.0,1,1,0,24
+rule 126,1,flip,70,8,active 4,1,1.0,0.0,1,0,0,24
+rule 126,2,flip,115,8,active 4,1,1.0,0.0,1,0,0,24
+rule 126,3,flip,2,7,active 4,1,1.0,0.0,1,1,0,24
+rule 134,0,flip,57,6,active 4,1,1.0,0.0,1,0,0,24
+rule 134,1,flip,88,6,active 4,1,1.0,0.0,1,0,0,24
+rule 134,2,flip,96,6,active 4,1,1.0,0.0,1,0,0,24
+rule 134,3,flip,103,6,active 4,1,1.0,0.0,1,1,0,24
+rule 135,0,flip,16,8,active 4,1,1.0,0.0,1,0,0,24
+rule 135,1,flip,44,8,active 4,1,1.0,0.0,1,0,0,24
+rule 135,2,flip,77,8,active 4,1,1.0,0.0,1,0,0,24
+rule 135,3,flip,100,8,active 4,1,1.0,0.0,1,0,0,24
+rule 145,0,flip,57,8,active 4,1,1.0,0.0,1,0,0,24
+rule 145,1,flip,55,8,active 4,1,1.0,0.0,1,0,0,24
+rule 145,2,flip,53,8,active 4,1,1.0,0.0,1,0,0,24
+rule 145,3,flip,86,8,active 4,1,1.0,0.0,1,0,0,24
+rule 148,0,natural,-1,8,neural,1,1.0,0.0,1,0,24,24
+rule 148,1,natural,-1,6,neural,1,1.0,0.0,1,0,24,24
+rule 148,2,natural,-1,6,neural,1,1.0,0.0,1,0,24,24
+rule 148,3,natural,-1,6,neural,1,1.0,0.0,1,0,24,24
+rule 167,0,natural,-1,8,neural,0,0.9270833134651184,0.0423177070915699,0,0,24,0
+rule 167,1,natural,-1,8,neural,0,0.8876953125,0.0817057266831398,0,0,24,1
+rule 167,2,natural,-1,8,neural,0,0.95703125,0.04296875,0,0,24,1
+rule 167,3,natural,-1,8,neural,0,0.9270833134651184,0.0397135429084301,0,0,24,0
+rule 170,0,natural,-1,4,neural,1,1.0,0.0,1,0,24,24
+rule 170,1,natural,-1,4,neural,1,1.0,0.0,1,0,24,24
+rule 170,2,natural,-1,4,neural,1,1.0,0.0,1,0,24,24
+rule 170,3,natural,-1,8,neural,1,1.0,0.0,1,0,24,24
+rule 178,0,natural,-1,8,neural,1,1.0,0.0,1,0,24,24
+rule 178,1,natural,-1,8,neural,1,1.0,0.0,1,0,24,24
+rule 178,2,natural,-1,5,neural,1,1.0,0.0,1,0,24,24
+rule 178,3,natural,-1,5,neural,1,1.0,0.0,1,0,24,24
+rule 181,0,natural,-1,8,neural,0,0.7796223759651184,0.1038411483168602,0,0,24,0
+rule 181,1,natural,-1,8,neural,0,0.9091796875,0.0895182266831398,0,0,24,1
+rule 181,2,natural,-1,8,neural,0,0.5745442509651184,0.0940755233168602,0,0,24,0
+rule 181,3,natural,-1,8,neural,0,0.9384765625,0.0283203125,0,0,24,0
+rule 197,0,natural,-1,8,neural,1,1.0,0.0,1,0,24,24
+rule 197,1,natural,-1,8,neural,0,0.9886067509651184,0.011393229477107525,0,0,24,1
+rule 197,2,natural,-1,7,neural,0,0.9986979365348816,0.0013020833721384406,0,0,24,0
+rule 197,3,natural,-1,8,neural,1,1.0,0.0,1,0,24,24
+rule 201,0,natural,-1,8,neural,1,1.0,0.0,1,0,24,24
+rule 201,1,natural,-1,8,neural,1,1.0,0.0,1,0,24,24
+rule 201,2,natural,-1,8,neural,0,0.9921875,0.0078125,0,0,24,0
+rule 201,3,natural,-1,8,neural,1,1.0,0.0,1,0,24,24
+rule 205,0,natural,-1,8,neural,0,0.84375,0.15625,0,0,24,0
+rule 205,1,natural,-1,8,neural,1,1.0,0.0,1,0,24,24
+rule 205,2,natural,-1,8,neural,1,1.0,0.0,1,0,24,24
+rule 205,3,natural,-1,8,neural,1,1.0,0.0,1,0,24,24
+rule 207,0,natural,-1,8,neural,0,0.98828125,0.01171875,0,0,24,0
+rule 207,1,natural,-1,8,neural,0,0.99609375,0.00390625,0,0,24,0
+rule 207,2,natural,-1,8,neural,1,1.0,0.0,1,0,24,24
+rule 207,3,natural,-1,8,neural,0,0.9921875,0.0078125,0,0,24,0
+rule 208,0,natural,-1,4,neural,1,1.0,0.0,1,0,24,24
+rule 208,1,natural,-1,4,neural,1,1.0,0.0,1,0,24,24
+rule 208,2,natural,-1,4,neural,1,1.0,0.0,1,0,24,24
+rule 208,3,natural,-1,4,neural,1,1.0,0.0,1,0,24,24
+rule 220,0,natural,-1,6,neural,1,1.0,0.0,1,0,24,24
+rule 220,1,natural,-1,8,neural,0,0.98828125,0.01171875,0,0,24,0
+rule 220,2,natural,-1,8,neural,0,0.984375,0.015625,0,0,24,0
+rule 220,3,natural,-1,7,neural,1,1.0,0.0,0,0,24,24
+rule 226,0,natural,-1,4,neural,1,1.0,0.0,1,0,24,24
+rule 226,1,natural,-1,4,neural,1,1.0,0.0,1,0,24,24
+rule 226,2,natural,-1,4,neural,1,1.0,0.0,1,0,24,24
+rule 226,3,natural,-1,4,neural,1,1.0,0.0,1,0,24,24
+rule 229,0,natural,-1,8,neural,1,1.0,0.0,1,0,24,24
+rule 229,1,natural,-1,8,neural,0,0.9485676884651184,0.0423177070915699,0,0,24,1
+rule 229,2,natural,-1,8,neural,0,0.5169270634651184,0.3079427182674408,0,0,24,0
+rule 229,3,natural,-1,8,neural,1,1.0,0.0,1,0,24,24
+rule 238,0,natural,-1,6,neural,1,1.0,0.0,1,0,24,24
+rule 238,1,natural,-1,8,neural,0,0.9700520634651184,0.02994791604578495,0,0,24,0
+rule 238,2,natural,-1,7,neural,1,1.0,0.0,1,0,24,24
+rule 238,3,natural,-1,7,neural,1,1.0,0.0,1,0,24,24
+rule 241,0,natural,-1,7,neural,1,1.0,0.0,1,0,24,24
+rule 241,1,natural,-1,8,neural,1,1.0,0.0,1,0,24,24
+rule 241,2,natural,-1,6,neural,1,1.0,0.0,1,0,24,24
+rule 241,3,natural,-1,4,neural,1,1.0,0.0,1,0,24,24
+rule 247,0,natural,-1,8,neural,1,1.0,0.0,1,0,24,24
+rule 247,1,natural,-1,8,neural,1,1.0,0.0,1,0,24,24
+rule 247,2,natural,-1,5,neural,1,1.0,0.0,1,0,24,24
+rule 247,3,natural,-1,5,neural,1,1.0,0.0,1,0,24,24
+rule 148,0,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 148,1,natural,-1,6,lookup,1,1.0,0.0,1,0,0,24
+rule 148,2,natural,-1,6,lookup,1,1.0,0.0,1,0,0,24
+rule 148,3,natural,-1,6,lookup,1,1.0,0.0,1,0,0,24
+rule 167,0,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 167,1,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 167,2,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 167,3,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 170,0,natural,-1,4,lookup,1,1.0,0.0,1,0,0,24
+rule 170,1,natural,-1,4,lookup,1,1.0,0.0,1,0,0,24
+rule 170,2,natural,-1,4,lookup,1,1.0,0.0,1,0,0,24
+rule 170,3,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 178,0,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 178,1,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 178,2,natural,-1,5,lookup,1,1.0,0.0,1,0,0,24
+rule 178,3,natural,-1,5,lookup,1,1.0,0.0,1,0,0,24
+rule 181,0,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 181,1,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 181,2,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 181,3,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 197,0,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 197,1,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 197,2,natural,-1,7,lookup,0,0.9313151240348816,0.0146484375,0,0,0,0
+rule 197,3,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 201,0,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 201,1,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 201,2,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 201,3,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 205,0,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 205,1,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 205,2,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 205,3,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 207,0,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 207,1,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 207,2,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 207,3,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 208,0,natural,-1,4,lookup,1,1.0,0.0,1,0,0,24
+rule 208,1,natural,-1,4,lookup,1,1.0,0.0,1,0,0,24
+rule 208,2,natural,-1,4,lookup,1,1.0,0.0,1,0,0,24
+rule 208,3,natural,-1,4,lookup,1,1.0,0.0,1,0,0,24
+rule 220,0,natural,-1,6,lookup,1,1.0,0.0,1,0,0,24
+rule 220,1,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 220,2,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 220,3,natural,-1,7,lookup,1,1.0,0.0,0,0,0,24
+rule 226,0,natural,-1,4,lookup,1,1.0,0.0,1,0,0,24
+rule 226,1,natural,-1,4,lookup,1,1.0,0.0,1,0,0,24
+rule 226,2,natural,-1,4,lookup,1,1.0,0.0,1,0,0,24
+rule 226,3,natural,-1,4,lookup,1,1.0,0.0,1,0,0,24
+rule 229,0,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 229,1,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 229,2,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 229,3,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 238,0,natural,-1,6,lookup,1,1.0,0.0,1,0,0,24
+rule 238,1,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 238,2,natural,-1,7,lookup,1,1.0,0.0,1,0,0,24
+rule 238,3,natural,-1,7,lookup,1,1.0,0.0,1,0,0,24
+rule 241,0,natural,-1,7,lookup,1,1.0,0.0,1,0,0,24
+rule 241,1,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 241,2,natural,-1,6,lookup,1,1.0,0.0,1,0,0,24
+rule 241,3,natural,-1,4,lookup,1,1.0,0.0,1,0,0,24
+rule 247,0,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 247,1,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 247,2,natural,-1,5,lookup,1,1.0,0.0,1,0,0,24
+rule 247,3,natural,-1,5,lookup,1,1.0,0.0,1,0,0,24
+rule 148,0,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 148,1,natural,-1,6,constrained,1,1.0,0.0,1,0,0,24
+rule 148,2,natural,-1,6,constrained,1,1.0,0.0,1,0,0,24
+rule 148,3,natural,-1,6,constrained,1,1.0,0.0,1,0,0,24
+rule 167,0,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 167,1,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 167,2,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 167,3,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 170,0,natural,-1,4,constrained,1,1.0,0.0,1,0,0,24
+rule 170,1,natural,-1,4,constrained,1,1.0,0.0,1,0,0,24
+rule 170,2,natural,-1,4,constrained,1,1.0,0.0,1,0,0,24
+rule 170,3,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 178,0,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 178,1,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 178,2,natural,-1,5,constrained,1,1.0,0.0,1,0,0,24
+rule 178,3,natural,-1,5,constrained,1,1.0,0.0,1,0,0,24
+rule 181,0,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 181,1,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 181,2,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 181,3,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 197,0,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 197,1,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 197,2,natural,-1,7,constrained,0,0.9983723759651184,0.0009765625,0,0,24,0
+rule 197,3,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 201,0,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 201,1,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 201,2,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 201,3,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 205,0,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 205,1,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 205,2,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 205,3,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 207,0,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 207,1,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 207,2,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 207,3,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 208,0,natural,-1,4,constrained,1,1.0,0.0,1,0,0,24
+rule 208,1,natural,-1,4,constrained,1,1.0,0.0,1,0,0,24
+rule 208,2,natural,-1,4,constrained,1,1.0,0.0,1,0,0,24
+rule 208,3,natural,-1,4,constrained,1,1.0,0.0,1,0,0,24
+rule 220,0,natural,-1,6,constrained,1,1.0,0.0,1,0,0,24
+rule 220,1,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 220,2,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 220,3,natural,-1,7,constrained,1,1.0,0.0,0,0,21,24
+rule 226,0,natural,-1,4,constrained,1,1.0,0.0,1,0,0,24
+rule 226,1,natural,-1,4,constrained,1,1.0,0.0,1,0,0,24
+rule 226,2,natural,-1,4,constrained,1,1.0,0.0,1,0,0,24
+rule 226,3,natural,-1,4,constrained,1,1.0,0.0,1,0,0,24
+rule 229,0,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 229,1,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 229,2,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 229,3,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 238,0,natural,-1,6,constrained,1,1.0,0.0,1,0,0,24
+rule 238,1,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 238,2,natural,-1,7,constrained,1,1.0,0.0,1,0,0,24
+rule 238,3,natural,-1,7,constrained,1,1.0,0.0,1,0,0,24
+rule 241,0,natural,-1,7,constrained,1,1.0,0.0,1,0,0,24
+rule 241,1,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 241,2,natural,-1,6,constrained,1,1.0,0.0,1,0,0,24
+rule 241,3,natural,-1,4,constrained,1,1.0,0.0,1,0,0,24
+rule 247,0,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 247,1,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 247,2,natural,-1,5,constrained,1,1.0,0.0,1,0,0,24
+rule 247,3,natural,-1,5,constrained,1,1.0,0.0,1,0,0,24
+rule 148,0,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 148,1,natural,-1,6,random 1,1,1.0,0.0,1,1,0,24
+rule 148,2,natural,-1,6,random 1,1,1.0,0.0,1,1,0,24
+rule 148,3,natural,-1,6,random 1,1,1.0,0.0,1,1,0,24
+rule 167,0,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 167,1,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 167,2,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 167,3,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 170,0,natural,-1,4,random 1,1,1.0,0.0,1,1,0,24
+rule 170,1,natural,-1,4,random 1,1,1.0,0.0,1,1,0,24
+rule 170,2,natural,-1,4,random 1,1,1.0,0.0,1,1,0,24
+rule 170,3,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 178,0,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 178,1,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 178,2,natural,-1,5,random 1,1,1.0,0.0,1,1,0,24
+rule 178,3,natural,-1,5,random 1,1,1.0,0.0,1,1,0,24
+rule 181,0,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 181,1,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 181,2,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 181,3,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 197,0,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 197,1,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 197,2,natural,-1,7,random 1,0,0.9983723759651184,0.0009765625,0,1,7,0
+rule 197,3,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 201,0,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 201,1,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 201,2,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 201,3,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 205,0,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 205,1,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 205,2,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 205,3,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 207,0,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 207,1,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 207,2,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 207,3,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 208,0,natural,-1,4,random 1,1,1.0,0.0,1,1,0,24
+rule 208,1,natural,-1,4,random 1,1,1.0,0.0,1,1,0,24
+rule 208,2,natural,-1,4,random 1,1,1.0,0.0,1,1,0,24
+rule 208,3,natural,-1,4,random 1,1,1.0,0.0,1,1,0,24
+rule 220,0,natural,-1,6,random 1,1,1.0,0.0,1,1,0,24
+rule 220,1,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 220,2,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 220,3,natural,-1,7,random 1,1,1.0,0.0,0,1,4,24
+rule 226,0,natural,-1,4,random 1,1,1.0,0.0,1,1,0,24
+rule 226,1,natural,-1,4,random 1,1,1.0,0.0,1,1,0,24
+rule 226,2,natural,-1,4,random 1,1,1.0,0.0,1,1,0,24
+rule 226,3,natural,-1,4,random 1,1,1.0,0.0,1,1,0,24
+rule 229,0,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 229,1,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 229,2,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 229,3,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 238,0,natural,-1,6,random 1,1,1.0,0.0,1,1,0,24
+rule 238,1,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 238,2,natural,-1,7,random 1,1,1.0,0.0,1,1,0,24
+rule 238,3,natural,-1,7,random 1,1,1.0,0.0,1,1,0,24
+rule 241,0,natural,-1,7,random 1,1,1.0,0.0,1,1,0,24
+rule 241,1,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 241,2,natural,-1,6,random 1,1,1.0,0.0,1,1,0,24
+rule 241,3,natural,-1,4,random 1,1,1.0,0.0,1,1,0,24
+rule 247,0,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 247,1,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 247,2,natural,-1,5,random 1,1,1.0,0.0,1,1,0,24
+rule 247,3,natural,-1,5,random 1,1,1.0,0.0,1,1,0,24
+rule 148,0,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 148,1,natural,-1,6,active 1,1,1.0,0.0,1,0,0,24
+rule 148,2,natural,-1,6,active 1,1,1.0,0.0,1,0,0,24
+rule 148,3,natural,-1,6,active 1,1,1.0,0.0,1,0,0,24
+rule 167,0,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 167,1,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 167,2,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 167,3,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 170,0,natural,-1,4,active 1,1,1.0,0.0,1,0,0,24
+rule 170,1,natural,-1,4,active 1,1,1.0,0.0,1,0,0,24
+rule 170,2,natural,-1,4,active 1,1,1.0,0.0,1,0,0,24
+rule 170,3,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 178,0,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 178,1,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 178,2,natural,-1,5,active 1,1,1.0,0.0,1,0,0,24
+rule 178,3,natural,-1,5,active 1,1,1.0,0.0,1,0,0,24
+rule 181,0,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 181,1,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 181,2,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 181,3,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 197,0,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 197,1,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 197,2,natural,-1,7,active 1,1,1.0,0.0,1,1,0,24
+rule 197,3,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 201,0,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 201,1,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 201,2,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 201,3,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 205,0,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 205,1,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 205,2,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 205,3,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 207,0,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 207,1,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 207,2,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 207,3,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 208,0,natural,-1,4,active 1,1,1.0,0.0,1,0,0,24
+rule 208,1,natural,-1,4,active 1,1,1.0,0.0,1,0,0,24
+rule 208,2,natural,-1,4,active 1,1,1.0,0.0,1,0,0,24
+rule 208,3,natural,-1,4,active 1,1,1.0,0.0,1,0,0,24
+rule 220,0,natural,-1,6,active 1,1,1.0,0.0,1,0,0,24
+rule 220,1,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 220,2,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 220,3,natural,-1,7,active 1,1,1.0,0.0,1,1,0,24
+rule 226,0,natural,-1,4,active 1,1,1.0,0.0,1,0,0,24
+rule 226,1,natural,-1,4,active 1,1,1.0,0.0,1,0,0,24
+rule 226,2,natural,-1,4,active 1,1,1.0,0.0,1,0,0,24
+rule 226,3,natural,-1,4,active 1,1,1.0,0.0,1,0,0,24
+rule 229,0,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 229,1,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 229,2,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 229,3,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 238,0,natural,-1,6,active 1,1,1.0,0.0,1,0,0,24
+rule 238,1,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 238,2,natural,-1,7,active 1,1,1.0,0.0,1,0,0,24
+rule 238,3,natural,-1,7,active 1,1,1.0,0.0,1,0,0,24
+rule 241,0,natural,-1,7,active 1,1,1.0,0.0,1,0,0,24
+rule 241,1,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 241,2,natural,-1,6,active 1,1,1.0,0.0,1,0,0,24
+rule 241,3,natural,-1,4,active 1,1,1.0,0.0,1,0,0,24
+rule 247,0,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 247,1,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 247,2,natural,-1,5,active 1,1,1.0,0.0,1,0,0,24
+rule 247,3,natural,-1,5,active 1,1,1.0,0.0,1,0,0,24
+rule 148,0,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 148,1,natural,-1,6,random 2,1,1.0,0.0,1,2,0,24
+rule 148,2,natural,-1,6,random 2,1,1.0,0.0,1,2,0,24
+rule 148,3,natural,-1,6,random 2,1,1.0,0.0,1,2,0,24
+rule 167,0,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 167,1,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 167,2,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 167,3,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 170,0,natural,-1,4,random 2,1,1.0,0.0,1,2,0,24
+rule 170,1,natural,-1,4,random 2,1,1.0,0.0,1,2,0,24
+rule 170,2,natural,-1,4,random 2,1,1.0,0.0,1,2,0,24
+rule 170,3,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 178,0,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 178,1,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 178,2,natural,-1,5,random 2,1,1.0,0.0,1,2,0,24
+rule 178,3,natural,-1,5,random 2,1,1.0,0.0,1,2,0,24
+rule 181,0,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 181,1,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 181,2,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 181,3,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 197,0,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 197,1,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 197,2,natural,-1,7,random 2,0,0.9983723759651184,0.0009765625,0,2,1,0
+rule 197,3,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 201,0,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 201,1,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 201,2,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 201,3,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 205,0,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 205,1,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 205,2,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 205,3,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 207,0,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 207,1,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 207,2,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 207,3,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 208,0,natural,-1,4,random 2,1,1.0,0.0,1,2,0,24
+rule 208,1,natural,-1,4,random 2,1,1.0,0.0,1,2,0,24
+rule 208,2,natural,-1,4,random 2,1,1.0,0.0,1,2,0,24
+rule 208,3,natural,-1,4,random 2,1,1.0,0.0,1,2,0,24
+rule 220,0,natural,-1,6,random 2,1,1.0,0.0,1,2,0,24
+rule 220,1,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 220,2,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 220,3,natural,-1,7,random 2,1,1.0,0.0,0,2,4,24
+rule 226,0,natural,-1,4,random 2,1,1.0,0.0,1,2,0,24
+rule 226,1,natural,-1,4,random 2,1,1.0,0.0,1,2,0,24
+rule 226,2,natural,-1,4,random 2,1,1.0,0.0,1,2,0,24
+rule 226,3,natural,-1,4,random 2,1,1.0,0.0,1,2,0,24
+rule 229,0,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 229,1,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 229,2,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 229,3,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 238,0,natural,-1,6,random 2,1,1.0,0.0,1,2,0,24
+rule 238,1,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 238,2,natural,-1,7,random 2,1,1.0,0.0,1,2,0,24
+rule 238,3,natural,-1,7,random 2,1,1.0,0.0,1,2,0,24
+rule 241,0,natural,-1,7,random 2,1,1.0,0.0,1,2,0,24
+rule 241,1,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 241,2,natural,-1,6,random 2,1,1.0,0.0,1,2,0,24
+rule 241,3,natural,-1,4,random 2,1,1.0,0.0,1,2,0,24
+rule 247,0,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 247,1,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 247,2,natural,-1,5,random 2,1,1.0,0.0,1,2,0,24
+rule 247,3,natural,-1,5,random 2,1,1.0,0.0,1,2,0,24
+rule 148,0,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 148,1,natural,-1,6,active 2,1,1.0,0.0,1,0,0,24
+rule 148,2,natural,-1,6,active 2,1,1.0,0.0,1,0,0,24
+rule 148,3,natural,-1,6,active 2,1,1.0,0.0,1,0,0,24
+rule 167,0,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 167,1,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 167,2,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 167,3,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 170,0,natural,-1,4,active 2,1,1.0,0.0,1,0,0,24
+rule 170,1,natural,-1,4,active 2,1,1.0,0.0,1,0,0,24
+rule 170,2,natural,-1,4,active 2,1,1.0,0.0,1,0,0,24
+rule 170,3,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 178,0,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 178,1,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 178,2,natural,-1,5,active 2,1,1.0,0.0,1,0,0,24
+rule 178,3,natural,-1,5,active 2,1,1.0,0.0,1,0,0,24
+rule 181,0,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 181,1,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 181,2,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 181,3,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 197,0,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 197,1,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 197,2,natural,-1,7,active 2,1,1.0,0.0,1,1,0,24
+rule 197,3,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 201,0,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 201,1,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 201,2,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 201,3,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 205,0,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 205,1,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 205,2,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 205,3,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 207,0,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 207,1,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 207,2,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 207,3,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 208,0,natural,-1,4,active 2,1,1.0,0.0,1,0,0,24
+rule 208,1,natural,-1,4,active 2,1,1.0,0.0,1,0,0,24
+rule 208,2,natural,-1,4,active 2,1,1.0,0.0,1,0,0,24
+rule 208,3,natural,-1,4,active 2,1,1.0,0.0,1,0,0,24
+rule 220,0,natural,-1,6,active 2,1,1.0,0.0,1,0,0,24
+rule 220,1,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 220,2,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 220,3,natural,-1,7,active 2,1,1.0,0.0,1,1,0,24
+rule 226,0,natural,-1,4,active 2,1,1.0,0.0,1,0,0,24
+rule 226,1,natural,-1,4,active 2,1,1.0,0.0,1,0,0,24
+rule 226,2,natural,-1,4,active 2,1,1.0,0.0,1,0,0,24
+rule 226,3,natural,-1,4,active 2,1,1.0,0.0,1,0,0,24
+rule 229,0,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 229,1,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 229,2,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 229,3,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 238,0,natural,-1,6,active 2,1,1.0,0.0,1,0,0,24
+rule 238,1,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 238,2,natural,-1,7,active 2,1,1.0,0.0,1,0,0,24
+rule 238,3,natural,-1,7,active 2,1,1.0,0.0,1,0,0,24
+rule 241,0,natural,-1,7,active 2,1,1.0,0.0,1,0,0,24
+rule 241,1,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 241,2,natural,-1,6,active 2,1,1.0,0.0,1,0,0,24
+rule 241,3,natural,-1,4,active 2,1,1.0,0.0,1,0,0,24
+rule 247,0,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 247,1,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 247,2,natural,-1,5,active 2,1,1.0,0.0,1,0,0,24
+rule 247,3,natural,-1,5,active 2,1,1.0,0.0,1,0,0,24
+rule 148,0,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 148,1,natural,-1,6,random 4,1,1.0,0.0,1,4,0,24
+rule 148,2,natural,-1,6,random 4,1,1.0,0.0,1,4,0,24
+rule 148,3,natural,-1,6,random 4,1,1.0,0.0,1,4,0,24
+rule 167,0,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 167,1,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 167,2,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 167,3,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 170,0,natural,-1,4,random 4,1,1.0,0.0,1,4,0,24
+rule 170,1,natural,-1,4,random 4,1,1.0,0.0,1,4,0,24
+rule 170,2,natural,-1,4,random 4,1,1.0,0.0,1,4,0,24
+rule 170,3,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 178,0,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 178,1,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 178,2,natural,-1,5,random 4,1,1.0,0.0,1,4,0,24
+rule 178,3,natural,-1,5,random 4,1,1.0,0.0,1,4,0,24
+rule 181,0,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 181,1,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 181,2,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 181,3,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 197,0,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 197,1,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 197,2,natural,-1,7,random 4,0,0.9983723759651184,0.0009765625,0,4,1,0
+rule 197,3,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 201,0,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 201,1,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 201,2,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 201,3,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 205,0,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 205,1,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 205,2,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 205,3,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 207,0,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 207,1,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 207,2,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 207,3,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 208,0,natural,-1,4,random 4,1,1.0,0.0,1,4,0,24
+rule 208,1,natural,-1,4,random 4,1,1.0,0.0,1,4,0,24
+rule 208,2,natural,-1,4,random 4,1,1.0,0.0,1,4,0,24
+rule 208,3,natural,-1,4,random 4,1,1.0,0.0,1,4,0,24
+rule 220,0,natural,-1,6,random 4,1,1.0,0.0,1,4,0,24
+rule 220,1,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 220,2,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 220,3,natural,-1,7,random 4,1,1.0,0.0,0,4,1,24
+rule 226,0,natural,-1,4,random 4,1,1.0,0.0,1,4,0,24
+rule 226,1,natural,-1,4,random 4,1,1.0,0.0,1,4,0,24
+rule 226,2,natural,-1,4,random 4,1,1.0,0.0,1,4,0,24
+rule 226,3,natural,-1,4,random 4,1,1.0,0.0,1,4,0,24
+rule 229,0,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 229,1,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 229,2,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 229,3,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 238,0,natural,-1,6,random 4,1,1.0,0.0,1,4,0,24
+rule 238,1,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 238,2,natural,-1,7,random 4,1,1.0,0.0,1,4,0,24
+rule 238,3,natural,-1,7,random 4,1,1.0,0.0,1,4,0,24
+rule 241,0,natural,-1,7,random 4,1,1.0,0.0,1,4,0,24
+rule 241,1,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 241,2,natural,-1,6,random 4,1,1.0,0.0,1,4,0,24
+rule 241,3,natural,-1,4,random 4,1,1.0,0.0,1,4,0,24
+rule 247,0,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 247,1,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 247,2,natural,-1,5,random 4,1,1.0,0.0,1,4,0,24
+rule 247,3,natural,-1,5,random 4,1,1.0,0.0,1,4,0,24
+rule 148,0,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 148,1,natural,-1,6,active 4,1,1.0,0.0,1,0,0,24
+rule 148,2,natural,-1,6,active 4,1,1.0,0.0,1,0,0,24
+rule 148,3,natural,-1,6,active 4,1,1.0,0.0,1,0,0,24
+rule 167,0,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 167,1,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 167,2,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 167,3,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 170,0,natural,-1,4,active 4,1,1.0,0.0,1,0,0,24
+rule 170,1,natural,-1,4,active 4,1,1.0,0.0,1,0,0,24
+rule 170,2,natural,-1,4,active 4,1,1.0,0.0,1,0,0,24
+rule 170,3,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 178,0,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 178,1,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 178,2,natural,-1,5,active 4,1,1.0,0.0,1,0,0,24
+rule 178,3,natural,-1,5,active 4,1,1.0,0.0,1,0,0,24
+rule 181,0,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 181,1,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 181,2,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 181,3,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 197,0,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 197,1,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 197,2,natural,-1,7,active 4,1,1.0,0.0,1,1,0,24
+rule 197,3,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 201,0,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 201,1,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 201,2,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 201,3,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 205,0,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 205,1,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 205,2,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 205,3,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 207,0,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 207,1,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 207,2,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 207,3,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 208,0,natural,-1,4,active 4,1,1.0,0.0,1,0,0,24
+rule 208,1,natural,-1,4,active 4,1,1.0,0.0,1,0,0,24
+rule 208,2,natural,-1,4,active 4,1,1.0,0.0,1,0,0,24
+rule 208,3,natural,-1,4,active 4,1,1.0,0.0,1,0,0,24
+rule 220,0,natural,-1,6,active 4,1,1.0,0.0,1,0,0,24
+rule 220,1,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 220,2,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 220,3,natural,-1,7,active 4,1,1.0,0.0,1,1,0,24
+rule 226,0,natural,-1,4,active 4,1,1.0,0.0,1,0,0,24
+rule 226,1,natural,-1,4,active 4,1,1.0,0.0,1,0,0,24
+rule 226,2,natural,-1,4,active 4,1,1.0,0.0,1,0,0,24
+rule 226,3,natural,-1,4,active 4,1,1.0,0.0,1,0,0,24
+rule 229,0,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 229,1,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 229,2,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 229,3,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 238,0,natural,-1,6,active 4,1,1.0,0.0,1,0,0,24
+rule 238,1,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 238,2,natural,-1,7,active 4,1,1.0,0.0,1,0,0,24
+rule 238,3,natural,-1,7,active 4,1,1.0,0.0,1,0,0,24
+rule 241,0,natural,-1,7,active 4,1,1.0,0.0,1,0,0,24
+rule 241,1,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 241,2,natural,-1,6,active 4,1,1.0,0.0,1,0,0,24
+rule 241,3,natural,-1,4,active 4,1,1.0,0.0,1,0,0,24
+rule 247,0,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 247,1,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 247,2,natural,-1,5,active 4,1,1.0,0.0,1,0,0,24
+rule 247,3,natural,-1,5,active 4,1,1.0,0.0,1,0,0,24
+rule 148,0,flip,10,8,neural,0,0.99609375,0.00390625,0,0,24,0
+rule 148,1,flip,77,6,neural,0,0.99609375,0.00390625,0,0,24,0
+rule 148,2,flip,111,6,neural,0,0.99609375,0.00390625,0,0,24,0
+rule 148,3,flip,46,6,neural,0,0.99609375,0.00390625,0,0,24,0
+rule 167,0,flip,78,8,neural,0,0.900390625,0.02994791604578495,0,0,24,0
+rule 167,1,flip,34,8,neural,0,0.8268229365348816,0.0572916679084301,0,0,24,0
+rule 167,2,flip,121,8,neural,0,0.919921875,0.01822916604578495,0,0,24,0
+rule 167,3,flip,70,8,neural,0,0.8821614384651184,0.025390625,0,0,24,0
+rule 170,0,flip,28,4,neural,1,1.0,0.0,1,0,24,24
+rule 170,1,flip,107,4,neural,0,0.9847005009651184,0.0068359375,0,0,24,0
+rule 170,2,flip,53,4,neural,0,0.984375,0.014973958022892475,0,0,24,0
+rule 170,3,flip,85,8,neural,0,0.9921875,0.0078125,0,0,24,0
+rule 178,0,flip,22,8,neural,0,0.90234375,0.09765625,0,0,24,0
+rule 178,1,flip,23,8,neural,0,0.8990885615348816,0.0963541641831398,0,0,24,0
+rule 178,2,flip,98,5,neural,1,1.0,0.0,0,0,24,24
+rule 178,3,flip,114,5,neural,0,0.9466145634651184,0.0533854179084301,0,0,24,0
+rule 181,0,flip,9,8,neural,0,0.7473958134651184,0.22265625,0,0,24,0
+rule 181,1,flip,60,8,neural,0,0.8873698115348816,0.02604166604578495,0,0,24,0
+rule 181,2,flip,7,8,neural,0,0.5953776240348816,0.0856119766831398,0,0,24,0
+rule 181,3,flip,47,8,neural,0,0.9000651240348816,0.0387369804084301,0,0,24,0
+rule 197,0,flip,111,8,neural,0,0.9371744990348816,0.0621744804084301,0,0,24,0
+rule 197,1,flip,75,8,neural,0,0.9807942509651184,0.01920572854578495,0,0,24,0
+rule 197,2,flip,92,7,neural,0,0.9388020634651184,0.0553385429084301,0,0,24,0
+rule 197,3,flip,125,8,neural,0,0.9375,0.0625,0,0,24,0
+rule 201,0,flip,28,8,neural,0,0.984375,0.0,0,0,24,0
+rule 201,1,flip,86,8,neural,0,0.9921875,0.0078125,0,0,24,0
+rule 201,2,flip,25,8,neural,0,0.98046875,0.00390625,0,0,24,0
+rule 201,3,flip,36,8,neural,1,1.0,0.0,1,0,24,24
+rule 205,0,flip,95,8,neural,0,0.84375,0.15625,0,0,24,0
+rule 205,1,flip,51,8,neural,0,0.9921875,0.0078125,0,0,24,0
+rule 205,2,flip,37,8,neural,1,1.0,0.0,1,0,24,24
+rule 205,3,flip,120,8,neural,0,0.9921875,0.0078125,0,0,24,0
+rule 207,0,flip,5,8,neural,0,0.98828125,0.01171875,0,0,24,0
+rule 207,1,flip,7,8,neural,0,0.99609375,0.00390625,0,0,24,0
+rule 207,2,flip,16,8,neural,0,0.9690755009651184,0.015299479477107525,0,0,24,0
+rule 207,3,flip,75,8,neural,0,0.9690755009651184,0.015299479477107525,0,0,24,0
+rule 208,0,flip,61,4,neural,0,0.99609375,0.00390625,0,0,24,0
+rule 208,1,flip,85,4,neural,1,1.0,0.0,1,0,24,24
+rule 208,2,flip,125,4,neural,0,0.99609375,0.00390625,0,0,24,0
+rule 208,3,flip,77,4,neural,1,1.0,0.0,1,0,24,24
+rule 220,0,flip,33,6,neural,0,0.90234375,0.09765625,0,0,24,0
+rule 220,1,flip,18,8,neural,0,0.98828125,0.01171875,0,0,24,0
+rule 220,2,flip,69,8,neural,0,0.9768880009651184,0.02311197854578495,0,0,24,0
+rule 220,3,flip,81,7,neural,0,0.9739583134651184,0.005859375,0,0,24,0
+rule 226,0,flip,99,4,neural,0,0.9847005009651184,0.015299479477107525,0,0,24,0
+rule 226,1,flip,117,4,neural,0,0.9833984375,0.0009765625,0,0,24,0
+rule 226,2,flip,36,4,neural,0,0.9765625,0.0078125,0,0,24,0
+rule 226,3,flip,37,4,neural,0,0.9847005009651184,0.013346354477107525,0,0,24,0
+rule 229,0,flip,14,8,neural,0,0.9921875,0.0078125,0,0,24,0
+rule 229,1,flip,101,8,neural,0,0.9407551884651184,0.0358072929084301,0,0,24,0
+rule 229,2,flip,39,8,neural,0,0.5201823115348816,0.2916666567325592,0,0,24,0
+rule 229,3,flip,8,8,neural,0,0.98828125,0.01171875,0,0,24,0
+rule 238,0,flip,52,6,neural,0,0.8219401240348816,0.1754557341337204,0,0,24,0
+rule 238,1,flip,117,8,neural,0,0.9700520634651184,0.02994791604578495,0,0,24,0
+rule 238,2,flip,69,7,neural,0,0.9713541865348816,0.02864583395421505,0,0,24,1
+rule 238,3,flip,117,7,neural,0,0.9921875,0.0078125,0,0,24,0
+rule 241,0,flip,65,7,neural,0,0.9921875,0.0078125,0,0,24,0
+rule 241,1,flip,79,8,neural,0,0.99609375,0.00390625,0,0,24,0
+rule 241,2,flip,51,6,neural,0,0.984375,0.0,0,0,24,0
+rule 241,3,flip,0,4,neural,0,0.99609375,0.00390625,0,0,24,0
+rule 247,0,flip,29,8,neural,0,0.9918619990348816,0.0074869790114462376,0,0,24,0
+rule 247,1,flip,123,8,neural,0,0.99609375,0.00390625,0,0,24,1
+rule 247,2,flip,111,5,neural,0,0.984375,0.0,0,0,24,0
+rule 247,3,flip,96,5,neural,0,0.984375,0.0,0,0,24,0
+rule 148,0,flip,10,8,lookup,1,1.0,0.0,1,0,0,24
+rule 148,1,flip,77,6,lookup,1,1.0,0.0,1,0,0,24
+rule 148,2,flip,111,6,lookup,1,1.0,0.0,1,0,0,24
+rule 148,3,flip,46,6,lookup,1,1.0,0.0,1,0,0,24
+rule 167,0,flip,78,8,lookup,1,1.0,0.0,1,0,0,24
+rule 167,1,flip,34,8,lookup,1,1.0,0.0,1,0,0,24
+rule 167,2,flip,121,8,lookup,1,1.0,0.0,1,0,0,24
+rule 167,3,flip,70,8,lookup,1,1.0,0.0,1,0,0,24
+rule 170,0,flip,28,4,lookup,1,1.0,0.0,1,0,0,24
+rule 170,1,flip,107,4,lookup,1,1.0,0.0,1,0,0,24
+rule 170,2,flip,53,4,lookup,0,0.9921875,0.0078125,0,0,0,0
+rule 170,3,flip,85,8,lookup,1,1.0,0.0,1,0,0,24
+rule 178,0,flip,22,8,lookup,1,1.0,0.0,1,0,0,24
+rule 178,1,flip,23,8,lookup,1,1.0,0.0,1,0,0,24
+rule 178,2,flip,98,5,lookup,0,0.9996744990348816,0.00032552084303461015,0,0,0,0
+rule 178,3,flip,114,5,lookup,1,1.0,0.0,1,0,0,24
+rule 181,0,flip,9,8,lookup,1,1.0,0.0,1,0,0,24
+rule 181,1,flip,60,8,lookup,1,1.0,0.0,1,0,0,24
+rule 181,2,flip,7,8,lookup,1,1.0,0.0,1,0,0,24
+rule 181,3,flip,47,8,lookup,1,1.0,0.0,1,0,0,24
+rule 197,0,flip,111,8,lookup,1,1.0,0.0,1,0,0,24
+rule 197,1,flip,75,8,lookup,1,1.0,0.0,1,0,0,24
+rule 197,2,flip,92,7,lookup,0,0.8981119990348816,0.01595052145421505,0,0,0,0
+rule 197,3,flip,125,8,lookup,1,1.0,0.0,1,0,0,24
+rule 201,0,flip,28,8,lookup,1,1.0,0.0,1,0,0,24
+rule 201,1,flip,86,8,lookup,1,1.0,0.0,1,0,0,24
+rule 201,2,flip,25,8,lookup,1,1.0,0.0,1,0,0,24
+rule 201,3,flip,36,8,lookup,1,1.0,0.0,1,0,0,24
+rule 205,0,flip,95,8,lookup,1,1.0,0.0,1,0,0,24
+rule 205,1,flip,51,8,lookup,1,1.0,0.0,1,0,0,24
+rule 205,2,flip,37,8,lookup,1,1.0,0.0,1,0,0,24
+rule 205,3,flip,120,8,lookup,1,1.0,0.0,1,0,0,24
+rule 207,0,flip,5,8,lookup,1,1.0,0.0,1,0,0,24
+rule 207,1,flip,7,8,lookup,1,1.0,0.0,1,0,0,24
+rule 207,2,flip,16,8,lookup,1,1.0,0.0,1,0,0,24
+rule 207,3,flip,75,8,lookup,1,1.0,0.0,1,0,0,24
+rule 208,0,flip,61,4,lookup,0,0.9921875,0.0078125,0,0,0,0
+rule 208,1,flip,85,4,lookup,1,1.0,0.0,1,0,0,24
+rule 208,2,flip,125,4,lookup,1,1.0,0.0,1,0,0,24
+rule 208,3,flip,77,4,lookup,1,1.0,0.0,1,0,0,24
+rule 220,0,flip,33,6,lookup,0,0.90234375,0.09765625,0,0,0,0
+rule 220,1,flip,18,8,lookup,1,1.0,0.0,1,0,0,24
+rule 220,2,flip,69,8,lookup,1,1.0,0.0,1,0,0,24
+rule 220,3,flip,81,7,lookup,1,1.0,0.0,0,0,0,24
+rule 226,0,flip,99,4,lookup,0,0.9921875,0.0078125,0,0,0,0
+rule 226,1,flip,117,4,lookup,1,1.0,0.0,1,0,0,24
+rule 226,2,flip,36,4,lookup,0,0.9921875,0.0078125,0,0,0,0
+rule 226,3,flip,37,4,lookup,1,1.0,0.0,1,0,0,24
+rule 229,0,flip,14,8,lookup,1,1.0,0.0,1,0,0,24
+rule 229,1,flip,101,8,lookup,1,1.0,0.0,1,0,0,24
+rule 229,2,flip,39,8,lookup,1,1.0,0.0,1,0,0,24
+rule 229,3,flip,8,8,lookup,1,1.0,0.0,1,0,0,24
+rule 238,0,flip,52,6,lookup,0,0.9466145634651184,0.0533854179084301,0,0,0,0
+rule 238,1,flip,117,8,lookup,1,1.0,0.0,1,0,0,24
+rule 238,2,flip,69,7,lookup,0,0.9921875,0.0078125,0,0,0,0
+rule 238,3,flip,117,7,lookup,1,1.0,0.0,1,0,0,24
+rule 241,0,flip,65,7,lookup,0,0.9921875,0.0078125,0,0,0,0
+rule 241,1,flip,79,8,lookup,1,1.0,0.0,1,0,0,24
+rule 241,2,flip,51,6,lookup,0,0.9921875,0.0078125,0,0,0,0
+rule 241,3,flip,0,4,lookup,0,0.9921875,0.0078125,0,0,0,0
+rule 247,0,flip,29,8,lookup,1,1.0,0.0,1,0,0,24
+rule 247,1,flip,123,8,lookup,1,1.0,0.0,1,0,0,24
+rule 247,2,flip,111,5,lookup,0,0.9482421875,0.0517578125,0,0,0,0
+rule 247,3,flip,96,5,lookup,0,0.9482421875,0.0517578125,0,0,0,0
+rule 148,0,flip,10,8,constrained,1,1.0,0.0,1,0,0,24
+rule 148,1,flip,77,6,constrained,1,1.0,0.0,1,0,0,24
+rule 148,2,flip,111,6,constrained,1,1.0,0.0,1,0,0,24
+rule 148,3,flip,46,6,constrained,1,1.0,0.0,1,0,0,24
+rule 167,0,flip,78,8,constrained,1,1.0,0.0,1,0,0,24
+rule 167,1,flip,34,8,constrained,1,1.0,0.0,1,0,0,24
+rule 167,2,flip,121,8,constrained,1,1.0,0.0,1,0,0,24
+rule 167,3,flip,70,8,constrained,1,1.0,0.0,1,0,0,24
+rule 170,0,flip,28,4,constrained,1,1.0,0.0,1,0,0,24
+rule 170,1,flip,107,4,constrained,1,1.0,0.0,1,0,0,24
+rule 170,2,flip,53,4,constrained,1,1.0,0.0,0,0,24,24
+rule 170,3,flip,85,8,constrained,1,1.0,0.0,1,0,0,24
+rule 178,0,flip,22,8,constrained,1,1.0,0.0,1,0,0,24
+rule 178,1,flip,23,8,constrained,1,1.0,0.0,1,0,0,24
+rule 178,2,flip,98,5,constrained,1,1.0,0.0,0,0,1,24
+rule 178,3,flip,114,5,constrained,1,1.0,0.0,1,0,0,24
+rule 181,0,flip,9,8,constrained,1,1.0,0.0,1,0,0,24
+rule 181,1,flip,60,8,constrained,1,1.0,0.0,1,0,0,24
+rule 181,2,flip,7,8,constrained,1,1.0,0.0,1,0,0,24
+rule 181,3,flip,47,8,constrained,1,1.0,0.0,1,0,0,24
+rule 197,0,flip,111,8,constrained,1,1.0,0.0,1,0,0,24
+rule 197,1,flip,75,8,constrained,1,1.0,0.0,1,0,0,24
+rule 197,2,flip,92,7,constrained,0,0.9983723759651184,0.0009765625,0,0,24,0
+rule 197,3,flip,125,8,constrained,1,1.0,0.0,1,0,0,24
+rule 201,0,flip,28,8,constrained,1,1.0,0.0,1,0,0,24
+rule 201,1,flip,86,8,constrained,1,1.0,0.0,1,0,0,24
+rule 201,2,flip,25,8,constrained,1,1.0,0.0,1,0,0,24
+rule 201,3,flip,36,8,constrained,1,1.0,0.0,1,0,0,24
+rule 205,0,flip,95,8,constrained,1,1.0,0.0,1,0,0,24
+rule 205,1,flip,51,8,constrained,1,1.0,0.0,1,0,0,24
+rule 205,2,flip,37,8,constrained,1,1.0,0.0,1,0,0,24
+rule 205,3,flip,120,8,constrained,1,1.0,0.0,1,0,0,24
+rule 207,0,flip,5,8,constrained,1,1.0,0.0,1,0,0,24
+rule 207,1,flip,7,8,constrained,1,1.0,0.0,1,0,0,24
+rule 207,2,flip,16,8,constrained,1,1.0,0.0,1,0,0,24
+rule 207,3,flip,75,8,constrained,1,1.0,0.0,1,0,0,24
+rule 208,0,flip,61,4,constrained,0,0.9921875,0.0078125,0,0,1,0
+rule 208,1,flip,85,4,constrained,1,1.0,0.0,1,0,0,24
+rule 208,2,flip,125,4,constrained,1,1.0,0.0,1,0,0,24
+rule 208,3,flip,77,4,constrained,1,1.0,0.0,1,0,0,24
+rule 220,0,flip,33,6,constrained,0,0.90234375,0.09765625,0,0,24,0
+rule 220,1,flip,18,8,constrained,1,1.0,0.0,1,0,0,24
+rule 220,2,flip,69,8,constrained,1,1.0,0.0,1,0,0,24
+rule 220,3,flip,81,7,constrained,1,1.0,0.0,0,0,24,24
+rule 226,0,flip,99,4,constrained,1,1.0,0.0,0,0,24,24
+rule 226,1,flip,117,4,constrained,1,1.0,0.0,1,0,0,24
+rule 226,2,flip,36,4,constrained,0,0.984375,0.0,0,0,24,0
+rule 226,3,flip,37,4,constrained,1,1.0,0.0,1,0,0,24
+rule 229,0,flip,14,8,constrained,1,1.0,0.0,1,0,0,24
+rule 229,1,flip,101,8,constrained,1,1.0,0.0,1,0,0,24
+rule 229,2,flip,39,8,constrained,1,1.0,0.0,1,0,0,24
+rule 229,3,flip,8,8,constrained,1,1.0,0.0,1,0,0,24
+rule 238,0,flip,52,6,constrained,0,0.9466145634651184,0.0533854179084301,0,0,24,0
+rule 238,1,flip,117,8,constrained,1,1.0,0.0,1,0,0,24
+rule 238,2,flip,69,7,constrained,1,1.0,0.0,0,0,1,24
+rule 238,3,flip,117,7,constrained,1,1.0,0.0,1,0,0,24
+rule 241,0,flip,65,7,constrained,1,1.0,0.0,0,0,24,24
+rule 241,1,flip,79,8,constrained,1,1.0,0.0,1,0,0,24
+rule 241,2,flip,51,6,constrained,1,1.0,0.0,0,0,24,24
+rule 241,3,flip,0,4,constrained,0,0.9921875,0.0078125,0,0,1,0
+rule 247,0,flip,29,8,constrained,1,1.0,0.0,1,0,0,24
+rule 247,1,flip,123,8,constrained,1,1.0,0.0,1,0,0,24
+rule 247,2,flip,111,5,constrained,0,0.984375,0.0,0,0,24,0
+rule 247,3,flip,96,5,constrained,0,0.984375,0.0,0,0,24,0
+rule 148,0,flip,10,8,random 1,1,1.0,0.0,1,1,0,24
+rule 148,1,flip,77,6,random 1,1,1.0,0.0,1,1,0,24
+rule 148,2,flip,111,6,random 1,1,1.0,0.0,1,1,0,24
+rule 148,3,flip,46,6,random 1,1,1.0,0.0,1,1,0,24
+rule 167,0,flip,78,8,random 1,1,1.0,0.0,1,1,0,24
+rule 167,1,flip,34,8,random 1,1,1.0,0.0,1,1,0,24
+rule 167,2,flip,121,8,random 1,1,1.0,0.0,1,1,0,24
+rule 167,3,flip,70,8,random 1,1,1.0,0.0,1,1,0,24
+rule 170,0,flip,28,4,random 1,1,1.0,0.0,1,1,0,24
+rule 170,1,flip,107,4,random 1,1,1.0,0.0,1,1,0,24
+rule 170,2,flip,53,4,random 1,1,1.0,0.0,0,1,15,24
+rule 170,3,flip,85,8,random 1,1,1.0,0.0,1,1,0,24
+rule 178,0,flip,22,8,random 1,1,1.0,0.0,1,1,0,24
+rule 178,1,flip,23,8,random 1,1,1.0,0.0,1,1,0,24
+rule 178,2,flip,98,5,random 1,1,1.0,0.0,0,1,1,24
+rule 178,3,flip,114,5,random 1,1,1.0,0.0,1,1,0,24
+rule 181,0,flip,9,8,random 1,1,1.0,0.0,1,1,0,24
+rule 181,1,flip,60,8,random 1,1,1.0,0.0,1,1,0,24
+rule 181,2,flip,7,8,random 1,1,1.0,0.0,1,1,0,24
+rule 181,3,flip,47,8,random 1,1,1.0,0.0,1,1,0,24
+rule 197,0,flip,111,8,random 1,1,1.0,0.0,1,1,0,24
+rule 197,1,flip,75,8,random 1,1,1.0,0.0,1,1,0,24
+rule 197,2,flip,92,7,random 1,0,0.9983723759651184,0.0009765625,0,1,7,0
+rule 197,3,flip,125,8,random 1,1,1.0,0.0,1,1,0,24
+rule 201,0,flip,28,8,random 1,1,1.0,0.0,1,1,0,24
+rule 201,1,flip,86,8,random 1,1,1.0,0.0,1,1,0,24
+rule 201,2,flip,25,8,random 1,1,1.0,0.0,1,1,0,24
+rule 201,3,flip,36,8,random 1,1,1.0,0.0,1,1,0,24
+rule 205,0,flip,95,8,random 1,1,1.0,0.0,1,1,0,24
+rule 205,1,flip,51,8,random 1,1,1.0,0.0,1,1,0,24
+rule 205,2,flip,37,8,random 1,1,1.0,0.0,1,1,0,24
+rule 205,3,flip,120,8,random 1,1,1.0,0.0,1,1,0,24
+rule 207,0,flip,5,8,random 1,1,1.0,0.0,1,1,0,24
+rule 207,1,flip,7,8,random 1,1,1.0,0.0,1,1,0,24
+rule 207,2,flip,16,8,random 1,1,1.0,0.0,1,1,0,24
+rule 207,3,flip,75,8,random 1,1,1.0,0.0,1,1,0,24
+rule 208,0,flip,61,4,random 1,0,0.9921875,0.0078125,0,1,1,0
+rule 208,1,flip,85,4,random 1,1,1.0,0.0,1,1,0,24
+rule 208,2,flip,125,4,random 1,1,1.0,0.0,1,1,0,24
+rule 208,3,flip,77,4,random 1,1,1.0,0.0,1,1,0,24
+rule 220,0,flip,33,6,random 1,0,0.9055989384651184,0.0944010391831398,0,1,20,0
+rule 220,1,flip,18,8,random 1,1,1.0,0.0,1,1,0,24
+rule 220,2,flip,69,8,random 1,1,1.0,0.0,1,1,0,24
+rule 220,3,flip,81,7,random 1,1,1.0,0.0,0,1,7,24
+rule 226,0,flip,99,4,random 1,1,1.0,0.0,0,1,5,24
+rule 226,1,flip,117,4,random 1,1,1.0,0.0,1,1,0,24
+rule 226,2,flip,36,4,random 1,0,0.9899088740348816,0.0048828125,0,1,9,0
+rule 226,3,flip,37,4,random 1,1,1.0,0.0,1,1,0,24
+rule 229,0,flip,14,8,random 1,1,1.0,0.0,1,1,0,24
+rule 229,1,flip,101,8,random 1,1,1.0,0.0,1,1,0,24
+rule 229,2,flip,39,8,random 1,1,1.0,0.0,1,1,0,24
+rule 229,3,flip,8,8,random 1,1,1.0,0.0,1,1,0,24
+rule 238,0,flip,52,6,random 1,0,0.9485676884651184,0.0514322929084301,0,1,21,0
+rule 238,1,flip,117,8,random 1,1,1.0,0.0,1,1,0,24
+rule 238,2,flip,69,7,random 1,1,1.0,0.0,0,1,1,24
+rule 238,3,flip,117,7,random 1,1,1.0,0.0,1,1,0,24
+rule 241,0,flip,65,7,random 1,1,1.0,0.0,0,1,18,24
+rule 241,1,flip,79,8,random 1,1,1.0,0.0,1,1,0,24
+rule 241,2,flip,51,6,random 1,1,1.0,0.0,0,1,15,24
+rule 241,3,flip,0,4,random 1,0,0.9921875,0.0078125,0,1,1,0
+rule 247,0,flip,29,8,random 1,1,1.0,0.0,1,1,0,24
+rule 247,1,flip,123,8,random 1,1,1.0,0.0,1,1,0,24
+rule 247,2,flip,111,5,random 1,0,0.984375,0.0,0,1,6,0
+rule 247,3,flip,96,5,random 1,1,1.0,0.0,1,1,0,24
+rule 148,0,flip,10,8,active 1,1,1.0,0.0,1,0,0,24
+rule 148,1,flip,77,6,active 1,1,1.0,0.0,1,0,0,24
+rule 148,2,flip,111,6,active 1,1,1.0,0.0,1,0,0,24
+rule 148,3,flip,46,6,active 1,1,1.0,0.0,1,0,0,24
+rule 167,0,flip,78,8,active 1,1,1.0,0.0,1,0,0,24
+rule 167,1,flip,34,8,active 1,1,1.0,0.0,1,0,0,24
+rule 167,2,flip,121,8,active 1,1,1.0,0.0,1,0,0,24
+rule 167,3,flip,70,8,active 1,1,1.0,0.0,1,0,0,24
+rule 170,0,flip,28,4,active 1,1,1.0,0.0,1,0,0,24
+rule 170,1,flip,107,4,active 1,1,1.0,0.0,1,0,0,24
+rule 170,2,flip,53,4,active 1,1,1.0,0.0,1,1,0,24
+rule 170,3,flip,85,8,active 1,1,1.0,0.0,1,0,0,24
+rule 178,0,flip,22,8,active 1,1,1.0,0.0,1,0,0,24
+rule 178,1,flip,23,8,active 1,1,1.0,0.0,1,0,0,24
+rule 178,2,flip,98,5,active 1,1,1.0,0.0,1,1,0,24
+rule 178,3,flip,114,5,active 1,1,1.0,0.0,1,0,0,24
+rule 181,0,flip,9,8,active 1,1,1.0,0.0,1,0,0,24
+rule 181,1,flip,60,8,active 1,1,1.0,0.0,1,0,0,24
+rule 181,2,flip,7,8,active 1,1,1.0,0.0,1,0,0,24
+rule 181,3,flip,47,8,active 1,1,1.0,0.0,1,0,0,24
+rule 197,0,flip,111,8,active 1,1,1.0,0.0,1,0,0,24
+rule 197,1,flip,75,8,active 1,1,1.0,0.0,1,0,0,24
+rule 197,2,flip,92,7,active 1,1,1.0,0.0,1,1,0,24
+rule 197,3,flip,125,8,active 1,1,1.0,0.0,1,0,0,24
+rule 201,0,flip,28,8,active 1,1,1.0,0.0,1,0,0,24
+rule 201,1,flip,86,8,active 1,1,1.0,0.0,1,0,0,24
+rule 201,2,flip,25,8,active 1,1,1.0,0.0,1,0,0,24
+rule 201,3,flip,36,8,active 1,1,1.0,0.0,1,0,0,24
+rule 205,0,flip,95,8,active 1,1,1.0,0.0,1,0,0,24
+rule 205,1,flip,51,8,active 1,1,1.0,0.0,1,0,0,24
+rule 205,2,flip,37,8,active 1,1,1.0,0.0,1,0,0,24
+rule 205,3,flip,120,8,active 1,1,1.0,0.0,1,0,0,24
+rule 207,0,flip,5,8,active 1,1,1.0,0.0,1,0,0,24
+rule 207,1,flip,7,8,active 1,1,1.0,0.0,1,0,0,24
+rule 207,2,flip,16,8,active 1,1,1.0,0.0,1,0,0,24
+rule 207,3,flip,75,8,active 1,1,1.0,0.0,1,0,0,24
+rule 208,0,flip,61,4,active 1,1,1.0,0.0,1,1,0,24
+rule 208,1,flip,85,4,active 1,1,1.0,0.0,1,0,0,24
+rule 208,2,flip,125,4,active 1,1,1.0,0.0,1,0,0,24
+rule 208,3,flip,77,4,active 1,1,1.0,0.0,1,0,0,24
+rule 220,0,flip,33,6,active 1,1,1.0,0.0,1,1,0,24
+rule 220,1,flip,18,8,active 1,1,1.0,0.0,1,0,0,24
+rule 220,2,flip,69,8,active 1,1,1.0,0.0,1,0,0,24
+rule 220,3,flip,81,7,active 1,1,1.0,0.0,1,1,0,24
+rule 226,0,flip,99,4,active 1,1,1.0,0.0,1,1,0,24
+rule 226,1,flip,117,4,active 1,1,1.0,0.0,1,0,0,24
+rule 226,2,flip,36,4,active 1,0,0.9925130009651184,0.0074869790114462376,0,1,1,1
+rule 226,3,flip,37,4,active 1,1,1.0,0.0,1,0,0,24
+rule 229,0,flip,14,8,active 1,1,1.0,0.0,1,0,0,24
+rule 229,1,flip,101,8,active 1,1,1.0,0.0,1,0,0,24
+rule 229,2,flip,39,8,active 1,1,1.0,0.0,1,0,0,24
+rule 229,3,flip,8,8,active 1,1,1.0,0.0,1,0,0,24
+rule 238,0,flip,52,6,active 1,0,0.9944661259651184,0.0055338540114462376,0,1,17,7
+rule 238,1,flip,117,8,active 1,1,1.0,0.0,1,0,0,24
+rule 238,2,flip,69,7,active 1,1,1.0,0.0,1,1,0,24
+rule 238,3,flip,117,7,active 1,1,1.0,0.0,1,0,0,24
+rule 241,0,flip,65,7,active 1,1,1.0,0.0,1,1,0,24
+rule 241,1,flip,79,8,active 1,1,1.0,0.0,1,0,0,24
+rule 241,2,flip,51,6,active 1,1,1.0,0.0,1,1,0,24
+rule 241,3,flip,0,4,active 1,1,1.0,0.0,1,1,0,24
+rule 247,0,flip,29,8,active 1,1,1.0,0.0,1,0,0,24
+rule 247,1,flip,123,8,active 1,1,1.0,0.0,1,0,0,24
+rule 247,2,flip,111,5,active 1,1,1.0,0.0,1,1,0,24
+rule 247,3,flip,96,5,active 1,1,1.0,0.0,1,1,0,24
+rule 148,0,flip,10,8,random 2,1,1.0,0.0,1,2,0,24
+rule 148,1,flip,77,6,random 2,1,1.0,0.0,1,2,0,24
+rule 148,2,flip,111,6,random 2,1,1.0,0.0,1,2,0,24
+rule 148,3,flip,46,6,random 2,1,1.0,0.0,1,2,0,24
+rule 167,0,flip,78,8,random 2,1,1.0,0.0,1,2,0,24
+rule 167,1,flip,34,8,random 2,1,1.0,0.0,1,2,0,24
+rule 167,2,flip,121,8,random 2,1,1.0,0.0,1,2,0,24
+rule 167,3,flip,70,8,random 2,1,1.0,0.0,1,2,0,24
+rule 170,0,flip,28,4,random 2,1,1.0,0.0,1,2,0,24
+rule 170,1,flip,107,4,random 2,1,1.0,0.0,1,2,0,24
+rule 170,2,flip,53,4,random 2,1,1.0,0.0,0,2,7,24
+rule 170,3,flip,85,8,random 2,1,1.0,0.0,1,2,0,24
+rule 178,0,flip,22,8,random 2,1,1.0,0.0,1,2,0,24
+rule 178,1,flip,23,8,random 2,1,1.0,0.0,1,2,0,24
+rule 178,2,flip,98,5,random 2,1,1.0,0.0,1,2,0,24
+rule 178,3,flip,114,5,random 2,1,1.0,0.0,1,2,0,24
+rule 181,0,flip,9,8,random 2,1,1.0,0.0,1,2,0,24
+rule 181,1,flip,60,8,random 2,1,1.0,0.0,1,2,0,24
+rule 181,2,flip,7,8,random 2,1,1.0,0.0,1,2,0,24
+rule 181,3,flip,47,8,random 2,1,1.0,0.0,1,2,0,24
+rule 197,0,flip,111,8,random 2,1,1.0,0.0,1,2,0,24
+rule 197,1,flip,75,8,random 2,1,1.0,0.0,1,2,0,24
+rule 197,2,flip,92,7,random 2,0,0.9983723759651184,0.0009765625,0,2,1,0
+rule 197,3,flip,125,8,random 2,1,1.0,0.0,1,2,0,24
+rule 201,0,flip,28,8,random 2,1,1.0,0.0,1,2,0,24
+rule 201,1,flip,86,8,random 2,1,1.0,0.0,1,2,0,24
+rule 201,2,flip,25,8,random 2,1,1.0,0.0,1,2,0,24
+rule 201,3,flip,36,8,random 2,1,1.0,0.0,1,2,0,24
+rule 205,0,flip,95,8,random 2,1,1.0,0.0,1,2,0,24
+rule 205,1,flip,51,8,random 2,1,1.0,0.0,1,2,0,24
+rule 205,2,flip,37,8,random 2,1,1.0,0.0,1,2,0,24
+rule 205,3,flip,120,8,random 2,1,1.0,0.0,1,2,0,24
+rule 207,0,flip,5,8,random 2,1,1.0,0.0,1,2,0,24
+rule 207,1,flip,7,8,random 2,1,1.0,0.0,1,2,0,24
+rule 207,2,flip,16,8,random 2,1,1.0,0.0,1,2,0,24
+rule 207,3,flip,75,8,random 2,1,1.0,0.0,1,2,0,24
+rule 208,0,flip,61,4,random 2,0,0.9921875,0.0078125,0,2,1,0
+rule 208,1,flip,85,4,random 2,1,1.0,0.0,1,2,0,24
+rule 208,2,flip,125,4,random 2,1,1.0,0.0,1,2,0,24
+rule 208,3,flip,77,4,random 2,1,1.0,0.0,1,2,0,24
+rule 220,0,flip,33,6,random 2,0,0.9055989384651184,0.0944010391831398,0,2,20,0
+rule 220,1,flip,18,8,random 2,1,1.0,0.0,1,2,0,24
+rule 220,2,flip,69,8,random 2,1,1.0,0.0,1,2,0,24
+rule 220,3,flip,81,7,random 2,1,1.0,0.0,0,2,7,24
+rule 226,0,flip,99,4,random 2,1,1.0,0.0,0,2,5,24
+rule 226,1,flip,117,4,random 2,1,1.0,0.0,1,2,0,24
+rule 226,2,flip,36,4,random 2,0,0.9899088740348816,0.0048828125,0,2,9,0
+rule 226,3,flip,37,4,random 2,1,1.0,0.0,1,2,0,24
+rule 229,0,flip,14,8,random 2,1,1.0,0.0,1,2,0,24
+rule 229,1,flip,101,8,random 2,1,1.0,0.0,1,2,0,24
+rule 229,2,flip,39,8,random 2,1,1.0,0.0,1,2,0,24
+rule 229,3,flip,8,8,random 2,1,1.0,0.0,1,2,0,24
+rule 238,0,flip,52,6,random 2,0,0.9498698115348816,0.0501302070915699,0,2,20,0
+rule 238,1,flip,117,8,random 2,1,1.0,0.0,1,2,0,24
+rule 238,2,flip,69,7,random 2,1,1.0,0.0,0,2,1,24
+rule 238,3,flip,117,7,random 2,1,1.0,0.0,1,2,0,24
+rule 241,0,flip,65,7,random 2,1,1.0,0.0,0,2,6,24
+rule 241,1,flip,79,8,random 2,1,1.0,0.0,1,2,0,24
+rule 241,2,flip,51,6,random 2,1,1.0,0.0,0,2,2,24
+rule 241,3,flip,0,4,random 2,0,0.9921875,0.0078125,0,2,1,0
+rule 247,0,flip,29,8,random 2,1,1.0,0.0,1,2,0,24
+rule 247,1,flip,123,8,random 2,1,1.0,0.0,1,2,0,24
+rule 247,2,flip,111,5,random 2,0,0.984375,0.0,0,2,2,0
+rule 247,3,flip,96,5,random 2,1,1.0,0.0,1,2,0,24
+rule 148,0,flip,10,8,active 2,1,1.0,0.0,1,0,0,24
+rule 148,1,flip,77,6,active 2,1,1.0,0.0,1,0,0,24
+rule 148,2,flip,111,6,active 2,1,1.0,0.0,1,0,0,24
+rule 148,3,flip,46,6,active 2,1,1.0,0.0,1,0,0,24
+rule 167,0,flip,78,8,active 2,1,1.0,0.0,1,0,0,24
+rule 167,1,flip,34,8,active 2,1,1.0,0.0,1,0,0,24
+rule 167,2,flip,121,8,active 2,1,1.0,0.0,1,0,0,24
+rule 167,3,flip,70,8,active 2,1,1.0,0.0,1,0,0,24
+rule 170,0,flip,28,4,active 2,1,1.0,0.0,1,0,0,24
+rule 170,1,flip,107,4,active 2,1,1.0,0.0,1,0,0,24
+rule 170,2,flip,53,4,active 2,1,1.0,0.0,1,1,0,24
+rule 170,3,flip,85,8,active 2,1,1.0,0.0,1,0,0,24
+rule 178,0,flip,22,8,active 2,1,1.0,0.0,1,0,0,24
+rule 178,1,flip,23,8,active 2,1,1.0,0.0,1,0,0,24
+rule 178,2,flip,98,5,active 2,1,1.0,0.0,1,1,0,24
+rule 178,3,flip,114,5,active 2,1,1.0,0.0,1,0,0,24
+rule 181,0,flip,9,8,active 2,1,1.0,0.0,1,0,0,24
+rule 181,1,flip,60,8,active 2,1,1.0,0.0,1,0,0,24
+rule 181,2,flip,7,8,active 2,1,1.0,0.0,1,0,0,24
+rule 181,3,flip,47,8,active 2,1,1.0,0.0,1,0,0,24
+rule 197,0,flip,111,8,active 2,1,1.0,0.0,1,0,0,24
+rule 197,1,flip,75,8,active 2,1,1.0,0.0,1,0,0,24
+rule 197,2,flip,92,7,active 2,1,1.0,0.0,1,1,0,24
+rule 197,3,flip,125,8,active 2,1,1.0,0.0,1,0,0,24
+rule 201,0,flip,28,8,active 2,1,1.0,0.0,1,0,0,24
+rule 201,1,flip,86,8,active 2,1,1.0,0.0,1,0,0,24
+rule 201,2,flip,25,8,active 2,1,1.0,0.0,1,0,0,24
+rule 201,3,flip,36,8,active 2,1,1.0,0.0,1,0,0,24
+rule 205,0,flip,95,8,active 2,1,1.0,0.0,1,0,0,24
+rule 205,1,flip,51,8,active 2,1,1.0,0.0,1,0,0,24
+rule 205,2,flip,37,8,active 2,1,1.0,0.0,1,0,0,24
+rule 205,3,flip,120,8,active 2,1,1.0,0.0,1,0,0,24
+rule 207,0,flip,5,8,active 2,1,1.0,0.0,1,0,0,24
+rule 207,1,flip,7,8,active 2,1,1.0,0.0,1,0,0,24
+rule 207,2,flip,16,8,active 2,1,1.0,0.0,1,0,0,24
+rule 207,3,flip,75,8,active 2,1,1.0,0.0,1,0,0,24
+rule 208,0,flip,61,4,active 2,1,1.0,0.0,1,1,0,24
+rule 208,1,flip,85,4,active 2,1,1.0,0.0,1,0,0,24
+rule 208,2,flip,125,4,active 2,1,1.0,0.0,1,0,0,24
+rule 208,3,flip,77,4,active 2,1,1.0,0.0,1,0,0,24
+rule 220,0,flip,33,6,active 2,1,1.0,0.0,1,1,0,24
+rule 220,1,flip,18,8,active 2,1,1.0,0.0,1,0,0,24
+rule 220,2,flip,69,8,active 2,1,1.0,0.0,1,0,0,24
+rule 220,3,flip,81,7,active 2,1,1.0,0.0,1,1,0,24
+rule 226,0,flip,99,4,active 2,1,1.0,0.0,1,1,0,24
+rule 226,1,flip,117,4,active 2,1,1.0,0.0,1,0,0,24
+rule 226,2,flip,36,4,active 2,1,1.0,0.0,1,2,0,24
+rule 226,3,flip,37,4,active 2,1,1.0,0.0,1,0,0,24
+rule 229,0,flip,14,8,active 2,1,1.0,0.0,1,0,0,24
+rule 229,1,flip,101,8,active 2,1,1.0,0.0,1,0,0,24
+rule 229,2,flip,39,8,active 2,1,1.0,0.0,1,0,0,24
+rule 229,3,flip,8,8,active 2,1,1.0,0.0,1,0,0,24
+rule 238,0,flip,52,6,active 2,1,1.0,0.0,1,2,0,24
+rule 238,1,flip,117,8,active 2,1,1.0,0.0,1,0,0,24
+rule 238,2,flip,69,7,active 2,1,1.0,0.0,1,1,0,24
+rule 238,3,flip,117,7,active 2,1,1.0,0.0,1,0,0,24
+rule 241,0,flip,65,7,active 2,1,1.0,0.0,1,1,0,24
+rule 241,1,flip,79,8,active 2,1,1.0,0.0,1,0,0,24
+rule 241,2,flip,51,6,active 2,1,1.0,0.0,1,1,0,24
+rule 241,3,flip,0,4,active 2,1,1.0,0.0,1,1,0,24
+rule 247,0,flip,29,8,active 2,1,1.0,0.0,1,0,0,24
+rule 247,1,flip,123,8,active 2,1,1.0,0.0,1,0,0,24
+rule 247,2,flip,111,5,active 2,1,1.0,0.0,1,1,0,24
+rule 247,3,flip,96,5,active 2,1,1.0,0.0,1,1,0,24
+rule 148,0,flip,10,8,random 4,1,1.0,0.0,1,4,0,24
+rule 148,1,flip,77,6,random 4,1,1.0,0.0,1,4,0,24
+rule 148,2,flip,111,6,random 4,1,1.0,0.0,1,4,0,24
+rule 148,3,flip,46,6,random 4,1,1.0,0.0,1,4,0,24
+rule 167,0,flip,78,8,random 4,1,1.0,0.0,1,4,0,24
+rule 167,1,flip,34,8,random 4,1,1.0,0.0,1,4,0,24
+rule 167,2,flip,121,8,random 4,1,1.0,0.0,1,4,0,24
+rule 167,3,flip,70,8,random 4,1,1.0,0.0,1,4,0,24
+rule 170,0,flip,28,4,random 4,1,1.0,0.0,1,4,0,24
+rule 170,1,flip,107,4,random 4,1,1.0,0.0,1,4,0,24
+rule 170,2,flip,53,4,random 4,1,1.0,0.0,0,4,3,24
+rule 170,3,flip,85,8,random 4,1,1.0,0.0,1,4,0,24
+rule 178,0,flip,22,8,random 4,1,1.0,0.0,1,4,0,24
+rule 178,1,flip,23,8,random 4,1,1.0,0.0,1,4,0,24
+rule 178,2,flip,98,5,random 4,1,1.0,0.0,1,4,0,24
+rule 178,3,flip,114,5,random 4,1,1.0,0.0,1,4,0,24
+rule 181,0,flip,9,8,random 4,1,1.0,0.0,1,4,0,24
+rule 181,1,flip,60,8,random 4,1,1.0,0.0,1,4,0,24
+rule 181,2,flip,7,8,random 4,1,1.0,0.0,1,4,0,24
+rule 181,3,flip,47,8,random 4,1,1.0,0.0,1,4,0,24
+rule 197,0,flip,111,8,random 4,1,1.0,0.0,1,4,0,24
+rule 197,1,flip,75,8,random 4,1,1.0,0.0,1,4,0,24
+rule 197,2,flip,92,7,random 4,0,0.9983723759651184,0.0009765625,0,4,1,0
+rule 197,3,flip,125,8,random 4,1,1.0,0.0,1,4,0,24
+rule 201,0,flip,28,8,random 4,1,1.0,0.0,1,4,0,24
+rule 201,1,flip,86,8,random 4,1,1.0,0.0,1,4,0,24
+rule 201,2,flip,25,8,random 4,1,1.0,0.0,1,4,0,24
+rule 201,3,flip,36,8,random 4,1,1.0,0.0,1,4,0,24
+rule 205,0,flip,95,8,random 4,1,1.0,0.0,1,4,0,24
+rule 205,1,flip,51,8,random 4,1,1.0,0.0,1,4,0,24
+rule 205,2,flip,37,8,random 4,1,1.0,0.0,1,4,0,24
+rule 205,3,flip,120,8,random 4,1,1.0,0.0,1,4,0,24
+rule 207,0,flip,5,8,random 4,1,1.0,0.0,1,4,0,24
+rule 207,1,flip,7,8,random 4,1,1.0,0.0,1,4,0,24
+rule 207,2,flip,16,8,random 4,1,1.0,0.0,1,4,0,24
+rule 207,3,flip,75,8,random 4,1,1.0,0.0,1,4,0,24
+rule 208,0,flip,61,4,random 4,0,0.9921875,0.0078125,0,4,1,0
+rule 208,1,flip,85,4,random 4,1,1.0,0.0,1,4,0,24
+rule 208,2,flip,125,4,random 4,1,1.0,0.0,1,4,0,24
+rule 208,3,flip,77,4,random 4,1,1.0,0.0,1,4,0,24
+rule 220,0,flip,33,6,random 4,0,0.9365234375,0.0634765625,0,4,10,0
+rule 220,1,flip,18,8,random 4,1,1.0,0.0,1,4,0,24
+rule 220,2,flip,69,8,random 4,1,1.0,0.0,1,4,0,24
+rule 220,3,flip,81,7,random 4,1,1.0,0.0,0,4,4,24
+rule 226,0,flip,99,4,random 4,1,1.0,0.0,0,4,1,24
+rule 226,1,flip,117,4,random 4,1,1.0,0.0,1,4,0,24
+rule 226,2,flip,36,4,random 4,0,0.9918619990348816,0.0068359375,0,4,3,0
+rule 226,3,flip,37,4,random 4,1,1.0,0.0,1,4,0,24
+rule 229,0,flip,14,8,random 4,1,1.0,0.0,1,4,0,24
+rule 229,1,flip,101,8,random 4,1,1.0,0.0,1,4,0,24
+rule 229,2,flip,39,8,random 4,1,1.0,0.0,1,4,0,24
+rule 229,3,flip,8,8,random 4,1,1.0,0.0,1,4,0,24
+rule 238,0,flip,52,6,random 4,0,0.9788411259651184,0.02115885354578495,0,4,9,0
+rule 238,1,flip,117,8,random 4,1,1.0,0.0,1,4,0,24
+rule 238,2,flip,69,7,random 4,1,1.0,0.0,0,4,1,24
+rule 238,3,flip,117,7,random 4,1,1.0,0.0,1,4,0,24
+rule 241,0,flip,65,7,random 4,1,1.0,0.0,0,4,2,24
+rule 241,1,flip,79,8,random 4,1,1.0,0.0,1,4,0,24
+rule 241,2,flip,51,6,random 4,1,1.0,0.0,0,4,2,24
+rule 241,3,flip,0,4,random 4,0,0.9921875,0.0078125,0,4,1,0
+rule 247,0,flip,29,8,random 4,1,1.0,0.0,1,4,0,24
+rule 247,1,flip,123,8,random 4,1,1.0,0.0,1,4,0,24
+rule 247,2,flip,111,5,random 4,0,0.984375,0.0,0,4,1,0
+rule 247,3,flip,96,5,random 4,1,1.0,0.0,1,4,0,24
+rule 148,0,flip,10,8,active 4,1,1.0,0.0,1,0,0,24
+rule 148,1,flip,77,6,active 4,1,1.0,0.0,1,0,0,24
+rule 148,2,flip,111,6,active 4,1,1.0,0.0,1,0,0,24
+rule 148,3,flip,46,6,active 4,1,1.0,0.0,1,0,0,24
+rule 167,0,flip,78,8,active 4,1,1.0,0.0,1,0,0,24
+rule 167,1,flip,34,8,active 4,1,1.0,0.0,1,0,0,24
+rule 167,2,flip,121,8,active 4,1,1.0,0.0,1,0,0,24
+rule 167,3,flip,70,8,active 4,1,1.0,0.0,1,0,0,24
+rule 170,0,flip,28,4,active 4,1,1.0,0.0,1,0,0,24
+rule 170,1,flip,107,4,active 4,1,1.0,0.0,1,0,0,24
+rule 170,2,flip,53,4,active 4,1,1.0,0.0,1,1,0,24
+rule 170,3,flip,85,8,active 4,1,1.0,0.0,1,0,0,24
+rule 178,0,flip,22,8,active 4,1,1.0,0.0,1,0,0,24
+rule 178,1,flip,23,8,active 4,1,1.0,0.0,1,0,0,24
+rule 178,2,flip,98,5,active 4,1,1.0,0.0,1,1,0,24
+rule 178,3,flip,114,5,active 4,1,1.0,0.0,1,0,0,24
+rule 181,0,flip,9,8,active 4,1,1.0,0.0,1,0,0,24
+rule 181,1,flip,60,8,active 4,1,1.0,0.0,1,0,0,24
+rule 181,2,flip,7,8,active 4,1,1.0,0.0,1,0,0,24
+rule 181,3,flip,47,8,active 4,1,1.0,0.0,1,0,0,24
+rule 197,0,flip,111,8,active 4,1,1.0,0.0,1,0,0,24
+rule 197,1,flip,75,8,active 4,1,1.0,0.0,1,0,0,24
+rule 197,2,flip,92,7,active 4,1,1.0,0.0,1,1,0,24
+rule 197,3,flip,125,8,active 4,1,1.0,0.0,1,0,0,24
+rule 201,0,flip,28,8,active 4,1,1.0,0.0,1,0,0,24
+rule 201,1,flip,86,8,active 4,1,1.0,0.0,1,0,0,24
+rule 201,2,flip,25,8,active 4,1,1.0,0.0,1,0,0,24
+rule 201,3,flip,36,8,active 4,1,1.0,0.0,1,0,0,24
+rule 205,0,flip,95,8,active 4,1,1.0,0.0,1,0,0,24
+rule 205,1,flip,51,8,active 4,1,1.0,0.0,1,0,0,24
+rule 205,2,flip,37,8,active 4,1,1.0,0.0,1,0,0,24
+rule 205,3,flip,120,8,active 4,1,1.0,0.0,1,0,0,24
+rule 207,0,flip,5,8,active 4,1,1.0,0.0,1,0,0,24
+rule 207,1,flip,7,8,active 4,1,1.0,0.0,1,0,0,24
+rule 207,2,flip,16,8,active 4,1,1.0,0.0,1,0,0,24
+rule 207,3,flip,75,8,active 4,1,1.0,0.0,1,0,0,24
+rule 208,0,flip,61,4,active 4,1,1.0,0.0,1,1,0,24
+rule 208,1,flip,85,4,active 4,1,1.0,0.0,1,0,0,24
+rule 208,2,flip,125,4,active 4,1,1.0,0.0,1,0,0,24
+rule 208,3,flip,77,4,active 4,1,1.0,0.0,1,0,0,24
+rule 220,0,flip,33,6,active 4,1,1.0,0.0,1,1,0,24
+rule 220,1,flip,18,8,active 4,1,1.0,0.0,1,0,0,24
+rule 220,2,flip,69,8,active 4,1,1.0,0.0,1,0,0,24
+rule 220,3,flip,81,7,active 4,1,1.0,0.0,1,1,0,24
+rule 226,0,flip,99,4,active 4,1,1.0,0.0,1,1,0,24
+rule 226,1,flip,117,4,active 4,1,1.0,0.0,1,0,0,24
+rule 226,2,flip,36,4,active 4,1,1.0,0.0,1,2,0,24
+rule 226,3,flip,37,4,active 4,1,1.0,0.0,1,0,0,24
+rule 229,0,flip,14,8,active 4,1,1.0,0.0,1,0,0,24
+rule 229,1,flip,101,8,active 4,1,1.0,0.0,1,0,0,24
+rule 229,2,flip,39,8,active 4,1,1.0,0.0,1,0,0,24
+rule 229,3,flip,8,8,active 4,1,1.0,0.0,1,0,0,24
+rule 238,0,flip,52,6,active 4,1,1.0,0.0,1,2,0,24
+rule 238,1,flip,117,8,active 4,1,1.0,0.0,1,0,0,24
+rule 238,2,flip,69,7,active 4,1,1.0,0.0,1,1,0,24
+rule 238,3,flip,117,7,active 4,1,1.0,0.0,1,0,0,24
+rule 241,0,flip,65,7,active 4,1,1.0,0.0,1,1,0,24
+rule 241,1,flip,79,8,active 4,1,1.0,0.0,1,0,0,24
+rule 241,2,flip,51,6,active 4,1,1.0,0.0,1,1,0,24
+rule 241,3,flip,0,4,active 4,1,1.0,0.0,1,1,0,24
+rule 247,0,flip,29,8,active 4,1,1.0,0.0,1,0,0,24
+rule 247,1,flip,123,8,active 4,1,1.0,0.0,1,0,0,24
+rule 247,2,flip,111,5,active 4,1,1.0,0.0,1,1,0,24
+rule 247,3,flip,96,5,active 4,1,1.0,0.0,1,1,0,24
+rule 249,0,natural,-1,8,neural,0,0.9261067509651184,0.0738932266831398,0,0,24,0
+rule 249,1,natural,-1,8,neural,1,1.0,0.0,1,0,24,24
+rule 249,2,natural,-1,8,neural,0,0.9847005009651184,0.015299479477107525,0,0,24,0
+rule 249,3,natural,-1,8,neural,0,0.9772135615348816,0.02278645895421505,0,0,24,0
+rule 252,0,natural,-1,8,neural,0,0.9306640625,0.0693359375,0,0,24,0
+rule 252,1,natural,-1,6,neural,1,1.0,0.0,1,0,24,24
+rule 252,2,natural,-1,8,neural,0,0.9921875,0.0078125,0,0,24,0
+rule 252,3,natural,-1,8,neural,0,0.9720051884651184,0.02799479104578495,0,0,24,1
+rule 254,0,natural,-1,7,neural,1,1.0,0.0,1,0,24,24
+rule 254,1,natural,-1,8,neural,1,1.0,0.0,1,0,24,24
+rule 254,2,natural,-1,6,neural,1,1.0,0.0,1,0,24,24
+rule 254,3,natural,-1,7,neural,1,1.0,0.0,1,0,24,24
+rule 249,0,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 249,1,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 249,2,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 249,3,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 252,0,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 252,1,natural,-1,6,lookup,1,1.0,0.0,1,0,0,24
+rule 252,2,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 252,3,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 254,0,natural,-1,7,lookup,1,1.0,0.0,1,0,0,24
+rule 254,1,natural,-1,8,lookup,1,1.0,0.0,1,0,0,24
+rule 254,2,natural,-1,6,lookup,1,1.0,0.0,1,0,0,24
+rule 254,3,natural,-1,7,lookup,1,1.0,0.0,1,0,0,24
+rule 249,0,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 249,1,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 249,2,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 249,3,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 252,0,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 252,1,natural,-1,6,constrained,1,1.0,0.0,1,0,0,24
+rule 252,2,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 252,3,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 254,0,natural,-1,7,constrained,1,1.0,0.0,1,0,0,24
+rule 254,1,natural,-1,8,constrained,1,1.0,0.0,1,0,0,24
+rule 254,2,natural,-1,6,constrained,1,1.0,0.0,1,0,0,24
+rule 254,3,natural,-1,7,constrained,1,1.0,0.0,1,0,0,24
+rule 249,0,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 249,1,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 249,2,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 249,3,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 252,0,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 252,1,natural,-1,6,random 1,1,1.0,0.0,1,1,0,24
+rule 252,2,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 252,3,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 254,0,natural,-1,7,random 1,1,1.0,0.0,1,1,0,24
+rule 254,1,natural,-1,8,random 1,1,1.0,0.0,1,1,0,24
+rule 254,2,natural,-1,6,random 1,1,1.0,0.0,1,1,0,24
+rule 254,3,natural,-1,7,random 1,1,1.0,0.0,1,1,0,24
+rule 249,0,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 249,1,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 249,2,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 249,3,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 252,0,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 252,1,natural,-1,6,active 1,1,1.0,0.0,1,0,0,24
+rule 252,2,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 252,3,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 254,0,natural,-1,7,active 1,1,1.0,0.0,1,0,0,24
+rule 254,1,natural,-1,8,active 1,1,1.0,0.0,1,0,0,24
+rule 254,2,natural,-1,6,active 1,1,1.0,0.0,1,0,0,24
+rule 254,3,natural,-1,7,active 1,1,1.0,0.0,1,0,0,24
+rule 249,0,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 249,1,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 249,2,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 249,3,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 252,0,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 252,1,natural,-1,6,random 2,1,1.0,0.0,1,2,0,24
+rule 252,2,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 252,3,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 254,0,natural,-1,7,random 2,1,1.0,0.0,1,2,0,24
+rule 254,1,natural,-1,8,random 2,1,1.0,0.0,1,2,0,24
+rule 254,2,natural,-1,6,random 2,1,1.0,0.0,1,2,0,24
+rule 254,3,natural,-1,7,random 2,1,1.0,0.0,1,2,0,24
+rule 249,0,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 249,1,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 249,2,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 249,3,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 252,0,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 252,1,natural,-1,6,active 2,1,1.0,0.0,1,0,0,24
+rule 252,2,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 252,3,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 254,0,natural,-1,7,active 2,1,1.0,0.0,1,0,0,24
+rule 254,1,natural,-1,8,active 2,1,1.0,0.0,1,0,0,24
+rule 254,2,natural,-1,6,active 2,1,1.0,0.0,1,0,0,24
+rule 254,3,natural,-1,7,active 2,1,1.0,0.0,1,0,0,24
+rule 249,0,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 249,1,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 249,2,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 249,3,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 252,0,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 252,1,natural,-1,6,random 4,1,1.0,0.0,1,4,0,24
+rule 252,2,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 252,3,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 254,0,natural,-1,7,random 4,1,1.0,0.0,1,4,0,24
+rule 254,1,natural,-1,8,random 4,1,1.0,0.0,1,4,0,24
+rule 254,2,natural,-1,6,random 4,1,1.0,0.0,1,4,0,24
+rule 254,3,natural,-1,7,random 4,1,1.0,0.0,1,4,0,24
+rule 249,0,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 249,1,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 249,2,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 249,3,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 252,0,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 252,1,natural,-1,6,active 4,1,1.0,0.0,1,0,0,24
+rule 252,2,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 252,3,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 254,0,natural,-1,7,active 4,1,1.0,0.0,1,0,0,24
+rule 254,1,natural,-1,8,active 4,1,1.0,0.0,1,0,0,24
+rule 254,2,natural,-1,6,active 4,1,1.0,0.0,1,0,0,24
+rule 254,3,natural,-1,7,active 4,1,1.0,0.0,1,0,0,24
+rule 249,0,flip,36,8,neural,0,0.8216145634651184,0.1783854216337204,0,0,24,0
+rule 249,1,flip,48,8,neural,1,1.0,0.0,1,0,24,24
+rule 249,2,flip,41,8,neural,0,0.9925130009651184,0.0074869790114462376,0,0,24,1
+rule 249,3,flip,13,8,neural,0,0.9772135615348816,0.02278645895421505,0,0,24,0
+rule 252,0,flip,81,8,neural,0,0.9384765625,0.0615234375,0,0,24,0
+rule 252,1,flip,32,6,neural,0,0.9641926884651184,0.0358072929084301,0,0,24,0
+rule 252,2,flip,117,8,neural,0,0.9908854365348816,0.009114583022892475,0,0,24,0
+rule 252,3,flip,97,8,neural,0,0.9720051884651184,0.02799479104578495,0,0,24,1
+rule 254,0,flip,91,7,neural,0,0.9765625,0.0234375,0,0,24,0
+rule 254,1,flip,99,8,neural,0,0.9921875,0.0078125,0,0,24,0
+rule 254,2,flip,108,6,neural,0,0.8046875,0.1953125,0,0,24,0
+rule 254,3,flip,111,7,neural,0,0.8046875,0.1953125,0,0,24,0
+rule 249,0,flip,36,8,lookup,1,1.0,0.0,1,0,0,24
+rule 249,1,flip,48,8,lookup,1,1.0,0.0,1,0,0,24
+rule 249,2,flip,41,8,lookup,1,1.0,0.0,1,0,0,24
+rule 249,3,flip,13,8,lookup,1,1.0,0.0,1,0,0,24
+rule 252,0,flip,81,8,lookup,1,1.0,0.0,1,0,0,24
+rule 252,1,flip,32,6,lookup,0,0.9641926884651184,0.0358072929084301,0,0,0,0
+rule 252,2,flip,117,8,lookup,1,1.0,0.0,1,0,0,24
+rule 252,3,flip,97,8,lookup,1,1.0,0.0,1,0,0,24
+rule 254,0,flip,91,7,lookup,1,1.0,0.0,1,0,0,24
+rule 254,1,flip,99,8,lookup,1,1.0,0.0,1,0,0,24
+rule 254,2,flip,108,6,lookup,0,0.841796875,0.158203125,0,0,0,0
+rule 254,3,flip,111,7,lookup,1,1.0,0.0,1,0,0,24
+rule 249,0,flip,36,8,constrained,1,1.0,0.0,1,0,0,24
+rule 249,1,flip,48,8,constrained,1,1.0,0.0,1,0,0,24
+rule 249,2,flip,41,8,constrained,1,1.0,0.0,1,0,0,24
+rule 249,3,flip,13,8,constrained,1,1.0,0.0,1,0,0,24
+rule 252,0,flip,81,8,constrained,1,1.0,0.0,1,0,0,24
+rule 252,1,flip,32,6,constrained,0,0.9641926884651184,0.0358072929084301,0,0,24,0
+rule 252,2,flip,117,8,constrained,1,1.0,0.0,1,0,0,24
+rule 252,3,flip,97,8,constrained,1,1.0,0.0,1,0,0,24
+rule 254,0,flip,91,7,constrained,1,1.0,0.0,1,0,0,24
+rule 254,1,flip,99,8,constrained,1,1.0,0.0,1,0,0,24
+rule 254,2,flip,108,6,constrained,0,0.90234375,0.09765625,0,0,24,0
+rule 254,3,flip,111,7,constrained,1,1.0,0.0,1,0,0,24
+rule 249,0,flip,36,8,random 1,1,1.0,0.0,1,1,0,24
+rule 249,1,flip,48,8,random 1,1,1.0,0.0,1,1,0,24
+rule 249,2,flip,41,8,random 1,1,1.0,0.0,1,1,0,24
+rule 249,3,flip,13,8,random 1,1,1.0,0.0,1,1,0,24
+rule 252,0,flip,81,8,random 1,1,1.0,0.0,1,1,0,24
+rule 252,1,flip,32,6,random 1,0,0.9645182490348816,0.0354817695915699,0,1,23,0
+rule 252,2,flip,117,8,random 1,1,1.0,0.0,1,1,0,24
+rule 252,3,flip,97,8,random 1,1,1.0,0.0,1,1,0,24
+rule 254,0,flip,91,7,random 1,1,1.0,0.0,1,1,0,24
+rule 254,1,flip,99,8,random 1,1,1.0,0.0,1,1,0,24
+rule 254,2,flip,108,6,random 1,0,0.9381510615348816,0.0618489570915699,0,1,19,0
+rule 254,3,flip,111,7,random 1,1,1.0,0.0,1,1,0,24
+rule 249,0,flip,36,8,active 1,1,1.0,0.0,1,0,0,24
+rule 249,1,flip,48,8,active 1,1,1.0,0.0,1,0,0,24
+rule 249,2,flip,41,8,active 1,1,1.0,0.0,1,0,0,24
+rule 249,3,flip,13,8,active 1,1,1.0,0.0,1,0,0,24
+rule 252,0,flip,81,8,active 1,1,1.0,0.0,1,0,0,24
+rule 252,1,flip,32,6,active 1,0,0.9934895634651184,0.0065104165114462376,0,1,20,4
+rule 252,2,flip,117,8,active 1,1,1.0,0.0,1,0,0,24
+rule 252,3,flip,97,8,active 1,1,1.0,0.0,1,0,0,24
+rule 254,0,flip,91,7,active 1,1,1.0,0.0,1,0,0,24
+rule 254,1,flip,99,8,active 1,1,1.0,0.0,1,0,0,24
+rule 254,2,flip,108,6,active 1,1,1.0,0.0,1,1,0,24
+rule 254,3,flip,111,7,active 1,1,1.0,0.0,1,0,0,24
+rule 249,0,flip,36,8,random 2,1,1.0,0.0,1,2,0,24
+rule 249,1,flip,48,8,random 2,1,1.0,0.0,1,2,0,24
+rule 249,2,flip,41,8,random 2,1,1.0,0.0,1,2,0,24
+rule 249,3,flip,13,8,random 2,1,1.0,0.0,1,2,0,24
+rule 252,0,flip,81,8,random 2,1,1.0,0.0,1,2,0,24
+rule 252,1,flip,32,6,random 2,0,0.9781901240348816,0.02180989645421505,0,2,19,0
+rule 252,2,flip,117,8,random 2,1,1.0,0.0,1,2,0,24
+rule 252,3,flip,97,8,random 2,1,1.0,0.0,1,2,0,24
+rule 254,0,flip,91,7,random 2,1,1.0,0.0,1,2,0,24
+rule 254,1,flip,99,8,random 2,1,1.0,0.0,1,2,0,24
+rule 254,2,flip,108,6,random 2,0,0.9931640625,0.0068359375,0,2,6,0
+rule 254,3,flip,111,7,random 2,1,1.0,0.0,1,2,0,24
+rule 249,0,flip,36,8,active 2,1,1.0,0.0,1,0,0,24
+rule 249,1,flip,48,8,active 2,1,1.0,0.0,1,0,0,24
+rule 249,2,flip,41,8,active 2,1,1.0,0.0,1,0,0,24
+rule 249,3,flip,13,8,active 2,1,1.0,0.0,1,0,0,24
+rule 252,0,flip,81,8,active 2,1,1.0,0.0,1,0,0,24
+rule 252,1,flip,32,6,active 2,1,1.0,0.0,1,2,0,24
+rule 252,2,flip,117,8,active 2,1,1.0,0.0,1,0,0,24
+rule 252,3,flip,97,8,active 2,1,1.0,0.0,1,0,0,24
+rule 254,0,flip,91,7,active 2,1,1.0,0.0,1,0,0,24
+rule 254,1,flip,99,8,active 2,1,1.0,0.0,1,0,0,24
+rule 254,2,flip,108,6,active 2,1,1.0,0.0,1,1,0,24
+rule 254,3,flip,111,7,active 2,1,1.0,0.0,1,0,0,24
+rule 249,0,flip,36,8,random 4,1,1.0,0.0,1,4,0,24
+rule 249,1,flip,48,8,random 4,1,1.0,0.0,1,4,0,24
+rule 249,2,flip,41,8,random 4,1,1.0,0.0,1,4,0,24
+rule 249,3,flip,13,8,random 4,1,1.0,0.0,1,4,0,24
+rule 252,0,flip,81,8,random 4,1,1.0,0.0,1,4,0,24
+rule 252,1,flip,32,6,random 4,0,0.9791666865348816,0.02083333395421505,0,4,16,0
+rule 252,2,flip,117,8,random 4,1,1.0,0.0,1,4,0,24
+rule 252,3,flip,97,8,random 4,1,1.0,0.0,1,4,0,24
+rule 254,0,flip,91,7,random 4,1,1.0,0.0,1,4,0,24
+rule 254,1,flip,99,8,random 4,1,1.0,0.0,1,4,0,24
+rule 254,2,flip,108,6,random 4,0,0.9931640625,0.0068359375,0,4,6,0
+rule 254,3,flip,111,7,random 4,1,1.0,0.0,1,4,0,24
+rule 249,0,flip,36,8,active 4,1,1.0,0.0,1,0,0,24
+rule 249,1,flip,48,8,active 4,1,1.0,0.0,1,0,0,24
+rule 249,2,flip,41,8,active 4,1,1.0,0.0,1,0,0,24
+rule 249,3,flip,13,8,active 4,1,1.0,0.0,1,0,0,24
+rule 252,0,flip,81,8,active 4,1,1.0,0.0,1,0,0,24
+rule 252,1,flip,32,6,active 4,1,1.0,0.0,1,2,0,24
+rule 252,2,flip,117,8,active 4,1,1.0,0.0,1,0,0,24
+rule 252,3,flip,97,8,active 4,1,1.0,0.0,1,0,0,24
+rule 254,0,flip,91,7,active 4,1,1.0,0.0,1,0,0,24
+rule 254,1,flip,99,8,active 4,1,1.0,0.0,1,0,0,24
+rule 254,2,flip,108,6,active 4,1,1.0,0.0,1,1,0,24
+rule 254,3,flip,111,7,active 4,1,1.0,0.0,1,0,0,24
