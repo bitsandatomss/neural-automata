@@ -1,6 +1,19 @@
 # Neural Automata
 
-Predictability-aware neural surrogates for cellular automata.
+**Can a learned model predict which changes help a reproducing machine, and when the same change will fail?**
+
+[Latest experiment](evidence/transfer/REPORT.md) · [Offline explorer](evidence/transfer/index.html) · [Protocol](TRANSFER.md) · [Evidence manifest](evidence/transfer/manifest.json)
+
+Two inherited programs beat their parent but lost to their founder in matched
+competitions. We tested both edits in 448 digital worlds and compared the
+trajectories with forecasts made before the tests. Download the HTML explorer
+and open it locally to inspect individual worlds.
+
+```powershell
+python -m neural_automata.cli transfer --source artifacts/ecology/ecology.json --out artifacts/my_transfer --worlds 16
+```
+
+## Research programme
 
 This project asks a scientific question rather than only building a predictor:
 
@@ -13,6 +26,28 @@ useful for searching unseen rule space.
 
 The exact automaton is always the reference. A surrogate is evidence about learnability, not a proof of
 exact behaviour.
+
+## Shared digital habitat
+
+[Open the interactive habitat](artifacts/ecology/index.html) to inspect reproduction,
+competition, ancestry, intervention forecasts and parent–offspring competitions.
+Read the [ecology protocol](ECOLOGY.md) for assumptions and results.
+
+```powershell
+python -m neural_automata.cli ecology --out artifacts/my_ecology --steps 800 --seeds 11 29 47 61 83 101 127 149
+```
+
+## Dynamics-guided discovery and intervention experiments
+
+The [paired benchmark](artifacts/discovery_v2/report.md) compares learned rollouts,
+direct population forecasting, adaptive selection, scalar ranking and uniform search.
+The [recovery study](artifacts/discovery_v2/recovery.md) tests deletion predictions with
+hidden rules. See [experimental design and limits](DISCOVERY.md).
+
+```powershell
+python -m neural_automata.cli benchmark --out artifacts/new_study --seeds 11 29 47 --budget 32 --batch 8 --horizon 12
+python -m neural_automata.cli recovery --out artifacts/new_study --budget 4
+```
 
 ## Artificial life and evolutionary discovery
 

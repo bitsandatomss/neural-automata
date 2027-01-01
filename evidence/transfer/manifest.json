@@ -1,0 +1,11 @@
+{
+  "schema": "neural-automata.transfer.v1",
+  "source_sha256": "ccf5bb618e585c8b003b10ee6c8aa565ecc89a5c7d5cf388e3e79c5334ec7fe5",
+  "command": "python -m neural_automata.cli transfer --worlds 16",
+  "sha256": {
+    "forecasts.json": "9df271a7b40e4a42c3548b58e55669a00a9a20af689c9d686be92e3e4eac36aa",
+    "trials.json": "0d5a66f863343f891caa7d09c81f0ec2491992f141a03213f519cf7b3e9fb6b3",
+    "REPORT.md": "c9551c036e60576bdc67b212a10a6b3887189cceb30bbf464071b7f16a449e45",
+    "index.html": "9e8dfda4feb61b88193b8a361cd4286269266ec1151189067bf91eb4dd956a4b"
+  }
+}

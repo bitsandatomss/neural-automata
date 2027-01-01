@@ -96,10 +96,14 @@ def evaluate(rule, pattern, horizon):
     """Find the earliest period with two exact clean waves, retaining failure metrics."""
     if horizon < 1:
         raise ValueError("Horizon must be positive")
+    return inspect_waves(simulate(rule, pattern, 2 * horizon), bits(rule), horizon)
+
+
+def inspect_waves(frames, lut, horizon):
+    """Apply identical event criteria to measured and forecast frames."""
     hits, populations, observed = {}, [], np.zeros(18, dtype=bool)
-    lut = bits(rule)
     period = 0
-    for t, (state, index) in enumerate(simulate(rule, pattern, 2 * horizon)):
+    for t, (state, index) in enumerate(frames):
         count = int(state.sum())
         populations.append(count)
         if t == 0:

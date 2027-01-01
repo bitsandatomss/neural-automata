@@ -261,12 +261,72 @@ def command_passage(args: argparse.Namespace) -> None:
     print(path)
 
 
+def command_transfer(args: argparse.Namespace) -> None:
+    from .transfer import run
+
+    out = Path(args.out)
+    run(args.source, out, args.worlds)
+    print(out / "index.html")
+
+
+def command_ecology(args: argparse.Namespace) -> None:
+    from .ecology import run
+    from .analysis.ecology_report import report
+
+    out = Path(args.out)
+    data = run(out, args.seeds, args.steps)
+    report(data, out)
+    print(out / "index.html")
+
+
+def command_recovery(args: argparse.Namespace) -> None:
+    from .recovery import run
+
+    out = Path(args.out)
+    run(out, args.budget)
+    print(out / "recovery.md")
+
+
+def command_benchmark(args: argparse.Namespace) -> None:
+    from .discovery_lab import run
+    from .analysis.discovery_report import report
+
+    out = Path(args.out)
+    data = run(out, args.seeds, args.budget, args.batch, args.horizon)
+    report(data, out)
+    print(out / "report.md")
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="neural-automata",
         description="Predictability-aware neural surrogates for cellular automata.",
     )
     subparsers = parser.add_subparsers(dest="command", required=True)
+    transfer = subparsers.add_parser("transfer", help="test changes across inherited backgrounds")
+    transfer.add_argument("--source", default="artifacts/ecology/ecology.json")
+    transfer.add_argument("--out", default="evidence/transfer")
+    transfer.add_argument("--worlds", type=int, default=16, help="paired environment seeds")
+    transfer.set_defaults(func=command_transfer)
+
+    ecology = subparsers.add_parser("ecology", help="run shared digital habitats and paired forecasts")
+    ecology.add_argument("--out", default="artifacts/ecology")
+    ecology.add_argument("--steps", type=int, default=800)
+    ecology.add_argument("--seeds", nargs="+", type=int, default=[11, 29, 47])
+    ecology.set_defaults(func=command_ecology)
+
+    recovery = subparsers.add_parser("recovery", help="test hidden-rule damage forecasts")
+    recovery.add_argument("--out", default="artifacts/discovery_v2")
+    recovery.add_argument("--budget", type=int, default=4)
+    recovery.set_defaults(func=command_recovery)
+
+    benchmark = subparsers.add_parser("benchmark", help="paired dynamics-guided discovery study")
+    benchmark.add_argument("--out", default="artifacts/discovery_v2")
+    benchmark.add_argument("--seeds", nargs="+", type=int, default=[11, 29, 47])
+    benchmark.add_argument("--budget", type=int, default=32)
+    benchmark.add_argument("--batch", type=int, default=8)
+    benchmark.add_argument("--horizon", type=int, default=12)
+    benchmark.set_defaults(func=command_benchmark)
 
     passage = subparsers.add_parser("passage", help="follow isolated offspring under a fixed rule")
     passage.add_argument("--out", default="artifacts/alife")
